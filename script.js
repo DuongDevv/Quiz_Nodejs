@@ -1,6 +1,6 @@
 "use strict";
 
-const questions = [
+const questionPool = [
   {
     q: "Node.js được định nghĩa chính xác nhất là gì trong hệ sinh thái phát triển phần mềm?",
     opts: [
@@ -24,7 +24,7 @@ const questions = [
     ans: 0,
   },
   {
-    q: "Đặc điểm 'Non-blocking I/O' (Vào/Ra không chặn) của Node.js được hiểu như thế nào?",
+    q: 'Đặc điểm "Non-blocking I/O" (Vào/Ra không chặn) của Node.js được hiểu như thế nào?',
     opts: [
       "Luồng chính của ứng dụng sẽ tiếp tục xử lý các đoạn mã lệnh khác trong khi các tác vụ vào/ra (như truy vấn cơ sở dữ liệu) đang được thực hiện ngầm.",
       "Hệ thống sẽ tạm dừng mọi tiến trình thực thi khác để dồn toàn bộ tài nguyên xử lý cho đến khi một tác vụ đọc/ghi dữ liệu cụ thể hoàn thành toàn bộ.",
@@ -57,7 +57,7 @@ const questions = [
     ans: 1,
   },
   {
-    q: "Khi một tính năng trong Node.js được đánh dấu là 'Experimental', bạn nên hiểu điều đó như thế nào?",
+    q: 'Khi một tính năng trong Node.js được đánh dấu là "Experimental", bạn nên hiểu điều đó như thế nào?',
     opts: [
       "Tính năng này là một phần của phiên bản trả phí hoặc phiên bản dành cho doanh nghiệp, yêu cầu người dùng phải đăng ký tài khoản mới có quyền truy cập.",
       "Tính năng này vẫn đang trong quá trình phát triển và hoàn thiện, cấu trúc của nó có thể thay đổi hoặc bị loại bỏ hoàn toàn trong các phiên bản cập nhật tới.",
@@ -79,7 +79,7 @@ const questions = [
     ans: 2,
   },
   {
-    q: "Đối tượng 'global' trong môi trường Node.js có đặc điểm gì khác biệt?",
+    q: 'Đối tượng "global" trong môi trường Node.js có đặc điểm gì khác biệt?',
     opts: [
       "Đối tượng global là một thành phần chỉ có trong các mô-đun quản lý cơ sở dữ liệu, dùng để lưu trữ các thông tin kết nối và mật khẩu đăng nhập hệ thống.",
       "Đối tượng global tương đương với đối tượng window trong trình duyệt, nó chứa các biến và hàm có thể truy cập từ bất kỳ đâu trong toàn bộ ứng dụng.",
@@ -213,10 +213,10 @@ const questions = [
   {
     q: 'Việc "Docker hóa" (Dockerizing) một ứng dụng Node.js nhằm giải quyết vấn đề lớn nhất nào?',
     opts: [
-      "It helps applications run on older computers with weak hardware by re-optimizing Node.js source code.",
-      "It ensures the application operates consistently in an isolated environment, eliminating the 'it works on my machine' problem on servers.",
-      "It automatically converts JavaScript source code to other languages like Python or Java to increase project diversity.",
-      "It provides an extra user interface for command-line apps, allowing non-programmers to use the application.",
+      "Nó giúp ứng dụng có thể chạy được trên các máy tính đời cũ có cấu hình phần cứng yếu bằng cách tối ưu hóa lại toàn bộ mã nguồn của Node.js.",
+      'Nó đảm bảo ứng dụng hoạt động nhất quán trong một môi trường cô lập, loại bỏ tình trạng "chạy được trên máy tôi nhưng lỗi trên máy chủ triển khai".',
+      "Nó tự động chuyển đổi mã nguồn JavaScript của bạn sang các ngôn ngữ lập trình khác như Python hay Java để tăng tính đa dạng cho dự án phần mềm.",
+      "Nó cung cấp một lớp giao diện người dùng bổ sung cho các ứng dụng dòng lệnh, giúp những người không biết lập trình cũng có thể sử dụng được ứng dụng.",
     ],
     chapter: "Chương 1: Giới thiệu về Node.js",
     ans: 1,
@@ -224,10 +224,10 @@ const questions = [
   {
     q: 'Sự khác biệt chính về phạm vi (scope) giữa "var" và "let" là gì?',
     opts: [
-      "Biến được khai báo bằng var sẽ có phạm vi hoạt động bên trong một hàm (function-scoped), trong khi đó let bị giới hạn bên trong các khối lệnh (block-scoped).",
-      "Biến được khai báo bằng var sẽ có phạm vi hoạt động bên trong các khối lệnh (block-scoped), trong khi đó let lại bị giới hạn phạm vi trong một hàm số.",
-      "Biến được khai báo bằng var mặc định sẽ có phạm vi hoạt động toàn cục, trong khi đó let hoàn toàn không có phạm vi hoạt động cụ thể.",
-      "Thực tế không có sự khác biệt nào đáng kể về phạm vi giữa var và let.",
+      "Biến được khai báo bằng từ khóa var sẽ có phạm vi hoạt động bên trong một hàm số cụ thể (function-scoped), trong khi đó let lại bị giới hạn phạm vi bên trong các khối lệnh được bao bọc bởi cặp ngoặc nhọn.",
+      "Biến được khai báo bằng từ khóa var sẽ có phạm vi hoạt động bên trong các khối lệnh (block-scoped) được bao bọc bởi cặp ngoặc nhọn, trong khi đó let lại bị giới hạn phạm vi trong một hàm số cụ thể.",
+      "Biến được khai báo bằng từ khóa var mặc định sẽ có phạm vi hoạt động toàn cục trong toàn bộ chương trình, trong khi đó let hoàn toàn không có phạm vi hoạt động cụ thể và có thể truy cập từ bất cứ đâu.",
+      "Biến được khai báo bằng từ khóa var và let thực tế đều có phạm vi hoạt động giống hệt nhau, chúng đều bị giới hạn trong các khối lệnh và không có sự khác biệt nào đáng kể về cách quản lý bộ nhớ.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -235,10 +235,10 @@ const questions = [
   {
     q: 'Điều gì xảy ra khi bạn cố gắng gán lại giá trị cho một biến khai báo bằng "const"?',
     opts: [
-      "Giá trị của biến sẽ được hệ thống cập nhật một cách bình thường.",
-      "Trình thực thi mã lệnh sẽ tự động bỏ qua lệnh gán mới đó.",
-      "Biến sẽ tự động được hệ thống chuyển đổi kiểu dữ liệu sang dạng let.",
-      "JavaScript sẽ ném ra một lỗi TypeError nghiêm trọng do hằng số không thể thay đổi liên kết sau khi khởi tạo.",
+      "Giá trị của biến sẽ được hệ thống cập nhật một cách bình thường như các biến thông thường khác mà không có bất kỳ thông báo lỗi nào được hiển thị ra màn hình.",
+      "Trình thực thi mã lệnh của JavaScript sẽ tự động bỏ qua lệnh gán mới đó và giữ nguyên giá trị ban đầu của biến mà không làm gián đoạn luồng chạy của ứng dụng.",
+      "Biến khai báo bằng hằng số sẽ tự động được hệ thống chuyển đổi kiểu dữ liệu sang dạng let để có thể tiếp nhận và lưu trữ giá trị mới vừa được người dùng gán vào.",
+      "JavaScript sẽ ném ra một lỗi TypeError nghiêm trọng do tính chất của hằng số là không thể thay đổi liên kết sau khi đã thực hiện việc khởi tạo giá trị lần đầu tiên.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 3,
@@ -246,10 +246,10 @@ const questions = [
   {
     q: 'Kết quả của biểu thức "typeof null" trong JavaScript là gì?',
     opts: [
-      'Hệ thống sẽ trả về giá trị chuỗi là "undefined".',
-      'Hệ thống sẽ trả về giá trị chuỗi là "null".',
-      'Hệ thống sẽ trả về giá trị chuỗi là "object" (đây là một lỗi thiết kế lịch sử của JS).',
-      'Hệ thống sẽ trả về giá trị chuỗi là "boolean".',
+      'Hệ thống sẽ trả về giá trị chuỗi là "undefined" vì về mặt kỹ thuật giá trị null đại diện cho việc biến đó chưa hề được xác định kiểu dữ liệu thực tế tại bộ nhớ.',
+      'Hệ thống sẽ trả về giá trị chuỗi là "null" để xác định rõ ràng đây là một kiểu dữ liệu đại diện cho trạng thái rỗng hoàn toàn của một biến hoặc đối tượng cụ thể.',
+      'Hệ thống sẽ trả về giá trị chuỗi là "object", đây được coi là một lỗi thiết kế có tính lịch sử của ngôn ngữ JavaScript và vẫn được giữ lại để đảm bảo tính tương thích.',
+      'Hệ thống sẽ trả về giá trị chuỗi là "boolean" vì trong thực tế giá trị null thường xuyên được sử dụng trong các phép so sánh logic để điều hướng luồng thực thi.',
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -257,10 +257,10 @@ const questions = [
   {
     q: 'Kiểu dữ liệu "Symbol" được sử dụng chủ yếu nhằm mục đích gì?',
     opts: [
-      "Tạo ra các định danh duy nhất (unique identifiers) và không thể thay đổi, thường dùng làm khóa cho thuộc tính đối tượng để tránh xung đột.",
-      "Đại diện cho các giá trị logic đúng hoặc sai trong các cấu trúc điều kiện phức tạp.",
-      "Lưu trữ các chuỗi văn bản có độ dài lớn và chứa nhiều ký tự đặc biệt.",
-      "Thực hiện các phép tính toán học đòi hỏi độ chính xác cực cao đối với số thập phân.",
+      "Kiểu dữ liệu này được dùng để tạo ra các định danh duy nhất và không thể thay đổi, thường được sử dụng làm khóa cho các thuộc tính của đối tượng để tránh xung đột.",
+      "Kiểu dữ liệu này được dùng để đại diện cho các giá trị logic đúng hoặc sai trong các cấu trúc điều kiện phức tạp, thay thế cho kiểu dữ liệu boolean truyền thống trong một số trường hợp.",
+      "Kiểu dữ liệu này được dùng để lưu trữ các chuỗi văn bản có độ dài lớn và chứa nhiều ký tự đặc biệt phức tạp nhằm tối ưu hóa việc tìm kiếm thông tin trong mã nguồn.",
+      "Kiểu dữ liệu này được dùng để thực hiện các phép tính toán học đòi hỏi độ chính xác cực cao đối với các số thập phân có nhiều chữ số sau dấu phẩy trong các ứng dụng khoa học.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -268,10 +268,10 @@ const questions = [
   {
     q: 'Sự khác biệt cốt lõi giữa kiểu dữ liệu "undefined" và "null" là gì?',
     opts: [
-      "Null có nghĩa là biến chưa gán giá trị, còn Undefined là giá trị rỗng được lập trình viên gán vào.",
-      "Undefined có nghĩa là biến chưa được gán giá trị, còn Null là một giá trị rỗng được lập trình viên gán vào một cách có chủ đích.",
-      "Cả hai kiểu dữ liệu này thực tế đều giống hệt nhau về cách thức hoạt động.",
-      "Undefined dùng cho biến cục bộ, còn Null dùng cho biến toàn cục.",
+      "Giá trị Null có nghĩa là biến đó chưa hề được gán bất kỳ giá trị nào, còn Undefined là một giá trị rỗng được lập trình viên chủ đích gán vào biến để đánh dấu trạng thái.",
+      "Giá trị Undefined có nghĩa là biến chưa được gán giá trị, còn Null là một giá trị rỗng được lập trình viên gán vào biến một cách có chủ đích để biểu thị sự vắng mặt của đối tượng.",
+      "Cả hai kiểu dữ liệu này thực tế đều đại diện cho giá trị trống hoàn toàn nhưng chúng chỉ khác nhau ở cách thức khai báo cú pháp trong các phiên bản JavaScript khác nhau.",
+      "Giá trị Undefined thường chỉ được dùng cho các biến có phạm vi cục bộ, còn giá trị Null thường được ưu tiên sử dụng cho các biến có phạm vi hoạt động toàn cục trong ứng dụng.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -279,10 +279,10 @@ const questions = [
   {
     q: 'Kiểu dữ liệu "BigInt" được thiết kế để sử dụng trong trường hợp nào?',
     opts: [
-      "Lưu trữ các số thập phân có độ chính xác 15 chữ số sau dấu phẩy.",
-      "Tối ưu hóa việc quản lý bộ nhớ của mảng chứa số lượng rất lớn các số nguyên nhỏ.",
-      "Lưu trữ và thực hiện phép tính với các số nguyên có giá trị rất lớn, vượt quá giới hạn an toàn (Number.MAX_SAFE_INTEGER).",
-      "Thực hiện các phép toán logic giữa chuỗi văn bản và con số.",
+      "Được sử dụng để lưu trữ các số thập phân có độ chính xác cực cao, vượt quá giới hạn 15 chữ số sau dấu phẩy mà các kiểu dữ liệu số truyền thống có thể hỗ trợ được.",
+      "Được sử dụng để tối ưu hóa việc quản lý bộ nhớ của hệ thống khi cần lưu trữ các mảng chứa một số lượng rất lớn các số nguyên có kích thước nhỏ trong các ứng dụng web.",
+      "Được sử dụng để lưu trữ và thực hiện các phép tính với các số nguyên có giá trị rất lớn, vượt quá giới hạn an toàn tối đa của kiểu dữ liệu Number thông thường trong JavaScript.",
+      "Được sử dụng để thực hiện các phép toán logic phức tạp giữa các chuỗi văn bản dài và các con số, giúp tự động chuyển đổi kiểu dữ liệu một cách linh hoạt và an toàn hơn.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -290,10 +290,10 @@ const questions = [
   {
     q: "Template Literals (sử dụng dấu backtick `) mang lại ưu điểm gì so với chuỗi thông thường?",
     opts: [
-      "Cho phép nhúng biểu thức (interpolation) và hỗ trợ viết chuỗi trên nhiều dòng mà không cần ký tự nối.",
-      "Giúp chuỗi văn bản được thực thi nhanh hơn nhờ cơ chế nén dữ liệu tích hợp của V8.",
-      "Tự động mã hóa ký tự đặc biệt để ngăn chặn các cuộc tấn công script injection.",
-      "Ràng buộc kiểu dữ liệu của biến nhúng vào chuỗi phải luôn là kiểu string.",
+      "Cho phép lập trình viên nhúng trực tiếp các biểu thức vào trong chuỗi và hỗ trợ việc viết các chuỗi văn bản trên nhiều dòng một cách tự nhiên mà không cần ký tự nối.",
+      "Giúp các chuỗi văn bản được thực thi và hiển thị nhanh hơn đáng kể nhờ vào cơ chế nén dữ liệu tích hợp sẵn của công cụ thực thi mã lệnh V8 Engine của Google.",
+      "Tự động thực hiện việc mã hóa các ký tự đặc biệt có trong chuỗi để ngăn chặn hiệu quả các cuộc tấn công mã độc theo phương thức script injection vào hệ thống.",
+      "Thực hiện việc ràng buộc kiểu dữ liệu của tất cả các biến được nhúng vào chuỗi phải luôn luôn là kiểu dữ liệu chuỗi, nếu không hệ thống sẽ tự động báo lỗi ngay.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -301,10 +301,10 @@ const questions = [
   {
     q: "Cách thức nào sau đây được dùng để tạo ra một đối tượng (Object) trong JavaScript?",
     opts: [
-      "Sử dụng cặp ngoặc vuông [] bao quanh các cặp khóa và giá trị.",
-      "Sử dụng từ khóa new Object() nhưng không được phép chứa giá trị thuộc tính ban đầu.",
-      "Sử dụng cặp ngoặc nhọn {} để chứa các cặp thuộc tính và giá trị tương ứng (Object Literal).",
-      "Sử dụng cặp ngoặc đơn () để bao quanh các định nghĩa thuộc tính.",
+      "Lập trình viên sử dụng cặp ngoặc vuông [] để bao quanh danh sách các cặp khóa và giá trị liên quan nhằm định nghĩa cấu trúc dữ liệu cho một đối tượng cụ thể.",
+      'Lập trình viên sử dụng từ khóa "new Object()" nhưng bắt buộc không được phép chứa bất kỳ giá trị thuộc tính ban đầu nào bên trong các tham số khởi tạo của nó.',
+      "Lập trình viên sử dụng cặp ngoặc nhọn {} để chứa các cặp thuộc tính và giá trị tương ứng, đây là cách thức ngắn gọn và phổ biến nhất để khởi tạo một đối tượng.",
+      "Lập trình viên sử dụng cặp ngoặc đơn () để bao quanh các định nghĩa về thuộc tính của đối tượng, trong đó các thuộc tính phải được ngăn cách rõ ràng bởi dấu phẩy.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -312,10 +312,10 @@ const questions = [
   {
     q: "Đặc điểm đặc trưng nhất của kiểu dữ liệu tham chiếu (Reference Types) là gì?",
     opts: [
-      "Khi gán biến này cho biến khác, một bản sao dữ liệu độc lập sẽ được hệ thống tạo ra.",
-      "Biến chỉ lưu trữ địa chỉ bộ nhớ (pointer) dẫn đến dữ liệu thực tế; nhiều biến có thể cùng trỏ về một vùng dữ liệu.",
-      "Giá trị thực tế của biến được lưu trữ trực tiếp tại vị trí ô nhớ mà biến đó quản lý.",
-      "Dữ liệu tự động bị xóa khỏi bộ nhớ ngay sau khi không còn được gọi tên.",
+      "Khi thực hiện việc gán biến này cho một biến khác, một bản sao dữ liệu hoàn chỉnh và độc lập sẽ được hệ thống tạo ra tại một vùng nhớ hoàn toàn mới.",
+      "Biến thực tế chỉ lưu trữ một địa chỉ bộ nhớ (con trỏ) dẫn đến nơi chứa dữ liệu thực tế của đối tượng, do đó nhiều biến có thể cùng trỏ về một vùng dữ liệu duy nhất.",
+      "Giá trị thực tế của biến sẽ được hệ thống lưu trữ trực tiếp tại vị trí ô nhớ mà biến đó đang quản lý, giúp việc truy xuất dữ liệu diễn ra với tốc độ nhanh nhất.",
+      "Toàn bộ dữ liệu của biến sẽ tự động bị hệ thống xóa bỏ khỏi bộ nhớ ngay sau khi biến đó không còn được gọi tên trong bất kỳ đoạn mã lệnh nào của chương trình.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -323,21 +323,21 @@ const questions = [
   {
     q: 'Cơ chế "Hoisting" ảnh hưởng như thế nào đến việc khai báo biến với "var"?',
     opts: [
-      "Đẩy cả phần khai báo và phần gán giá trị khởi tạo của biến lên đầu phạm vi chương trình.",
-      "Tự động đẩy phần khai báo (declaration) lên đầu phạm vi nhưng giữ nguyên phần gán giá trị (assignment) tại vị trí cũ.",
-      "Ngăn cản hành vi sử dụng biến trước khi khai báo bằng cách báo lỗi ReferenceError.",
-      "Chuyển đổi tất cả biến var thành hằng số const để đảm bảo an toàn dữ liệu.",
+      "Hệ thống sẽ thực hiện việc đẩy cả phần khai báo và phần gán giá trị khởi tạo ban đầu của biến lên đầu phạm vi chạy của chương trình để sẵn sàng sử dụng.",
+      "Hệ thống sẽ tự động đẩy phần khai báo biến lên đầu phạm vi hoạt động của nó nhưng phần gán giá trị thực tế vẫn sẽ nằm nguyên tại vị trí ban đầu trong mã nguồn.",
+      "Hệ thống sẽ thực hiện việc ngăn cản mọi hành vi sử dụng biến trước khi lệnh khai báo thực tế được lập trình viên viết ra trong mã nguồn bằng cách báo lỗi lỗi.",
+      "Hệ thống sẽ tự động thực hiện việc chuyển đổi tất cả các biến được khai báo bằng từ khóa var thành các hằng số const để đảm bảo tính an toàn cho dữ liệu.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
   },
   {
-    q: 'Sự khác biệt chính giữa toán tử so sánh 2 dấu bằng "==" và 3 dấu bằng "===" là gì?',
+    q: 'Sự khác biệt chính giữa toán tử so sánh 2 dấu bằng "==" và 3 dấu bằng"===" là gì?',
     opts: [
-      "Toán tử == so sánh cả giá trị và kiểu dữ liệu, còn === chỉ so sánh giá trị.",
-      "Toán tử == chỉ so sánh giá trị sau khi ép kiểu (coercion), còn === so sánh nghiêm ngặt cả giá trị và kiểu dữ liệu.",
-      "Toán tử == dùng cho số, còn === dùng cho chuỗi văn bản.",
-      "Toán tử == nhanh hơn === vì không cần kiểm tra kiểu dữ liệu.",
+      'Toán tử "==" thực hiện so sánh cả về giá trị và kiểu dữ liệu của các đối tượng, trong khi đó "===" chỉ thực hiện việc so sánh giá trị mà bỏ qua kiểu dữ liệu.',
+      'Toán tử "==" chỉ thực hiện việc so sánh giá trị sau khi đã ép kiểu, còn "===" thực hiện so sánh nghiêm ngặt cả về giá trị và kiểu dữ liệu mà không ép kiểu.',
+      'Toán tử "==" chuyên được dùng để so sánh các kiểu dữ liệu dạng số, còn toán tử "===" được thiết kế riêng để sử dụng cho các kiểu dữ liệu dạng chuỗi văn bản.',
+      'Toán tử "==" có tốc độ thực thi nhanh hơn đáng kể so với toán tử "===" do hệ thống không cần phải thực hiện bước kiểm tra kiểu dữ liệu của các toán hạng.',
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -345,10 +345,10 @@ const questions = [
   {
     q: 'Kết quả của biểu thức "5" + 2 trong JavaScript sẽ trả về giá trị nào?',
     opts: [
-      'Số 7 vì JavaScript tự động chuyển chuỗi "5" sang định dạng số.',
-      "Undefined vì toán tử cộng không hỗ trợ xử lý kiểu dữ liệu khác biệt.",
-      'Chuỗi "52" vì khi có một toán hạng là chuỗi, JavaScript ưu tiên thực hiện phép nối chuỗi (concatenation).',
-      "Báo lỗi cú pháp vì không được cộng chuỗi với số.",
+      'Hệ thống sẽ trả về giá trị số 7 vì JavaScript có cơ chế tự động nhận diện và chuyển đổi chuỗi văn bản "5" sang định dạng số nguyên trước khi thực hiện phép tính.',
+      "Hệ thống sẽ trả về giá trị đặc biệt là undefined vì toán tử cộng mặc định không hỗ trợ việc xử lý đồng thời các kiểu dữ liệu khác biệt như chuỗi văn bản và con số.",
+      'Hệ thống sẽ trả về giá trị chuỗi văn bản "52" vì khi một trong hai toán hạng là chuỗi, JavaScript sẽ ưu tiên thực hiện phép nối các ký tự thay vì phép cộng số học.',
+      "Hệ thống sẽ thông báo một lỗi cú pháp nghiêm trọng vì ngôn ngữ JavaScript không cho phép thực hiện các phép toán cộng giữa hai kiểu dữ liệu khác nhau hoàn toàn.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -356,10 +356,10 @@ const questions = [
   {
     q: 'Kết quả của biểu thức "5" - 2 trong JavaScript sẽ trả về giá trị nào?',
     opts: [
-      'Chuỗi "5-2".',
-      'Số 3 vì khác với phép cộng, toán tử trừ sẽ buộc JavaScript ép kiểu chuỗi "5" sang số để tính toán.',
-      'Chuỗi "3".',
-      "Giá trị NaN (Not a Number).",
+      'Hệ thống sẽ trả về giá trị chuỗi văn bản là "5-2" vì đây được coi là cách xử lý mặc định của ngôn ngữ đối với các chuỗi văn bản chứa các ký tự toán học.',
+      'Hệ thống sẽ trả về giá trị số 3 vì khác với phép cộng, toán tử trừ sẽ buộc JavaScript phải tự động ép kiểu chuỗi "5" sang định dạng số để thực hiện phép toán số học.',
+      'Hệ thống sẽ trả về giá trị chuỗi văn bản "3" vì JavaScript thực hiện phép trừ số học trước rồi sau đó mới tự động chuyển đổi kết quả cuối cùng sang định dạng chuỗi.',
+      "Hệ thống sẽ trả về giá trị đặc biệt NaN (Not a Number) vì toán tử trừ về nguyên tắc không thể làm việc với các toán hạng có kiểu dữ liệu là chuỗi văn bản.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -367,10 +367,10 @@ const questions = [
   {
     q: "Toán tử Logic Nullish Coalescing (??) hoạt động theo nguyên lý nào?",
     opts: [
-      "Trả về vế phải nếu vế trái là 'falsy' (bao gồm 0, false, chuỗi rỗng).",
-      "Thực hiện phép AND nghiêm ngặt giữa hai vế.",
-      "Trả về vế bên phải chỉ khi vế trái là null hoặc undefined.",
-      "Luôn trả về vế trái nếu nó là một đối tượng hoặc mảng hợp lệ.",
+      'Toán tử này sẽ trả về giá trị ở vế bên phải nếu giá trị ở vế bên trái được coi là "falsy" trong JavaScript, bao gồm cả số 0, giá trị false, hoặc một chuỗi văn bản rỗng.',
+      "Toán tử này thực hiện một phép so sánh logic AND nghiêm ngặt giữa hai vế của biểu thức và sau đó sẽ trả về kết quả cuối cùng dưới định dạng kiểu dữ liệu boolean.",
+      'Toán tử này sẽ trả về giá trị ở vế bên phải chỉ khi và chỉ khi giá trị ở vế bên trái có giá trị chính xác là "null" hoặc "undefined", các giá trị khác sẽ bị bỏ qua.',
+      "Toán tử này sẽ luôn luôn trả về giá trị ở vế bên trái nếu vế trái đó đang chứa một đối tượng hợp lệ hoặc một mảng dữ liệu bất kỳ mà không quan tâm đến vế bên phải.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -378,10 +378,10 @@ const questions = [
   {
     q: 'Kết quả thực tế của phép so sánh "true == 1" trong JavaScript là gì?',
     opts: [
-      "False vì một bên là boolean, một bên là number.",
-      "True vì trong phép so sánh không nghiêm ngặt, true được ép kiểu thành số 1.",
-      "Undefined vì đây là phép so sánh không hợp lệ.",
-      "Báo lỗi thực thi nghiêm trọng.",
+      "Kết quả trả về là giá trị false vì về bản chất một bên là kiểu dữ liệu logic boolean còn bên còn lại là kiểu dữ liệu số nguyên, chúng không thể bằng nhau.",
+      "Kết quả trả về là giá trị true vì trong phép so sánh không nghiêm ngặt, JavaScript sẽ thực hiện ép kiểu giá trị boolean true thành số 1 để tiến hành so sánh giá trị.",
+      "Kết quả trả về là giá trị undefined vì đây được coi là một phép so sánh không hợp lệ và không được khuyến khích sử dụng trong các quy chuẩn lập trình hiện đại.",
+      "Hệ thống sẽ thông báo một lỗi thực thi nghiêm trọng vì hai kiểu dữ liệu hoàn toàn khác biệt này không được phép tham gia trực tiếp vào cùng một phép so sánh.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -389,10 +389,10 @@ const questions = [
   {
     q: 'Phép toán so sánh liên tiếp "5 > 3 > 2" sẽ trả về kết quả cuối cùng là gì?',
     opts: [
-      "Báo lỗi SyntaxError.",
-      "True vì 5 lớn hơn 3 và 3 lớn hơn 2.",
-      "False vì 5 > 3 là true (1), sau đó so sánh 1 > 2 kết quả là false.",
-      "Số 1.",
+      "Hệ thống sẽ báo lỗi SyntaxError vì ngôn ngữ JavaScript hiện tại không hỗ trợ việc thực hiện nhiều phép toán so sánh liên tiếp trên cùng một dòng mã lệnh.",
+      "Kết quả trả về là true vì đây là một dãy các phép so sánh giảm dần hoàn toàn đúng về mặt toán học và JavaScript sẽ xử lý toàn bộ dãy này cùng một lúc.",
+      "Kết quả trả về là false vì hệ thống thực hiện so sánh 5 > 3 trước (kết quả là true), sau đó tiếp tục so sánh giá trị true (số 1) với số 2, dẫn đến kết quả sai.",
+      "Kết quả trả về là giá trị số 1 vì kết quả của các phép so sánh logic cuối cùng sẽ được hệ thống tự động ép kiểu về định dạng số nguyên nhỏ nhất để lưu trữ.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -400,10 +400,10 @@ const questions = [
   {
     q: 'Toán tử "spread" (biểu thị bằng dấu ...) có tác dụng gì khi làm việc với mảng?',
     opts: [
-      "Gộp tất cả các phần tử thành một chuỗi văn bản duy nhất.",
-      "Đảo ngược hoàn toàn thứ tự các phần tử trong mảng.",
-      "Trải (unpack) các phần tử của mảng vào một mảng mới hoặc danh sách đối số của hàm.",
-      "Tự động tìm kiếm và xóa bỏ các phần tử trùng lặp.",
+      "Toán tử này được sử dụng để thực hiện việc gộp tất cả các phần tử đơn lẻ có trong mảng thành một chuỗi văn bản duy nhất phục vụ cho việc hiển thị dữ liệu.",
+      "Toán tử này được sử dụng để đảo ngược hoàn toàn thứ tự của các phần tử trong mảng hiện tại mà không gây ra bất kỳ sự thay đổi nào đối với dữ liệu của mảng gốc.",
+      'Toán tử này được sử dụng để "trải" các phần tử của một mảng hiện có vào trong một mảng mới hoặc truyền chúng vào danh sách các đối số của một hàm số.',
+      "Toán tử này được sử dụng để thực hiện việc tìm kiếm và xóa bỏ tất cả các phần tử dữ liệu trùng lặp có trong mảng một cách hoàn toàn tự động và nhanh chóng.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -411,10 +411,10 @@ const questions = [
   {
     q: 'Kết quả trả về của biểu thức "typeof NaN" trong JavaScript là gì?',
     opts: [
-      'Chuỗi "NaN".',
-      "Chuỗi \"number\" mặc dù ý nghĩa là 'Not a Number'.",
-      'Chuỗi "string".',
-      'Chuỗi "undefined".',
+      'Hệ thống trả về giá trị chuỗi là "NaN" vì đây là một giá trị toán học đặc biệt và không được xếp vào bất kỳ kiểu dữ liệu cơ bản nào của ngôn ngữ lập trình.',
+      'Hệ thống trả về giá trị chuỗi là "number" mặc dù ý nghĩa thực tế của ký hiệu này là "Không phải là một số" (Not a Number) trong các phép tính toán học.',
+      'Hệ thống trả về giá trị chuỗi là "string" vì NaN thường xuất hiện khi lập trình viên thực hiện việc ép kiểu từ chuỗi văn bản sang số không thành công.',
+      'Hệ thống trả về giá trị chuỗi là "undefined" vì giá trị này thường chỉ xuất hiện khi các phép tính toán học bị thất bại hoặc không thể cho ra kết quả thực tế.',
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -422,10 +422,10 @@ const questions = [
   {
     q: 'Toán tử "logical OR" (||) sẽ trả về giá trị thực tế như thế nào?',
     opts: [
-      "Trả về giá trị 'truthy' đầu tiên hoặc giá trị cuối cùng nếu tất cả đều là 'falsy'.",
-      "Luôn trả về boolean true hoặc false.",
-      "Trả về giá trị rỗng nếu một vế không chứa dữ liệu chuỗi hoặc số.",
-      "Trả về giá trị cuối cùng nếu vế đầu tiên là true.",
+      'Toán tử này sẽ trả về giá trị đầu tiên được coi là "truthy" hoặc sẽ trả về giá trị cuối cùng trong biểu thức nếu tất cả các giá trị trước đó đều là "falsy".',
+      "Toán tử này sẽ luôn luôn trả về một giá trị kiểu dữ liệu boolean (true hoặc false) sau khi đã thực hiện việc kiểm tra logic giữa hai vế của biểu thức đó.",
+      "Toán tử này sẽ trả về một giá trị rỗng nếu một trong hai vế của biểu thức không chứa bất kỳ dữ liệu nào thuộc kiểu chuỗi văn bản hoặc định dạng số nguyên.",
+      "Toán tử này sẽ trả về giá trị cuối cùng nếu vế đầu tiên của biểu thức là true để hệ thống có thể tiếp tục thực hiện việc kiểm tra các điều kiện logic khác.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -433,10 +433,10 @@ const questions = [
   {
     q: 'Kỹ thuật gán giá trị "Destructuring assignment" được sử dụng nhằm mục đích gì?',
     opts: [
-      "Phá hủy đối tượng cũ để giải phóng bộ nhớ.",
-      "Gộp nhiều biến đơn lẻ thành một đối tượng duy nhất.",
-      "Trích xuất dữ liệu trực tiếp từ mảng hoặc đối tượng vào các biến riêng biệt một cách ngắn gọn.",
-      "Mã hóa các thuộc tính của đối tượng thành chuỗi bảo mật.",
+      "Kỹ thuật này được dùng để phá hủy các đối tượng cũ không còn sử dụng nhằm mục đích giải phóng bộ nhớ hệ thống cho các biến mới chuẩn bị được khởi tạo.",
+      "Kỹ thuật này được dùng để gộp nhiều biến đơn lẻ có các kiểu dữ liệu khác nhau thành một đối tượng duy nhất nhằm mục đích lưu trữ dữ liệu lâu dài trong ứng dụng.",
+      "Kỹ thuật này được dùng để trích xuất dữ liệu trực tiếp từ các mảng hoặc các đối tượng vào trong các biến riêng biệt một cách nhanh chóng và cực kỳ ngắn gọn.",
+      "Kỹ thuật này được dùng để thực hiện việc mã hóa các thuộc tính của đối tượng thành các chuỗi ký tự bảo mật mà người dùng không thể truy cập trực tiếp được.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -444,10 +444,10 @@ const questions = [
   {
     q: 'Vòng lặp "for...in" có sự khác biệt cốt lõi nào so với vòng lặp "for...of"?',
     opts: [
-      "Vòng lặp for...in được dùng để lặp qua các tên thuộc tính (keys) của đối tượng, còn for...of dùng để lặp qua các giá trị thực tế (values) của các đối tượng có thể lặp. [cite: 218]",
-      "Vòng lặp for...in chỉ có thể sử dụng cho mảng dữ liệu, còn vòng lặp for...of được thiết kế chuyên biệt chỉ dành cho các đối tượng có định dạng kiểu dữ liệu JSON. [cite: 219]",
-      "Vòng lặp for...in chuyên dùng để lặp qua các giá trị thực tế của phần tử, trong khi đó for...of được thiết kế để lặp qua các chỉ số vị trí của mảng dữ liệu. [cite: 220]",
-      "Thực tế không có bất kỳ sự khác biệt nào giữa hai loại vòng lặp này. [cite: 221]",
+      "Vòng lặp for...in được dùng để lặp qua các tên thuộc tính (keys) của đối tượng, còn for...of dùng để lặp qua các giá trị thực tế (values) của các đối tượng có thể lặp.",
+      "Vòng lặp for...in chỉ có thể sử dụng cho mảng dữ liệu, còn vòng lặp for...of được thiết kế chuyên biệt chỉ dành cho các đối tượng có định dạng kiểu dữ liệu JSON.",
+      "Vòng lặp for...in chuyên dùng để lặp qua các giá trị thực tế của phần tử, trong khi đó for...of được thiết kế để lặp qua các chỉ số vị trí của mảng dữ liệu.",
+      "Thực tế không có bất kỳ sự khác biệt nào giữa hai loại vòng lặp này, chúng hoàn toàn có thể được dùng để thay thế cho nhau trong mọi trường hợp lập trình thực tế.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -455,10 +455,10 @@ const questions = [
   {
     q: 'Những giá trị nào sau đây được JavaScript coi là điều kiện "falsy" khi kiểm tra logic?',
     opts: [
-      'Bao gồm các giá trị: false, số 0, chuỗi văn bản rỗng (""), giá trị null, giá trị undefined và giá trị toán học đặc biệt không phải số (NaN). [cite: 223]',
-      "Bao gồm tất cả các con số có giá trị âm và các mảng dữ liệu hiện tại không chứa bất kỳ một phần tử dữ liệu thực tế nào bên trong chúng. [cite: 224]",
-      "Chỉ bao gồm các biến chưa từng được khai báo trong mã nguồn hoặc các đối tượng phức tạp vừa bị gán lại bằng một giá trị hoàn toàn rỗng. [cite: 225]",
-      "Chỉ bao gồm duy nhất giá trị logic là false và giá trị số 0 xuất hiện trong các phép tính toán học của chương trình ứng dụng web. [cite: 226]",
+      'Điều kiện này bao gồm các giá trị: false, số 0, chuỗi văn bản rỗng (""), giá trị null, giá trị undefined và giá trị toán học đặc biệt không phải số (NaN).',
+      "Điều kiện này bao gồm tất cả các con số có giá trị âm và các mảng dữ liệu hiện tại không chứa bất kỳ một phần tử dữ liệu thực tế nào bên trong chúng.",
+      "Điều kiện này chỉ bao gồm các biến chưa từng được khai báo trong mã nguồn hoặc các đối tượng phức tạp vừa bị gán lại bằng một giá trị hoàn toàn rỗng.",
+      "Điều kiện này chỉ bao gồm duy nhất giá trị logic là false và giá trị số 0 xuất hiện trong các phép tính toán học của chương trình ứng dụng web.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -466,10 +466,10 @@ const questions = [
   {
     q: 'Lệnh "break" thực hiện chức năng gì khi được đặt bên trong một vòng lặp?',
     opts: [
-      "Lệnh này thực hiện việc tạm dừng toàn bộ chương trình và đợi cho đến khi người dùng thực hiện nhấn một phím bất kỳ trên bàn phím. [cite: 228]",
-      "Lệnh này sẽ dừng lần lặp hiện tại ngay lập tức và chuyển sang thực hiện lần lặp kế tiếp của chính vòng lặp đó. [cite: 229]",
-      "Lệnh này sẽ kết thúc hoàn toàn hoạt động của vòng lặp chứa nó và ngay lập tức chuyển sang thực thi các câu lệnh tiếp theo nằm bên ngoài khối lệnh vòng lặp. [cite: 230]",
-      "Lệnh này sẽ thoát khỏi hàm số chứa vòng lặp đó và tự động trả về một giá trị đặc biệt là undefined. [cite: 231]",
+      "Lệnh này thực hiện việc tạm dừng toàn bộ chương trình và đợi cho đến khi người dùng thực hiện nhấn một phím bất kỳ trên bàn phím để có thể tiếp tục chạy.",
+      "Lệnh này sẽ dừng lần lặp hiện tại ngay lập tức và chuyển sang thực hiện lần lặp kế tiếp của chính vòng lặp đó mà không thoát ra khỏi cấu trúc lặp.",
+      "Lệnh này sẽ kết thúc hoàn toàn hoạt động của vòng lặp chứa nó và ngay lập tức chuyển sang thực thi các câu lệnh tiếp theo nằm bên ngoài khối lệnh vòng lặp.",
+      "Lệnh này sẽ thoát khỏi hàm số chứa vòng lặp đó và tự động trả về một giá trị đặc biệt là undefined cho vị trí đã thực hiện lời gọi hàm trong mã nguồn.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -477,10 +477,10 @@ const questions = [
   {
     q: 'Lệnh "continue" thực hiện chức năng gì khi được đặt bên trong một vòng lặp?',
     opts: [
-      "Lệnh này sẽ bỏ qua toàn bộ các câu lệnh còn lại trong lần lặp hiện tại và ngay lập tức bắt đầu một lần lặp mới từ đầu với giá trị điều kiện kế tiếp. [cite: 233]",
-      "Lệnh này sẽ thực hiện việc lưu lại toàn bộ trạng thái hiện tại của vòng lặp vào bộ nhớ đệm hệ thống để lập trình viên có thể quay lại sau đó. [cite: 234]",
-      "Lệnh này sẽ kết thúc hoàn toàn hoạt động của vòng lặp và đảm bảo rằng không có thêm bất kỳ lần lặp nào khác được thực hiện. [cite: 235]",
-      "Lệnh này thực hiện việc tăng tốc độ thực thi của vòng lặp bằng cách bỏ qua tất cả các bước kiểm tra điều kiện logic phức tạp. [cite: 236]",
+      "Lệnh này sẽ bỏ qua toàn bộ các câu lệnh còn lại trong lần lặp hiện tại và ngay lập tức bắt đầu một lần lặp mới từ đầu với giá trị điều kiện kế tiếp.",
+      "Lệnh này sẽ thực hiện việc lưu lại toàn bộ trạng thái hiện tại của vòng lặp vào bộ nhớ đệm hệ thống để lập trình viên có thể quay lại vị trí này sau đó.",
+      "Lệnh này sẽ kết thúc hoàn toàn hoạt động của vòng lặp và đảm bảo rằng không có thêm bất kỳ lần lặp nào khác được thực hiện sau thời điểm lệnh này được gọi.",
+      "Lệnh này thực hiện việc tăng tốc độ thực thi của vòng lặp bằng cách bỏ qua tất cả các bước kiểm tra điều kiện logic phức tạp có trong cấu trúc của vòng lặp đó.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -488,10 +488,10 @@ const questions = [
   {
     q: 'Cấu trúc điều khiển "switch" thực hiện việc so sánh các trường hợp (cases) theo cách thức nào?',
     opts: [
-      "Cấu trúc này sử dụng cơ chế so sánh lỏng lẻo (toán tử ==) để hệ thống có thể tự động thực hiện việc ép kiểu các giá trị. [cite: 238]",
-      "Cấu trúc này sử dụng cơ chế so sánh nghiêm ngặt (toán tử ===) nhằm đảm bảo rằng các giá trị so sánh phải khớp hoàn toàn cả về mặt giá trị lẫn kiểu dữ liệu. ",
-      "Cấu trúc này chỉ có khả năng thực hiện việc so sánh các giá trị thuộc kiểu dữ liệu số nguyên. [cite: 240]",
-      "Cấu trúc này thực hiện việc so sánh dựa trên tổng độ dài của chuỗi văn bản nếu các trường hợp được định nghĩa là chuỗi. [cite: 241]",
+      "Cấu trúc này sử dụng cơ chế so sánh lỏng lẻo (toán tử ==) để hệ thống có thể tự động thực hiện việc ép kiểu các giá trị trong quá trình kiểm tra logic.",
+      "Cấu trúc này sử dụng cơ chế so sánh nghiêm ngặt (toán tử ===) nhằm đảm bảo rằng các giá trị so sánh phải khớp hoàn toàn cả về mặt giá trị lẫn kiểu dữ liệu.",
+      "Cấu trúc này chỉ có khả năng thực hiện việc so sánh các giá trị thuộc kiểu dữ liệu số nguyên, nó hoàn toàn không hỗ trợ cho các kiểu dữ liệu dạng chuỗi hay boolean.",
+      "Cấu trúc này thực hiện việc so sánh dựa trên tổng độ dài của chuỗi văn bản nếu như các trường hợp được lập trình viên định nghĩa là các kiểu dữ liệu dạng chuỗi.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -499,10 +499,10 @@ const questions = [
   {
     q: 'Vòng lặp "do...while" có điểm khác biệt cốt lõi nào so với vòng lặp "while" truyền thống?',
     opts: [
-      "Vòng lặp do...while sẽ luôn luôn thực hiện khối lệnh bên trong ít nhất là một lần trước khi tiến hành việc kiểm tra điều kiện. [cite: 243]",
-      "Vòng lặp do...while được chứng minh là có tốc độ thực thi nhanh hơn vòng lặp while thông thường. [cite: 244]",
-      "Vòng lặp do...while sẽ thực hiện việc kiểm tra điều kiện trước rồi sau đó mới quyết định có thực hiện các câu lệnh bên trong hay không. [cite: 245]",
-      "Vòng lặp do...while hoàn toàn không cho phép lập trình viên sử dụng các lệnh điều hướng như break hoặc continue. [cite: 246]",
+      "Vòng lặp do...while sẽ luôn luôn thực hiện khối lệnh bên trong ít nhất là một lần trước khi hệ thống tiến hành việc kiểm tra điều kiện để tiếp tục hay dừng lại.",
+      "Vòng lặp do...while được chứng minh là có tốc độ thực thi nhanh hơn vòng lặp while thông thường nhờ vào cơ chế tối ưu hóa đặc biệt của các trình duyệt hiện đại.",
+      "Vòng lặp do...while sẽ thực hiện việc kiểm tra điều kiện trước rồi sau đó mới quyết định có thực hiện các câu lệnh bên trong khối lệnh của nó hay không.",
+      "Vòng lặp do...while hoàn toàn không cho phép lập trình viên sử dụng các lệnh điều hướng như break hoặc continue bên trong thân của cấu trúc vòng lặp đó.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -510,10 +510,10 @@ const questions = [
   {
     q: 'Điều gì sẽ xảy ra nếu lập trình viên thiếu lệnh "break" trong một khối "case" của cấu trúc "switch"?',
     opts: [
-      "Chương trình sẽ tiếp tục thực hiện tất cả các câu lệnh có trong các case tiếp theo bất kể điều kiện có khớp hay không cho đến khi gặp lệnh break. [cite: 248]",
-      "Toàn bộ chương trình sẽ báo một lỗi cú pháp nghiêm trọng và hệ thống sẽ không thể tiếp tục thực thi đoạn mã switch đó. [cite: 249]",
-      "Chương trình ứng dụng sẽ tự động thoát khỏi cấu trúc switch ngay lập tức sau khi đã thực hiện xong các câu lệnh có trong case vừa khớp. [cite: 250]",
-      "Chương trình sẽ tự động quay lại thực hiện lại từ case đầu tiên của cấu trúc switch theo một vòng lặp vô tận. [cite: 251]",
+      "Chương trình sẽ tiếp tục thực hiện tất cả các câu lệnh có trong các case tiếp theo bất kể điều kiện có khớp hay không cho đến khi gặp lệnh break (hiệu ứng fall-through).",
+      "Toàn bộ chương trình sẽ báo một lỗi cú pháp nghiêm trọng và hệ thống sẽ không thể tiếp tục thực thi đoạn mã switch đó cho đến khi lỗi được sửa chữa.",
+      "Chương trình ứng dụng sẽ tự động thoát khỏi cấu trúc switch ngay lập tức sau khi đã thực hiện xong các câu lệnh có trong case vừa khớp với điều kiện.",
+      "Chương trình sẽ tự động quay lại thực hiện lại từ case đầu tiên của cấu trúc switch theo một vòng lặp vô tận cho đến khi bộ nhớ máy tính bị quá tải.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -521,10 +521,10 @@ const questions = [
   {
     q: "Toán tử Ternary (ba ngôi) thường được sử dụng nhằm mục đích thay thế cho cấu trúc nào?",
     opts: [
-      "Toán tử này được dùng để thay thế cho cấu trúc điều kiện if...else đơn giản, thường dùng để gán nhanh giá trị cho một biến. [cite: 253]",
-      "Toán tử này được dùng để thay thế hoàn toàn cho vòng lặp for khi lập trình viên cần thực hiện việc duyệt qua các mảng. [cite: 254]",
-      "Toán tử này được dùng để thay thế cho việc phải khai báo các hàm số phức tạp bằng các biểu thức toán học ngắn gọn. [cite: 255]",
-      "Toán tử này được dùng để thay thế hoàn toàn cho cấu trúc try...catch khi lập trình viên cần xử lý các lỗi đơn giản. [cite: 256]",
+      "Toán tử này được dùng để thay thế cho cấu trúc điều kiện if...else đơn giản, thường dùng để gán nhanh giá trị cho một biến hoặc trả về một kết quả cụ thể.",
+      "Toán tử này được dùng để thay thế hoàn toàn cho vòng lặp for khi lập trình viên cần thực hiện việc duyệt qua các mảng dữ liệu có kích thước phần tử nhỏ.",
+      "Toán tử này được dùng để thay thế cho việc phải khai báo các hàm số phức tạp bằng các biểu thức toán học ngắn gọn được viết trực tiếp trên một dòng mã.",
+      "Toán tử này được dùng để thay thế hoàn toàn cho cấu trúc try...catch khi lập trình viên cần xử lý các lỗi đơn giản phát sinh trong quá trình vận hành chương trình.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -532,10 +532,10 @@ const questions = [
   {
     q: 'Các biểu thức nằm trong câu lệnh "if" sẽ được hệ thống ép kiểu về dạng nào để kiểm tra?',
     opts: [
-      "Hệ thống sẽ ép kiểu về dạng Number (số) để kiểm tra xem giá trị thực tế của biểu thức đó có khác giá trị số 0 hay không. [cite: 258]",
-      "Hệ thống sẽ giữ nguyên kiểu dữ liệu ban đầu của biểu thức và chỉ chấp nhận các biểu thức đã được định dạng sẵn là Boolean. [cite: 259]",
-      "Hệ thống sẽ ép kiểu về dạng String (chuỗi) để thực hiện việc so sánh tổng độ dài của nội dung có bên trong biểu thức. [cite: 260]",
-      'Hệ thống sẽ ép kiểu về dạng Boolean để xác định xem giá trị của biểu thức đó thuộc nhóm giá trị "truthy" hay thuộc nhóm giá trị "falsy". [cite: 261]',
+      "Hệ thống sẽ ép kiểu về dạng Number (số) để kiểm tra xem giá trị thực tế của biểu thức đó có khác giá trị số 0 hay không nhằm điều hướng luồng chương trình.",
+      "Hệ thống sẽ giữ nguyên kiểu dữ liệu ban đầu của biểu thức và chỉ chấp nhận các biểu thức đã được định dạng sẵn là kiểu dữ liệu Boolean từ trước.",
+      "Hệ thống sẽ ép kiểu về dạng String (chuỗi) để thực hiện việc so sánh tổng độ dài của nội dung có bên trong biểu thức trước khi đưa ra quyết định logic.",
+      'Hệ thống sẽ ép kiểu về dạng Boolean để xác định xem giá trị của biểu thức đó thuộc nhóm giá trị "truthy" hay thuộc nhóm giá trị "falsy" trong JavaScript.',
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 3,
@@ -543,10 +543,10 @@ const questions = [
   {
     q: "Cách thức phổ biến nhất để lặp qua các thành phần của một đối tượng (Object) thông thường là gì?",
     opts: [
-      "Lập trình viên sử dụng vòng lặp for...in để hệ thống có thể truy cập lần lượt vào các tên thuộc tính (keys) của đối tượng. [cite: 263]",
-      "Lập trình viên sử dụng vòng lặp for...of trực tiếp vì đối tượng trong JavaScript mặc định là một kiểu dữ liệu có khả năng lặp được. [cite: 264]",
-      "Lập trình viên sử dụng phương thức .forEach() vì phương thức này đã được tích hợp sẵn trên tất cả các đối tượng. [cite: 265]",
-      "Lập trình viên sử dụng vòng lặp while kết hợp với một biến chỉ số tăng dần tương tự như cách thức lặp qua các phần tử mảng. [cite: 266]",
+      "Lập trình viên sử dụng vòng lặp for...in để hệ thống có thể truy cập lần lượt vào các tên thuộc tính (keys) hiện có của đối tượng để xử lý dữ liệu bên trong.",
+      "Lập trình viên sử dụng vòng lặp for...of trực tiếp vì đối tượng trong JavaScript mặc định là một kiểu dữ liệu có khả năng lặp được như mảng dữ liệu.",
+      "Lập trình viên sử dụng phương thức .forEach() vì phương thức này đã được tích hợp sẵn trên tất cả các đối tượng trong ngôn ngữ lập trình JavaScript hiện nay.",
+      "Lập trình viên sử dụng vòng lặp while kết hợp với một biến chỉ số tăng dần tương tự như cách thức lặp qua các phần tử có trong một mảng dữ liệu thông thường.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -554,10 +554,10 @@ const questions = [
   {
     q: 'Phương thức "map()" của mảng trong JavaScript có đặc điểm đặc trưng nào sau đây?',
     opts: [
-      "Thực hiện việc tính toán và trả về một giá trị duy nhất (ví dụ như tổng số hoặc một chuỗi) từ tất cả các phần tử. [cite: 269]",
-      "Sẽ thay đổi trực tiếp các giá trị của mảng cũ dựa trên kết quả trả về của một hàm callback mà không tạo ra vùng nhớ mới. [cite: 270]",
-      "Sẽ tạo ra một mảng mới hoàn toàn, trong đó mỗi phần tử là kết quả của việc thực thi hàm callback trên từng phần tử tương ứng của mảng cũ. ",
-      "Thực hiện việc loại bỏ tất cả các phần tử không thỏa mãn một điều kiện cụ thể và trả về một mảng mới có kích thước nhỏ hơn. [cite: 272]",
+      "Phương thức này thực hiện việc tính toán và trả về một giá trị duy nhất (ví dụ như tổng số hoặc một chuỗi) từ tất cả các phần tử hiện có trong mảng dữ liệu.",
+      "Phương thức này sẽ thay đổi trực tiếp các giá trị của mảng cũ dựa trên kết quả trả về của một hàm callback mà không tạo ra thêm bất kỳ vùng nhớ mới nào.",
+      "Phương thức này sẽ tạo ra một mảng mới hoàn toàn, trong đó mỗi phần tử là kết quả của việc thực thi hàm callback trên từng phần tử tương ứng của mảng cũ.",
+      "Phương thức này thực hiện việc loại bỏ tất cả các phần tử không thỏa mãn một điều kiện cụ thể và trả về một mảng mới có kích thước phần tử nhỏ hơn mảng ban đầu.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -565,10 +565,10 @@ const questions = [
   {
     q: 'Phương thức "filter()" của mảng thường được lập trình viên sử dụng nhằm mục đích gì?',
     opts: [
-      "Sắp xếp lại toàn bộ các phần tử trong mảng theo một thứ tự tăng dần hoặc giảm dần dựa trên giá trị của các phần tử đó. [cite: 274]",
-      "Chèn thêm một phần tử dữ liệu mới vào một vị trí bất kỳ trong mảng mà không gây ra sự mất mát dữ liệu cho các phần tử xung quanh. [cite: 275]",
-      "Sẽ trả về một mảng mới chỉ bao gồm các phần tử thỏa mãn được một điều kiện logic nhất định được định nghĩa bên trong hàm callback. ",
-      "Tìm kiếm và trả về phần tử dữ liệu đầu tiên được tìm thấy trong mảng mà khớp hoàn toàn với giá trị đã được yêu cầu. [cite: 277]",
+      "Phương thức này được dùng để sắp xếp lại toàn bộ các phần tử trong mảng theo một thứ tự tăng dần hoặc giảm dần dựa trên giá trị của các phần tử đó.",
+      "Phương thức này được dùng để chèn thêm một phần tử dữ liệu mới vào một vị trí bất kỳ trong mảng mà không gây ra sự mất mát dữ liệu cho các phần tử cũ xung quanh.",
+      "Phương thức này sẽ trả về một mảng mới chỉ bao gồm các phần tử thỏa mãn được một điều kiện logic nhất định được định nghĩa bên trong hàm callback.",
+      "Phương thức này được dùng để tìm kiếm và trả về phần tử dữ liệu đầu tiên được tìm thấy trong mảng mà khớp hoàn toàn với giá trị đã được người dùng yêu cầu.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -576,10 +576,10 @@ const questions = [
   {
     q: 'Sự khác biệt chính giữa hai phương thức "push()" và "unshift()" khi làm việc với mảng là gì?',
     opts: [
-      "Push chỉ được dùng cho các mảng chứa dữ liệu dạng số, trong khi Unshift chỉ được thiết kế để sử dụng cho các mảng chứa dữ liệu chuỗi. [cite: 279]",
-      "Push thực hiện thêm phần tử vào vị trí đầu tiên của mảng, trong khi đó Unshift lại thực hiện thêm phần tử vào vị trí cuối cùng của mảng. [cite: 280]",
-      "Cả hai đều thực hiện thêm phần tử vào cuối mảng nhưng Push trả về một mảng mới hoàn toàn còn Unshift thì thay đổi trên mảng gốc. [cite: 281]",
-      "Push thực hiện thêm phần tử vào vị trí cuối cùng của mảng, trong khi đó Unshift lại thực hiện thêm phần tử mới vào vị trí đầu tiên. [cite: 282]",
+      "Phương thức Push chỉ được dùng cho các mảng chứa dữ liệu dạng số, trong khi Unshift chỉ được thiết kế để sử dụng cho các mảng chứa dữ liệu là chuỗi văn bản.",
+      "Phương thức Push thực hiện thêm phần tử vào vị trí đầu tiên của mảng, trong khi đó Unshift lại thực hiện thêm phần tử vào vị trí cuối cùng của mảng dữ liệu.",
+      "Cả hai đều thực hiện thêm phần tử vào cuối mảng nhưng Push sẽ trả về một mảng mới hoàn toàn còn Unshift thì chỉ thực hiện thay đổi trên mảng gốc hiện có.",
+      "Phương thức Push thực hiện thêm phần tử vào vị trí cuối cùng của mảng, trong khi đó Unshift lại thực hiện thêm phần tử mới vào vị trí đầu tiên của mảng dữ liệu.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 3,
@@ -587,10 +587,10 @@ const questions = [
   {
     q: 'Phương thức "reduce()" của mảng thường được áp dụng hiệu quả nhất trong trường hợp nào?',
     opts: [
-      "Áp dụng khi lập trình viên cần thực hiện việc giảm kích thước vật lý của mảng bằng cách xóa bỏ nhanh các phần tử nằm ở vị trí cuối. [cite: 284]",
-      "Áp dụng khi lập trình viên cần thực hiện việc lặp qua mảng chỉ để hiển thị dữ liệu ra màn hình giao diện mà không có nhu cầu trả về giá trị. [cite: 285]",
-      "Áp dụng khi lập trình viên cần chuyển đổi toàn bộ mảng thành một giá trị đơn nhất hoặc một đối tượng tổng hợp từ dữ liệu tất cả phần tử. [cite: 286]",
-      "Áp dụng khi lập trình viên cần thực hiện việc tìm kiếm vị trí chỉ số (index) chính xác của một phần tử dữ liệu cụ thể nào đó. [cite: 287]",
+      "Áp dụng khi lập trình viên cần thực hiện việc giảm kích thước vật lý của mảng bằng cách xóa bỏ nhanh các phần tử dữ liệu nằm ở những vị trí cuối cùng của mảng.",
+      "Áp dụng khi lập trình viên cần thực hiện việc lặp qua mảng chỉ để hiển thị dữ liệu ra màn hình giao diện mà không có nhu cầu trả về thêm bất kỳ giá trị nào khác.",
+      "Áp dụng khi lập trình viên cần chuyển đổi toàn bộ mảng thành một giá trị đơn nhất hoặc một đối tượng tổng hợp từ dữ liệu của tất cả các phần tử trong mảng.",
+      "Áp dụng khi lập trình viên cần thực hiện việc tìm kiếm vị trí chỉ số (index) chính xác của một phần tử dữ liệu cụ thể nào đó đang hiện hữu trong mảng.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -598,10 +598,10 @@ const questions = [
   {
     q: "Cách thức chính xác và an toàn nhất để kiểm tra một biến có phải là kiểu mảng hay không?",
     opts: [
-      "Sử dụng phương thức Array.isArray(variable) để nhận được một kết quả logic đúng hoặc sai về kiểu dữ liệu mảng của biến. [cite: 289]",
-      "Sử dụng toán tử so sánh nghiêm ngặt === với một mảng rỗng để xem các giá trị có trùng khớp hoàn toàn hay không. [cite: 290]",
-      'Sử dụng toán tử typeof để kiểm tra biến, nếu kết quả trả về là chuỗi văn bản "array" thì có thể khẳng định chắc chắn biến đó là mảng. [cite: 291]',
-      "Thực hiện kiểm tra xem biến đó có sở hữu thuộc tính .length hay không, nếu có thì hệ thống sẽ mặc định xác định biến đó là mảng. [cite: 292]",
+      "Lập trình viên sử dụng phương thức Array.isArray(variable) để nhận được một kết quả logic đúng hoặc sai về kiểu dữ liệu mảng của biến đang được kiểm tra.",
+      "Lập trình viên sử dụng toán tử so sánh nghiêm ngặt === với một mảng rỗng để xem các giá trị có trùng khớp hoàn toàn hay không nhằm xác định kiểu dữ liệu.",
+      'Lập trình viên sử dụng toán tử typeof để kiểm tra biến, nếu kết quả trả về là chuỗi văn bản "array" thì có thể khẳng định chắc chắn biến đó chính là một mảng.',
+      "Lập trình viên thực hiện kiểm tra xem biến đó có sở hữu thuộc tính .length hay không, nếu có thì hệ thống sẽ mặc định xác định biến đó chính là một mảng dữ liệu.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -609,10 +609,10 @@ const questions = [
   {
     q: "Làm thế nào để có thể truy cập vào một thuộc tính của đối tượng bằng cách sử dụng một biến động?",
     opts: [
-      "Sử dụng dấu chấm (.) nối trực tiếp đối tượng với tên biến (ví dụ: object.variableName) để hệ thống trỏ đến giá trị thực tế của biến. [cite: 294]",
-      "Sử dụng một hàm chuyên dụng có tên là getProperty(object, variableName) đã được tích hợp sẵn trong nhân của JavaScript. [cite: 295]",
-      "Sử dụng cặp ngoặc vuông bao quanh tên biến (ví dụ: object[variableName]) để hệ thống có thể tính toán và lấy được tên thuộc tính từ giá trị biến. [cite: 296]",
-      "JavaScript hoàn toàn không cho phép việc truy cập thuộc tính thông qua biến, tên thuộc tính bắt buộc phải được viết cố định. [cite: 297]",
+      "Lập trình viên sử dụng dấu chấm (.) nối trực tiếp đối tượng với tên biến (ví dụ: object.variableName) để hệ thống trỏ đến giá trị thực tế của biến đó trong bộ nhớ.",
+      "Lập trình viên sử dụng một hàm chuyên dụng có tên là getProperty(object, variableName) đã được tích hợp sẵn trong nhân của ngôn ngữ lập trình JavaScript.",
+      "Lập trình viên sử dụng cặp ngoặc vuông bao quanh tên biến (ví dụ: object[variableName]) để hệ thống có thể tính toán và lấy được tên thuộc tính từ giá trị của biến.",
+      "Ngôn ngữ JavaScript hoàn toàn không cho phép việc truy cập thuộc tính thông qua biến, tên của tất cả các thuộc tính bắt buộc phải được viết cố định trong mã nguồn.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -620,10 +620,10 @@ const questions = [
   {
     q: 'Phương thức "Object.keys(obj)" sẽ trả về kết quả cụ thể như thế nào cho người dùng?',
     opts: [
-      "Trả về một mảng bao gồm tất cả các tên thuộc tính (keys) đang tồn tại bên trong đối tượng obj đó dưới định dạng các chuỗi văn bản. [cite: 299]",
-      "Trả về một mảng chứa tất cả các giá trị dữ liệu (values) đang hiện có của các thuộc tính được định nghĩa bên trong đối tượng obj. [cite: 300]",
-      "Trả về một con số nguyên đại diện cho tổng số lượng tất cả các thuộc tính hiện đang có mặt bên trong cấu trúc dữ liệu của đối tượng. [cite: 301]",
-      "Trả về một chuỗi văn bản dài duy nhất bao gồm tất cả các cặp khóa và giá trị của đối tượng được gộp lại với nhau một cách tuần tự. [cite: 302]",
+      "Phương thức này trả về một mảng bao gồm tất cả các tên thuộc tính (keys) đang tồn tại bên trong đối tượng obj đó dưới định dạng các chuỗi văn bản đơn lẻ.",
+      "Phương thức này trả về một mảng chứa tất cả các giá trị dữ liệu (values) đang hiện có của các thuộc tính được định nghĩa bên trong đối tượng obj đã cho ban đầu.",
+      "Phương thức này trả về một con số nguyên đại diện cho tổng số lượng tất cả các thuộc tính hiện đang có mặt bên trong cấu trúc dữ liệu của đối tượng đang xét.",
+      "Phương thức này trả về một chuỗi văn bản dài duy nhất bao gồm tất cả các cặp khóa và giá trị của đối tượng được gộp lại với nhau một cách tuần tự và chi tiết.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -631,10 +631,10 @@ const questions = [
   {
     q: 'Cơ chế sao chép "Shallow copy" (sao chép nông) bằng spread operator (...) có nhược điểm gì?',
     opts: [
-      "Cơ chế này hoàn toàn không có khả năng thực hiện việc sao chép được các thuộc tính của đối tượng có kiểu dữ liệu cơ bản như chuỗi. [cite: 304]",
-      "Cơ chế này sẽ tự động thực hiện việc chuyển đổi tất cả các phương thức của đối tượng thành các biến hằng số tĩnh và không thể thực thi. [cite: 305]",
-      "Các đối tượng con nằm lồng bên trong vẫn bị dùng chung địa chỉ vùng nhớ (tham chiếu) với đối tượng gốc, thay đổi ở bản sao sẽ ảnh hưởng tới bản gốc. ",
-      "Cơ chế này khiến cho hiệu suất tổng thể của ứng dụng bị sụt giảm đáng kể do hệ thống tiêu tốn quá nhiều tài nguyên cho việc nhân bản. [cite: 307]",
+      "Cơ chế này hoàn toàn không có khả năng thực hiện việc sao chép được các thuộc tính của đối tượng có kiểu dữ liệu cơ bản như chuỗi văn bản hoặc con số nguyên.",
+      "Cơ chế này sẽ tự động thực hiện việc chuyển đổi tất cả các phương thức chức năng của đối tượng thành các biến hằng số tĩnh và không thể thực thi được nữa.",
+      "Các đối tượng con nằm lồng bên trong vẫn bị dùng chung địa chỉ vùng nhớ (tham chiếu) với đối tượng gốc, dẫn đến việc thay đổi ở bản sao sẽ ảnh hưởng tới bản gốc.",
+      "Cơ chế này khiến cho hiệu suất tổng thể của ứng dụng bị sụt giảm một cách đáng kể do hệ thống phải tiêu tốn quá nhiều tài nguyên phần cứng cho việc nhân bản dữ liệu.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -642,10 +642,10 @@ const questions = [
   {
     q: 'Phương thức "splice()" của mảng trong JavaScript được sử dụng để làm gì?',
     opts: [
-      "Phương thức này chỉ được thiết kế để phục vụ duy nhất cho mục đích nối hai mảng dữ liệu lại với nhau thành một mảng mới. [cite: 309]",
-      "Dùng để thêm mới, xóa bỏ hoặc thay thế các phần tử dữ liệu tại bất kỳ một vị trí chỉ số nào bên trong mảng theo yêu cầu của lập trình viên. [cite: 310]",
-      "Dùng để tạo ra một bản sao hoàn toàn mới của mảng hiện tại bắt đầu từ một vị trí chỉ định đến một vị trí kết thúc đã được cho trước. [cite: 311]",
-      "Dùng để thực hiện việc tìm kiếm một phần tử và trả về một giá trị logic nhằm xác định xem phần tử đó có đang tồn tại bên trong mảng. [cite: 312]",
+      "Phương thức này chỉ được thiết kế để phục vụ duy nhất cho mục đích nối hai mảng dữ liệu lại với nhau thành một mảng mới có kích thước phần tử lớn hơn ban đầu.",
+      "Phương thức này được dùng để thêm mới, xóa bỏ hoặc thay thế các phần tử dữ liệu tại bất kỳ một vị trí chỉ số nào bên trong mảng theo yêu cầu của lập trình viên.",
+      "Phương thức này được dùng để tạo ra một bản sao hoàn toàn mới của mảng hiện tại bắt đầu từ một vị trí chỉ định đến một vị trí kết thúc đã được cho trước.",
+      "Phương thức này được dùng để thực hiện việc tìm kiếm một phần tử và trả về một giá trị logic nhằm xác định xem phần tử đó có đang tồn tại bên trong mảng hay không.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -653,10 +653,10 @@ const questions = [
   {
     q: 'Từ khóa "this" khi được sử dụng bên trong một phương thức của đối tượng thường trỏ về đâu?',
     opts: [
-      "Từ khóa này sẽ luôn trỏ về đối tượng toàn cục (global object) của môi trường đang thực thi mã lệnh, ví dụ như đối tượng window. [cite: 314]",
-      "Từ khóa này sẽ trỏ về chính đối tượng mà phương thức đó đang trực thuộc tại thời điểm phương thức đó được hệ thống gọi ra. [cite: 315]",
-      "Từ khóa này sẽ trỏ về hàm cha cao nhất đã sinh ra đối tượng đó để lập trình viên có thể truy xuất ngược lại các thông tin của lớp cha. [cite: 316]",
-      "Từ khóa này sẽ tự động trỏ về giá trị đặc biệt là undefined nếu phương thức đó hoàn toàn không nhận vào bất kỳ một tham số dữ liệu nào. [cite: 317]",
+      "Từ khóa này sẽ luôn trỏ về đối tượng toàn cục (global object) của môi trường đang thực thi mã lệnh, ví dụ như đối tượng window nếu chạy trên trình duyệt web.",
+      "Từ khóa này sẽ trỏ về chính đối tượng mà phương thức đó đang trực thuộc tại thời điểm phương thức đó được hệ thống gọi ra để thực hiện các nhiệm vụ của nó.",
+      "Từ khóa này sẽ trỏ về hàm cha cao nhất đã sinh ra đối tượng đó trong cấu trúc của mã nguồn để lập trình viên có thể truy xuất ngược lại các thông tin của lớp cha.",
+      "Từ khóa này sẽ tự động trỏ về một giá trị đặc biệt là undefined nếu phương thức đó hoàn toàn không nhận vào bất kỳ một tham số dữ liệu nào từ môi trường bên ngoài.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -664,10 +664,10 @@ const questions = [
   {
     q: "Sự khác biệt quan trọng nhất giữa Arrow Function và các hàm thông thường là gì?",
     opts: [
-      "Hàm mũi tên có tốc độ thực thi chậm hơn so với các hàm thông thường do hệ thống phải mất thêm thời gian để xử lý các cú pháp viết ngắn gọn. [cite: 320]",
-      "Hàm mũi tên (Arrow function) hoàn toàn không có khả năng nhận các tham số đầu vào từ bên ngoài giống như các hàm số thông thường. [cite: 321]",
-      'Hàm mũi tên không tự tạo ra từ khóa "this" riêng cho nó mà sẽ thực hiện việc kế thừa từ khóa "this" từ phạm vi hoạt động bao quanh nó. [cite: 322]',
-      "Hàm mũi tên bắt buộc lập trình viên phải luôn sử dụng từ khóa return để trả về kết quả ngay cả khi nội dung chỉ bao gồm một dòng mã. [cite: 323]",
+      "Hàm mũi tên có tốc độ thực thi chậm hơn so với các hàm thông thường do hệ thống phải mất thêm thời gian để xử lý các cú pháp viết ngắn gọn của loại hàm này.",
+      "Hàm mũi tên (Arrow function) hoàn toàn không có khả năng nhận các tham số đầu vào từ bên ngoài giống như cách thức mà các hàm số thông thường vẫn thực hiện.",
+      'Hàm mũi tên không tự tạo ra từ khóa "this" riêng cho nó mà sẽ thực hiện việc kế thừa từ khóa "this" từ phạm vi hoạt động bao quanh nó tại thời điểm định nghĩa.',
+      "Hàm mũi tên bắt buộc lập trình viên phải luôn sử dụng từ khóa return để trả về kết quả ngay cả khi nội dung của hàm đó chỉ bao gồm duy nhất một dòng mã lệnh.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -675,10 +675,10 @@ const questions = [
   {
     q: "Tính năng tham số mặc định (Default Parameters) trong một hàm hoạt động như thế nào?",
     opts: [
-      "Cung cấp một giá trị sẵn có cho tham số nếu người gọi hàm không truyền giá trị vào hoặc truyền vào một giá trị có định dạng là undefined. [cite: 325]",
-      "Tự động thực hiện việc thay thế mọi giá trị mà người dùng đã truyền vào hàm bằng một giá trị mặc định duy nhất đã được thiết lập từ trước. [cite: 326]",
-      "Tính năng này chỉ có thể hoạt động ổn định nếu như hàm số đó được khai báo bằng cách sử dụng từ khóa function theo phong cách truyền thống. [cite: 327]",
-      "Tính năng này sẽ ép buộc người dùng bắt buộc phải truyền vào đúng giá trị đã được định nghĩa, nếu không hệ thống sẽ ngay lập tức báo lỗi. [cite: 328]",
+      "Tính năng này sẽ cung cấp một giá trị sẵn có cho tham số nếu người gọi hàm không truyền giá trị vào hoặc truyền vào một giá trị có định dạng là undefined.",
+      "Tính năng này sẽ tự động thực hiện việc thay thế mọi giá trị mà người dùng đã truyền vào hàm bằng một giá trị mặc định duy nhất đã được lập trình viên thiết lập từ trước.",
+      "Tính năng này chỉ có thể hoạt động ổn định nếu như hàm số đó được khai báo bằng cách sử dụng từ khóa function theo phong cách lập trình truyền thống và cổ điển.",
+      "Tính năng này sẽ ép buộc người dùng bắt buộc phải truyền vào đúng giá trị đã được định nghĩa, nếu không hệ thống sẽ ngay lập tức báo lỗi và dừng chương trình.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -686,10 +686,10 @@ const questions = [
   {
     q: 'Khái niệm "Closure" trong ngôn ngữ JavaScript được định nghĩa như thế nào?',
     opts: [
-      "Là một hàm số có khả năng ghi nhớ và truy cập vào các biến nằm trong phạm vi của hàm cha chứa nó ngay cả khi hàm cha đó đã hoàn thành việc thực thi. ",
-      "Là một kỹ thuật lập trình chuyên dụng được dùng để ngăn chặn hoàn toàn việc truy cập vào các biến toàn cục từ bên trong các hàm số cục bộ. [cite: 331]",
-      "Là một loại hàm số đặc biệt có khả năng tự đóng lại và ngay lập tức giải phóng toàn bộ bộ nhớ hệ thống sau khi nó vừa thực hiện xong nhiệm vụ. [cite: 332]",
-      "Là một loại lỗi thực thi xảy ra khi có hai hàm số liên tục gọi lẫn nhau theo một chu kỳ kín, tạo thành một vòng lặp vô tận. [cite: 333]",
+      "Là một hàm số có khả năng ghi nhớ và truy cập vào các biến nằm trong phạm vi của hàm cha chứa nó ngay cả khi hàm cha đó đã hoàn thành việc thực thi từ lâu.",
+      "Là một kỹ thuật lập trình chuyên dụng được dùng để ngăn chặn hoàn toàn việc truy cập vào các biến toàn cục của hệ thống từ bên trong các hàm số cục bộ nhỏ hơn.",
+      "Là một loại hàm số đặc biệt có khả năng tự đóng lại và ngay lập tức giải phóng toàn bộ bộ nhớ hệ thống ngay sau khi nó vừa thực hiện xong các nhiệm vụ của mình.",
+      "Là một loại lỗi thực thi xảy ra khi có hai hàm số liên tục gọi lẫn nhau theo một chu kỳ kín, tạo thành một vòng lặp vô tận khiến trình duyệt web bị treo hoàn toàn.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -697,10 +697,10 @@ const questions = [
   {
     q: 'Từ khóa "constructor" bên trong một Class có vai trò then chốt như thế nào?',
     opts: [
-      "Dùng để thực hiện việc hủy bỏ một đối tượng và giải phóng các tài nguyên sau khi ứng dụng đã hoàn tất việc sử dụng đối tượng đó. [cite: 335]",
-      "Dùng để khai báo các phương thức tĩnh cho lớp mà không cần lập trình viên phải thực hiện việc khởi tạo một đối tượng mới từ lớp đó để sử dụng. [cite: 336]",
-      "Dùng để thực hiện việc khởi tạo các giá trị thuộc tính ban đầu cho đối tượng ngay tại thời điểm mà đối tượng đó được tạo ra từ khuôn mẫu của lớp. [cite: 337]",
-      "Dùng để tạo ra các kết nối bảo mật giữa Class hiện tại với các thư viện hoặc các mô-đun bên ngoài thông qua hệ thống quản lý gói npm. [cite: 338]",
+      "Từ khóa này được dùng để thực hiện việc hủy bỏ một đối tượng và giải phóng các tài nguyên hệ thống liên quan sau khi ứng dụng đã hoàn tất việc sử dụng đối tượng đó.",
+      "Từ khóa này được dùng để khai báo các phương thức tĩnh cho lớp mà không cần lập trình viên phải thực hiện việc khởi tạo một đối tượng mới từ lớp đó để sử dụng.",
+      "Từ khóa này được dùng để thực hiện việc khởi tạo các giá trị thuộc tính ban đầu cho đối tượng ngay tại thời điểm mà đối tượng đó được tạo ra từ khuôn mẫu của lớp.",
+      "Từ khóa này được dùng để tạo ra các kết nối bảo mật giữa Class hiện tại với các thư viện hoặc các mô-đun bên ngoài thông qua hệ thống quản lý gói npm của Node.js.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -708,10 +708,10 @@ const questions = [
   {
     q: "Lợi ích lớn nhất của việc sử dụng tính năng kế thừa (extends) trong Class là gì?",
     opts: [
-      "Tính năng này giúp giảm bớt đáng kể dung lượng của các tệp tin mã nguồn bằng cách thực hiện nén tất cả các lớp có liên quan lại với nhau. [cite: 340]",
-      "Cho phép một lớp con có thể sử dụng lại toàn bộ các thuộc tính và phương thức chức năng đã được định nghĩa sẵn của lớp cha mà không cần viết lại mã. [cite: 341]",
-      "Tính năng này thực hiện việc tự động chuyển đổi tất cả các phương thức chức năng của lớp cha thành các biến hằng số ở lớp con. [cite: 342]",
-      "Tính năng này được dùng để ngăn chặn mọi hành vi thay đổi nội dung hoặc ghi đè các phương thức của lớp cha từ bất kỳ một lớp con nào. [cite: 343]",
+      "Tính năng này giúp giảm bớt đáng kể dung lượng của các tệp tin mã nguồn bằng cách thực hiện nén tất cả các lớp có liên quan lại với nhau thành một khối duy nhất.",
+      "Tính năng này cho phép một lớp con có thể sử dụng lại toàn bộ các thuộc tính và phương thức chức năng đã được định nghĩa sẵn của lớp cha mà không cần viết lại mã.",
+      "Tính năng này thực hiện việc tự động chuyển đổi tất cả các phương thức chức năng của lớp cha thành các biến hằng số ở lớp con để tăng cường tính bảo mật dữ liệu.",
+      "Tính năng này được dùng để ngăn chặn mọi hành vi thay đổi nội dung hoặc ghi đè các phương thức của lớp cha từ bất kỳ một lớp con nào được tạo ra sau đó.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -719,10 +719,10 @@ const questions = [
   {
     q: "Một phương thức tĩnh (static method) trong một Class có điểm gì khác biệt so với phương thức thường?",
     opts: [
-      "Phương thức này hoàn toàn có thể được gọi trực tiếp từ tên của Class mà không cần lập trình viên phải tạo ra các đối tượng cụ thể từ Class đó. [cite: 345]",
-      'Phương thức này có tốc độ thực thi nhanh hơn đáng kể so với các phương thức thông thường vì nó hoàn toàn không cần phải quản lý từ khóa "this". [cite: 346]',
-      "Phương thức này chỉ có thể được truy cập và thực thi từ bên trong các phương thức chức năng khác của chính Class đó mà không thể gọi từ bên ngoài. [cite: 347]",
-      "Sẽ tự động được thực thi ngay khi chương trình JavaScript bắt đầu khởi chạy lần đầu tiên trên trình duyệt web hoặc máy chủ Node.js. [cite: 348]",
+      "Phương thức này hoàn toàn có thể được gọi trực tiếp từ tên của Class mà không cần lập trình viên phải tạo ra các đối tượng cụ thể từ Class đó trước khi gọi.",
+      'Phương thức này có tốc độ thực thi nhanh hơn đáng kể so với các phương thức thông thường vì nó hoàn toàn không cần phải quản lý từ khóa "this" bên trong thân hàm.',
+      "Phương thức này chỉ có thể được truy cập và thực thi từ bên trong các phương thức chức năng khác của chính Class đó mà không thể gọi được từ môi trường bên ngoài.",
+      "Phương thức này sẽ tự động được hệ thống thực thi ngay khi chương trình JavaScript bắt đầu khởi chạy lần đầu tiên trên trình duyệt web hoặc trên máy chủ Node.js.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -730,10 +730,10 @@ const questions = [
   {
     q: 'Một hàm "Immediately Invoked Function Expression" (IIFE) được hiểu là gì?',
     opts: [
-      "Là một loại hàm số đặc biệt được lập trình viên định nghĩa và yêu cầu hệ thống thực thi ngay lập tức tại đúng thời điểm mà hàm đó được khai báo. [cite: 350]",
-      "Là một loại hàm số chỉ được thực hiện việc thực thi khi và chỉ khi có một sự kiện click chuột hoặc tương tác người dùng xảy ra trên giao diện. [cite: 351]",
-      "Là một hàm số có khả năng đặc biệt là tự động thực hiện việc gọi lại chính nó nhiều lần sau một khoảng thời gian cố định nào đó. [cite: 352]",
-      "Là một loại hàm ẩn danh hoàn toàn không có tên gọi và nó cũng không thể tiếp nhận bất kỳ một tham số dữ liệu đầu vào nào. [cite: 353]",
+      "Là một loại hàm số đặc biệt được lập trình viên định nghĩa và yêu cầu hệ thống thực thi ngay lập tức tại đúng thời điểm mà hàm đó được khai báo trong mã nguồn.",
+      "Là một loại hàm số chỉ được hệ thống thực hiện việc thực thi khi và chỉ khi có một sự kiện click chuột hoặc một tương tác từ phía người dùng xảy ra trên giao diện.",
+      "Là một hàm số có khả năng đặc biệt là tự động thực hiện việc gọi lại chính nó nhiều lần sau một khoảng thời gian cố định nào đó đã được lập trình viên thiết lập.",
+      "Là một loại hàm ẩn danh hoàn toàn không có tên gọi và nó cũng không thể tiếp nhận bất kỳ một tham số dữ liệu đầu vào nào từ môi trường thực thi bên ngoài.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -741,10 +741,10 @@ const questions = [
   {
     q: 'Từ khóa "super()" được lập trình viên sử dụng trong Class con nhằm mục đích gì?',
     opts: [
-      "Dùng để đưa ra một thông báo đặc biệt cho trình duyệt biết đây là lớp quan trọng và cần được ưu tiên cấp phát tài nguyên để chạy. [cite: 355]",
-      "Dùng để thực hiện việc gọi hàm khởi tạo (constructor) của lớp cha và cho phép lớp con có thể truy cập được vào các phương thức của lớp cha đó. [cite: 356]",
-      "Dùng để thực hiện việc nâng cấp lớp con hiện tại lên thành một lớp có quyền hạn và ưu tiên xử lý cao hơn so với lớp cha ban đầu. [cite: 357]",
-      "Dùng để thực hiện việc xóa bỏ hoàn toàn tất cả các thuộc tính đang bị trùng tên giữa lớp cha và lớp con hiện tại nhằm tránh xung đột. [cite: 358]",
+      "Từ khóa này được dùng để đưa ra một thông báo đặc biệt cho trình duyệt web biết rằng đây là một lớp rất quan trọng và cần phải được ưu tiên cấp phát tài nguyên để chạy.",
+      "Từ khóa này được dùng để thực hiện việc gọi hàm khởi tạo (constructor) của lớp cha và cho phép lớp con có thể truy cập được vào các phương thức của lớp cha đó.",
+      "Từ khóa này được dùng để thực hiện việc nâng cấp lớp con hiện tại lên thành một lớp có quyền hạn và ưu tiên xử lý cao hơn so với lớp cha ban đầu trong hệ thống.",
+      "Từ khóa này được dùng để thực hiện việc xóa bỏ hoàn toàn tất cả các thuộc tính đang bị trùng tên giữa lớp cha và lớp con hiện tại nhằm tránh các xung đột dữ liệu.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -752,10 +752,10 @@ const questions = [
   {
     q: 'Tính năng "Rest Parameters" (...args) trong việc khai báo hàm có tác dụng thực tế là gì?',
     opts: [
-      "Cho phép một hàm số có thể nhận vào một số lượng đối số hoàn toàn không xác định và tự động nén chúng lại dưới định dạng là một mảng dữ liệu. [cite: 360]",
-      "Dùng để bắt buộc tất cả các đối số được truyền vào hàm phải có cùng một kiểu dữ liệu duy nhất, nếu không hệ thống sẽ tự động thông báo lỗi. [cite: 361]",
-      "Dùng để thiết lập giới hạn về số lượng tối đa các tham số mà một hàm số có thể nhận vào mỗi khi hàm đó được hệ thống gọi ra. [cite: 362]",
-      "Sẽ thực hiện việc tự động chuyển đổi tất cả các đối số thành các chuỗi văn bản nhằm mục đích tăng cường tính bảo mật cho ứng dụng web. [cite: 363]",
+      "Tính năng này cho phép một hàm số có thể nhận vào một số lượng đối số hoàn toàn không xác định và tự động nén chúng lại dưới định dạng là một mảng dữ liệu.",
+      "Tính năng này được dùng để bắt buộc tất cả các đối số được truyền vào hàm phải có cùng một kiểu dữ liệu duy nhất, nếu không hệ thống sẽ tự động thông báo lỗi.",
+      "Tính năng này được dùng để thiết lập giới hạn về số lượng tối đa các tham số mà một hàm số có thể nhận vào mỗi khi hàm đó được hệ thống gọi ra để thực thi nhiệm vụ.",
+      "Tính năng này sẽ thực hiện việc tự động chuyển đổi tất cả các đối số được truyền vào thành các chuỗi văn bản nhằm mục đích tăng cường tính bảo mật cho ứng dụng web.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -763,10 +763,10 @@ const questions = [
   {
     q: "Sự khác biệt đáng chú ý nhất giữa Function Declaration và Function Expression là gì?",
     opts: [
-      "Function Declaration chỉ được dùng chuyên biệt cho hàm mũi tên, còn Function Expression dùng cho hàm số thông thường. [cite: 365]",
-      "Function Declaration hoàn toàn không chịu ảnh hưởng của hoisting, trong khi đó Function Expression lại bị tác động bởi cơ chế này. [cite: 366]",
-      "Function Declaration sẽ bị hệ thống tự động đẩy lên đầu phạm vi chạy (hoisting), trong khi đó Function Expression thì không và chỉ có hiệu lực sau dòng lệnh khai báo. [cite: 367]",
-      "Thực tế không có bất kỳ sự khác biệt nào về cách thức hoạt động hay hiệu suất thực thi giữa hai loại khai báo này. [cite: 368]",
+      "Function Declaration chỉ được dùng chuyên biệt cho việc khai báo các hàm mũi tên, còn Function Expression thì được dùng cho việc khai báo các hàm số thông thường.",
+      "Function Declaration hoàn toàn không chịu ảnh hưởng của cơ chế hoisting, trong khi đó Function Expression lại bị tác động mạnh mẽ bởi cơ chế đẩy khai báo lên đầu.",
+      "Function Declaration sẽ bị hệ thống tự động đẩy lên đầu phạm vi chạy (hoisting), trong khi đó Function Expression thì không và chỉ có hiệu lực sau dòng lệnh khai báo.",
+      "Thực tế không có bất kỳ một sự khác biệt nào về cách thức hoạt động hay hiệu suất thực thi, chúng chỉ đơn giản là hai cách thức viết cú pháp mã nguồn khác nhau mà thôi.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -774,10 +774,10 @@ const questions = [
   {
     q: 'Cho đoạn mã sau, kết quả hiển thị ở bảng điều khiển là gì?\nconst colors = ["Red", "Green"];\ncolors.push("Blue");\ncolors.shift();\nconsole.log(colors);',
     opts: [
-      'Mảng ["Red", "Green", "Blue"] vì push thêm Blue vào cuối và shift chỉ sao chép. [cite: 375]',
-      'Mảng ["Green", "Blue"] vì sau khi thêm Blue vào cuối, lệnh shift đã loại bỏ phần tử đầu tiên là Red ra khỏi mảng. [cite: 376]',
-      'Mảng ["Red", "Green"] vì shift mặc định loại bỏ phần tử vừa được thêm vào sau cùng của mảng. [cite: 377]',
-      "Lỗi TypeError vì mảng colors được khai báo bằng const nên không cho phép thay đổi phần tử bên trong. [cite: 378]",
+      'Kết quả trả về là một mảng bao gồm ba phần tử ["Red", "Green", "Blue"] vì phương thức push đã thêm màu xanh vào cuối và lệnh shift chỉ thực hiện việc sao chép chứ không xóa.',
+      'Kết quả trả về là một mảng bao gồm hai phần tử ["Green", "Blue"] vì sau khi thêm Blue vào cuối mảng, lệnh shift đã thực hiện việc loại bỏ phần tử đầu tiên là Red ra khỏi mảng.',
+      'Kết quả trả về là một mảng bao gồm hai phần tử ["Red", "Green"] vì lệnh shift trong JavaScript sẽ mặc định loại bỏ phần tử vừa được thêm vào sau cùng của mảng dữ liệu hiện tại.',
+      "Kết quả trả về là một lỗi thực thi TypeError vì mảng colors được khai báo bằng từ khóa hằng số const nên hệ thống không cho phép thay đổi các phần tử bên trong mảng đó.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -785,10 +785,10 @@ const questions = [
   {
     q: "Đoạn mã sau đây sẽ in ra giá trị nào?\nconst numbers = [1, 2, 3, 4];\nconst result = numbers.filter(n => n % 2 === 0).map(n => n * 10);\nconsole.log(result);",
     opts: [
-      "Mảng [10, 20, 30, 40] vì map thực hiện phép nhân trên toàn bộ mảng gốc trước khi filter lọc dữ liệu. [cite: 383]",
-      "Số 60 vì hệ thống sẽ thực hiện việc tính tổng của tất cả các phần tử sau khi đã được nhân với 10. [cite: 384]",
-      "Mảng [20, 40] vì hàm filter đã lọc ra các số chẵn là 2 và 4, sau đó hàm map đã thực hiện nhân các số đó với 10. [cite: 385]",
-      "Mảng [2, 4] vì sau khi thực hiện việc lọc, hàm map sẽ bị hệ thống bỏ qua nếu không có từ khóa return. [cite: 386]",
+      "Kết quả trả về là một mảng bao gồm các giá trị [10, 20, 30, 40] vì hàm map sẽ thực hiện phép nhân trên toàn bộ mảng gốc trước khi hàm filter thực hiện việc lọc dữ liệu.",
+      "Kết quả trả về là giá trị số 60 vì hệ thống sẽ thực hiện việc tính tổng của tất cả các phần tử sau khi đã được nhân với 10 thay vì trả về một cấu trúc mảng dữ liệu mới.",
+      "Kết quả trả về là một mảng bao gồm các giá trị [20, 40] vì hàm filter đã lọc ra các số chẵn là 2 và 4, sau đó hàm map đã thực hiện nhân các số đó với giá trị 10.",
+      "Kết quả trả về là một mảng bao gồm các giá trị [2, 4] vì sau khi thực hiện việc lọc, hàm map sẽ bị hệ thống bỏ qua nếu không có từ khóa return được viết một cách tường minh.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -796,10 +796,10 @@ const questions = [
   {
     q: "Kết quả của biến 'total' sau khi thực thi đoạn mã này là gì?\nconst prices = [10, 20, 30];\nconst total = prices.reduce((acc, curr) => acc + curr, 5);",
     opts: [
-      "Giá trị số 60 vì reduce sẽ cộng dồn tất cả các phần tử bắt đầu từ giá trị mặc định đầu tiên là 10. [cite: 391]",
-      "Giá trị số 65 vì phương thức reduce thực hiện việc cộng dồn các phần tử trong mảng bắt đầu từ giá trị khởi tạo (initial value) là số 5. [cite: 392]",
-      "Giá trị số 55 vì hệ thống thực hiện cộng các phần tử và sau đó trừ đi giá trị khởi tạo ban đầu là 5. [cite: 393]",
-      "Mảng mới chứa các giá trị [15, 25, 35] vì hàm callback bên trong reduce sẽ cộng 5 vào từng phần tử. [cite: 394]",
+      "Kết quả trả về là giá trị số 60 vì phương thức reduce sẽ cộng dồn tất cả các phần tử trong mảng prices bắt đầu từ giá trị mặc định của phần tử đầu tiên là số 10.",
+      "Kết quả trả về là giá trị số 65 vì phương thức reduce thực hiện việc cộng dồn các phần tử trong mảng bắt đầu từ giá trị khởi tạo (initial value) được chỉ định là số 5.",
+      "Kết quả trả về là giá trị số 55 vì hệ thống sẽ thực hiện việc cộng tất cả các phần tử trong mảng lại với nhau và sau đó trừ đi giá trị khởi tạo ban đầu là số 5.",
+      "Kết quả trả về là một mảng mới chứa các giá trị [15, 25, 35] vì hàm callback bên trong reduce sẽ thực hiện phép cộng giá trị 5 vào từng phần tử đơn lẻ của mảng.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -807,10 +807,10 @@ const questions = [
   {
     q: 'Đoạn mã sau sẽ hiển thị nội dung gì?\nconst items = ["A", "B", "C"];\nconst sliced = items.slice(1, 3);\nconsole.log(sliced);',
     opts: [
-      'Mảng ["A", "B", "C"] vì slice lấy toàn bộ mảng nếu chỉ số kết thúc vượt quá độ dài thực tế. [cite: 399]',
-      'Mảng ["A", "B"] vì hệ thống thực hiện cắt mảng bắt đầu từ vị trí đầu tiên cho đến khi đủ số lượng 2 phần tử. [cite: 400]',
-      'Mảng mới ["B", "C"] vì phương thức slice(1, 3) sẽ trích xuất từ chỉ số 1 cho đến trước vị trí của phần tử tại chỉ số 3. ',
-      'Chuỗi văn bản duy nhất "BC" vì phương thức slice trên mảng sẽ tự động thực hiện việc nối các phần tử lại. [cite: 402]',
+      'Kết quả trả về là một mảng mới bao gồm ba phần tử ["A", "B", "C"] vì phương thức slice sẽ lấy toàn bộ mảng nếu chỉ số kết thúc vượt quá độ dài thực tế của dữ liệu.',
+      'Kết quả trả về là một mảng mới bao gồm hai phần tử ["A", "B"] vì hệ thống sẽ thực hiện việc cắt mảng bắt đầu từ vị trí đầu tiên cho đến khi đủ số lượng là 2 phần tử.',
+      'Kết quả trả về là một mảng mới bao gồm hai phần tử ["B", "C"] vì phương thức slice(1, 3) sẽ trích xuất từ chỉ số 1 cho đến trước vị trí của phần tử tại chỉ số 3.',
+      'Kết quả trả về là một giá trị chuỗi văn bản duy nhất "BC" vì phương thức slice trên mảng sẽ tự động thực hiện việc nối các phần tử lại với nhau sau khi đã trích xuất.',
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -818,10 +818,10 @@ const questions = [
   {
     q: "Sau khi chạy đoạn mã dưới đây, mảng 'data' có giá trị là bao nhiêu?\nconst data = [10, 20, 30, 40];\ndata.splice(1, 2, 99);",
     opts: [
-      "Mảng [10, 20, 99, 40] vì hệ thống mặc định chỉ xóa đi 1 phần tử tại chỉ số 2 và thay thế nó bằng 99. [cite: 407]",
-      "Mảng [99, 30, 40] vì khi tham số thứ hai là số 2, hệ thống xóa tất cả phần tử nằm ở phía trước của vị trí chỉ định. [cite: 408]",
-      "Mảng [10, 99, 40] vì phương thức splice đã thực hiện việc xóa đi 2 phần tử kể từ chỉ số 1 (là 20 và 30) và chèn giá trị 99 vào chính vị trí đó. ",
-      "Mảng [10, 99, 20, 30, 40] vì phương thức splice chỉ thực hiện việc chèn thêm giá trị mới mà không làm mất đi dữ liệu cũ. [cite: 410]",
+      "Mảng data sẽ trở thành [10, 20, 99, 40] vì hệ thống sẽ mặc định chỉ xóa đi 1 phần tử tại vị trí chỉ số 2 và thay thế nó bằng giá trị mới vừa được người dùng cung cấp.",
+      "Mảng data sẽ trở thành [99, 30, 40] vì khi tham số thứ hai là số 2, hệ thống sẽ thực hiện việc xóa tất cả các phần tử nằm ở phía trước của vị trí chỉ số được chỉ định.",
+      "Mảng data sẽ trở thành [10, 99, 40] vì phương thức splice đã thực hiện việc xóa đi 2 phần tử kể từ chỉ số 1 (là 20 và 30) và chèn giá trị số 99 vào chính vị trí đó.",
+      "Mảng data sẽ trở thành [10, 99, 20, 30, 40] vì phương thức splice chỉ thực hiện việc chèn thêm giá trị mới vào vị trí chỉ định mà không làm mất đi các dữ liệu cũ.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -829,10 +829,10 @@ const questions = [
   {
     q: 'Kết quả của đoạn mã xử lý chuỗi sau đây là gì?\nconst name = "NodeJS";\nconst part = name.slice(-2);\nconsole.log(part);',
     opts: [
-      'Chuỗi "JS" vì khi sử dụng chỉ số âm trong slice, JavaScript thực hiện việc đếm ngược từ phía cuối chuỗi trở về phía đầu để trích xuất. [cite: 416]',
-      'Chuỗi "No" vì hệ thống lấy hai ký tự đầu tiên nếu tham số truyền vào là số nguyên có dấu âm. [cite: 417]',
-      "Lỗi thực thi vì phương thức slice chỉ chấp nhận các tham số là số nguyên dương. [cite: 418]",
-      "Chuỗi rỗng vì chỉ số âm không được hỗ trợ trong việc xử lý chuỗi văn bản. [cite: 419]",
+      'Kết quả trả về là chuỗi "JS" vì khi sử dụng chỉ số âm trong phương thức slice, JavaScript sẽ thực hiện việc đếm ngược từ phía cuối chuỗi trở về phía đầu để trích xuất.',
+      'Kết quả trả về là chuỗi "No" vì hệ thống sẽ thực hiện việc lấy hai ký tự đầu tiên của chuỗi văn bản nếu tham số truyền vào là một con số nguyên có dấu âm.',
+      "Kết quả trả về là một lỗi thực thi vì phương thức slice chỉ chấp nhận các tham số là số nguyên dương đại diện cho vị trí chỉ số bắt đầu từ phía đầu của chuỗi.",
+      "Kết quả trả về là một chuỗi rỗng vì chỉ số âm không được hỗ trợ trong việc xử lý chuỗi văn bản và hệ thống sẽ tự động gán giá trị mặc định là không có nội dung.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -840,10 +840,10 @@ const questions = [
   {
     q: 'Đoạn mã sau đây in ra giá trị gì?\nconst msg = "Hello World";\nconsole.log(msg.split(" ").reverse().join("-"));',
     opts: [
-      'Mảng ["World", "Hello"] vì lệnh join sẽ bị hệ thống bỏ qua nếu kết quả sau khi đảo ngược mảng không được gán vào biến. [cite: 423]',
-      'Chuỗi "World-Hello" vì lệnh split đã tách chuỗi thành mảng qua dấu cách, lệnh reverse đảo ngược mảng đó và lệnh join đã nối lại bằng dấu gạch ngang. [cite: 424]',
-      'Chuỗi "dlroW olleH" vì phương thức reverse thực hiện việc đảo ngược toàn bộ thứ tự các ký tự trong chuỗi ban đầu. [cite: 425]',
-      'Chuỗi "Hello-World" vì phương thức join luôn ưu tiên giữ nguyên thứ tự ban đầu của các từ trong chuỗi. [cite: 426]',
+      'Kết quả trả về là một mảng bao gồm hai phần tử ["World", "Hello"] vì lệnh join sẽ bị hệ thống bỏ qua nếu kết quả sau khi đảo ngược mảng không được gán vào một biến.',
+      'Kết quả trả về là chuỗi "World-Hello" vì lệnh split đã tách chuỗi thành mảng qua dấu cách, lệnh reverse đảo ngược mảng đó và lệnh join đã nối lại bằng dấu gạch ngang.',
+      'Kết quả trả về là chuỗi "dlroW olleH" vì phương thức reverse sẽ thực hiện việc đảo ngược toàn bộ thứ tự các ký tự có trong chuỗi văn bản ban đầu một cách trực tiếp.',
+      'Kết quả trả về là chuỗi "Hello-World" vì phương thức join sẽ luôn ưu tiên giữ nguyên thứ tự ban đầu của các từ trong chuỗi bất kể các thao tác xử lý mảng trước đó.',
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -851,10 +851,10 @@ const questions = [
   {
     q: "Giá trị của 'output' trong đoạn mã sau là gì?\nconst code = \"  JavaScript  \";\nconst output = code.trim().toUpperCase().substring(0, 4);",
     opts: [
-      'Chuỗi "JAVA" vì lệnh trim xóa khoảng trắng ở hai đầu, toUpperCase chuyển sang chữ hoa và substring lấy 4 ký tự đầu tiên của chuỗi đã xử lý. [cite: 431]',
-      "Lỗi vì phương thức trim không thể được gọi liên tiếp với các phương thức xử lý chuỗi khác trên cùng một biến. [cite: 432]",
-      'Chuỗi " JA" vì lệnh substring thực hiện việc cắt chuỗi dựa trên độ dài nguyên bản bao gồm cả các khoảng trắng ở vị trí bắt đầu. [cite: 433]',
-      'Chuỗi "java" vì phương thức toUpperCase sẽ tự động bị vô hiệu hóa nếu sau đó có một lệnh cắt chuỗi (substring). [cite: 434]',
+      'Kết quả trả về là chuỗi "JAVA" vì lệnh trim xóa khoảng trắng ở hai đầu, toUpperCase chuyển sang chữ hoa và substring lấy 4 ký tự đầu tiên của chuỗi đã xử lý.',
+      "Kết quả trả về là một lỗi vì phương thức trim không thể được gọi liên tiếp với các phương thức xử lý chuỗi khác trên cùng một biến trong ngôn ngữ JavaScript.",
+      'Kết quả trả về là chuỗi " JA" vì lệnh substring sẽ thực hiện việc cắt chuỗi dựa trên độ dài nguyên bản bao gồm cả các khoảng trắng ở vị trí bắt đầu của chuỗi văn bản.',
+      'Kết quả trả về là chuỗi "java" vì phương thức toUpperCase sẽ tự động bị vô hiệu hóa nếu sau đó có một lệnh cắt chuỗi (substring) được thực hiện trên cùng một dòng.',
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -862,10 +862,10 @@ const questions = [
   {
     q: 'Đoạn mã sau đây trả về kết quả nào?\nconst version = "v16.14.0";\nconsole.log(version.includes("16") && version.startsWith("v"));',
     opts: [
-      "False vì toán tử logic AND yêu cầu cả hai vế phải hoàn toàn trùng khớp với toàn bộ nội dung của chuỗi gốc. [cite: 438]",
-      'Chuỗi "v16" vì hệ thống sẽ tự động trích xuất phần nội dung thỏa mãn các điều kiện logic. [cite: 439]',
-      'True vì chuỗi ban đầu thực sự có chứa đoạn ký tự "16" bên trong và nó cũng bắt đầu bằng ký tự "v". [cite: 440]',
-      "Lỗi ReferenceError vì phương thức includes và startsWith chỉ được hỗ trợ trong các thư viện bên ngoài. [cite: 441]",
+      "Kết quả trả về là giá trị logic false vì toán tử logic AND yêu cầu cả hai vế phải hoàn toàn trùng khớp với toàn bộ nội dung của chuỗi văn bản gốc ban đầu.",
+      'Kết quả trả về là giá trị chuỗi "v16" vì hệ thống sẽ tự động trích xuất phần nội dung thỏa mãn các điều kiện logic và trả về cho người dùng để hiển thị.',
+      'Kết quả trả về là giá trị logic true vì chuỗi văn bản ban đầu thực sự có chứa đoạn ký tự "16" bên trong và nó cũng bắt đầu bằng ký tự "v" theo đúng điều kiện.',
+      "Kết quả trả về là một lỗi ReferenceError vì phương thức includes và startsWith chỉ được hỗ trợ trong các thư viện bên ngoài và không có sẵn trong JavaScript thuần.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -873,10 +873,10 @@ const questions = [
   {
     q: 'Kết quả của biểu thức sau là gì?\nconst tech = "React";\nconsole.log(tech[0] + tech.length);',
     opts: [
-      'Chuỗi "React5" vì hệ thống ưu tiên hiển thị nội dung chuỗi gốc trước khi thực hiện việc in giá trị độ dài. [cite: 445]',
-      "Lỗi vì không thể thực hiện phép toán cộng giữa một ký tự đơn lẻ được truy cập bằng chỉ số và một giá trị số nguyên. [cite: 446]",
-      'Chuỗi "R5" vì tech[0] truy cập vào ký tự đầu tiên là "R" và tech.length trả về độ dài 5, sau đó hệ thống thực hiện nối chuỗi. [cite: 447]',
-      'Số 87 vì JavaScript chuyển đổi ký tự "R" sang mã ASCII tương ứng và thực hiện phép cộng số học với độ dài chuỗi. [cite: 448]',
+      'Kết quả trả về là chuỗi "React5" vì hệ thống sẽ ưu tiên hiển thị toàn bộ nội dung của chuỗi gốc trước khi thực hiện việc in giá trị độ dài ở phía cuối cùng của kết quả.',
+      "Kết quả trả về là một lỗi vì chúng ta không thể thực hiện phép toán cộng giữa một ký tự đơn lẻ được truy cập bằng chỉ số và một giá trị số nguyên trong JavaScript.",
+      'Kết quả trả về là chuỗi "R5" vì tech[0] truy cập vào ký tự đầu tiên là "R" và tech.length trả về độ dài của chuỗi là 5, sau đó hệ thống thực hiện phép nối chuỗi.',
+      'Kết quả trả về là giá trị số 87 vì JavaScript sẽ chuyển đổi ký tự "R" sang mã ASCII tương ứng và thực hiện phép cộng số học với độ dài của chuỗi văn bản.',
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -884,10 +884,10 @@ const questions = [
   {
     q: 'Kết quả in ra của đoạn mã sau là gì?\nclass User {\n  constructor(name) { this.name = name; }\n  sayHi() { return `Hi ${this.name}`; }\n}\nconst u1 = new User("Tiến");\nconsole.log(u1.sayHi());',
     opts: [
-      "Hi undefined",
-      "Hi name",
-      "Lỗi khai báo",
-      "Hi Tiến (u1 được khởi tạo với name là Tiến và sayHi đã truy cập đúng thuộc tính).",
+      'Kết quả trả về là chuỗi "Hi undefined" vì phương thức sayHi không thể truy cập trực tiếp vào các thuộc tính được định nghĩa bên trong hàm khởi tạo của lớp.',
+      'Kết quả trả về là chuỗi "Hi name" vì hệ thống sẽ hiểu từ khóa this.name là một tham chiếu đến tên của biến nội bộ thay vì giá trị thực tế mà người dùng đã truyền vào.',
+      "Kết quả trả về là một lỗi vì chúng ta bắt buộc phải khai báo các thuộc tính của lớp ở phía bên ngoài hàm constructor trước khi có thể sử dụng chúng trong các phương thức.",
+      'Kết quả trả về là chuỗi "Hi Tiến" vì đối tượng u1 đã được khởi tạo với tên là "Tiến" thông qua hàm constructor và phương thức sayHi đã truy cập đúng thuộc tính đó.',
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 3,
@@ -895,10 +895,10 @@ const questions = [
   {
     q: "Đoạn mã sau hiển thị giá trị nào?\nclass Calc {\n  static sum(a, b) { return a + b; }\n}\nconsole.log(Calc.sum(10, 5));",
     opts: [
-      "Lỗi TypeError",
-      "undefined",
-      "15 (Phương thức tĩnh static được gọi trực tiếp qua tên lớp mà không cần khởi tạo đối tượng).",
-      "15 kèm cảnh báo bộ nhớ",
+      "Kết quả trả về là một lỗi TypeError vì các phương thức tĩnh chỉ có thể được gọi thông qua các đối tượng đã được khởi tạo bằng từ khóa new trong mã nguồn.",
+      "Kết quả trả về là giá trị undefined vì phương thức tĩnh không được phép trả về các giá trị toán học khi thực hiện các phép tính cộng hoặc trừ đơn giản.",
+      "Kết quả trả về là giá trị số 15 vì phương thức tĩnh (static) được gọi trực tiếp thông qua tên của lớp Calc mà không cần phải sử dụng đến đối tượng cụ thể.",
+      "Kết quả trả về là giá trị số 15 nhưng hệ thống sẽ đưa ra một cảnh báo về việc lãng phí bộ nhớ khi khởi tạo đối tượng c mà không sử dụng đến các phương thức của nó.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -906,10 +906,10 @@ const questions = [
   {
     q: 'Kết quả của đoạn mã kế thừa sau là gì?\nclass Person { constructor(n) { this.n = n; } }\nclass Student extends Person {\n  constructor(n, id) { super(n); this.id = id; }\n}\nconst s = new Student("An", 123);\nconsole.log(s.n);',
     opts: [
-      "123",
-      "undefined",
-      "An (super(n) gọi hàm khởi tạo của lớp cha để gán giá trị cho thuộc tính n).",
-      "Lỗi ReferenceError",
+      "Kết quả trả về là giá trị số 123 vì lớp con Student sẽ tự động ghi đè giá trị của tất cả các thuộc tính của lớp cha bằng giá trị của thuộc tính cuối cùng được khai báo.",
+      "Kết quả trả về là giá trị undefined vì thuộc tính n chỉ tồn tại trong phạm vi của lớp cha và không được truyền xuống cho các đối tượng được tạo ra từ lớp con.",
+      'Kết quả trả về là chuỗi "An" vì từ khóa super(n) đã gọi hàm khởi tạo của lớp cha Person để thực hiện việc gán giá trị cho thuộc tính n của đối tượng lớp con.',
+      "Kết quả trả về là một lỗi ReferenceError vì lớp con Student không có quyền truy cập trực tiếp vào các thuộc tính được định nghĩa ở lớp cha Person.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -917,10 +917,10 @@ const questions = [
   {
     q: "Đoạn mã sau in ra nội dung gì?\nclass Point { constructor(x, y) { this.x = x; this.y = y; } }\nconst p = new Point(10, 20);\nconst { x, y } = p;\nconsole.log(x + y);",
     opts: [
-      "30 (Destructuring trích xuất thành công x, y từ đối tượng p).",
-      "NaN",
-      "Lỗi hằng số const",
-      '"1020"',
+      "Kết quả trả về là giá trị số 30 vì kỹ thuật destructuring đã trích xuất thành công các giá trị x và y từ đối tượng p để thực hiện phép toán cộng số học.",
+      "Kết quả trả về là giá trị NaN vì chúng ta không thể thực hiện việc trích xuất các thuộc tính của đối tượng bằng cặp ngoặc nhọn đối với các lớp tự định nghĩa.",
+      "Kết quả trả về là một lỗi vì hằng số p được khai báo bằng từ khóa const nên hệ thống không cho phép trích xuất các thuộc tính bên trong nó ra các biến riêng lẻ.",
+      'Kết quả trả về là chuỗi "1020" vì các thuộc tính được trích xuất từ một đối tượng lớp sẽ luôn luôn được hệ thống chuyển đổi sang định dạng chuỗi văn bản.',
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -928,10 +928,10 @@ const questions = [
   {
     q: "Giá trị hiển thị sau khi thực thi là gì?\nclass Counter { count = 0; increment() { this.count++; } }\nconst c1 = new Counter();\nc1.increment();\nconst c2 = c1;\nc2.increment();\nconsole.log(c1.count);",
     opts: [
-      "1",
-      "0",
-      "2 (c1 và c2 cùng trỏ về một vùng nhớ, nên thao tác trên c2 cũng là tác động lên c1).",
-      "Lỗi phép gán",
+      "Kết quả trả về là giá trị số 1 vì c2 là một bản sao hoàn toàn độc lập của c1, do đó các thay đổi trên đối tượng c2 sẽ không gây ảnh hưởng đến dữ liệu của c1.",
+      "Kết quả trả về là giá trị số 0 vì các thuộc tính được định nghĩa bên ngoài hàm constructor sẽ không được cập nhật giá trị khi gọi các phương thức của lớp.",
+      "Kết quả trả về là giá trị số 2 vì c1 và c2 đều cùng trỏ về một vùng nhớ (một đối tượng duy nhất), nên các thao tác trên c2 cũng chính là tác động lên c1.",
+      "Kết quả trả về là một lỗi vì ngôn ngữ JavaScript không cho phép thực hiện việc gán một đối tượng lớp cho một biến khác theo cách thức gán trực tiếp.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 2,
@@ -939,10 +939,10 @@ const questions = [
   {
     q: 'Kết quả của đoạn mã này là gì?\nconst tags = ["node", "js"];\nconst result = tags.map(t => t.toUpperCase()).join("-");\nconsole.log(result);',
     opts: [
-      '"NODE-JS"',
-      "Lỗi phương thức liên tiếp",
-      '["NODE", "JS"]',
-      '"node-js"',
+      'Kết quả trả về là chuỗi "NODE-JS" vì phương thức map đã chuyển các phần tử mảng sang chữ hoa và phương thức join đã kết nối chúng bằng dấu gạch ngang.',
+      "Kết quả trả về là một lỗi vì chúng ta không thể gọi trực tiếp phương thức join ngay sau phương thức map mà không có dấu ngoặc bao quanh toàn bộ biểu thức.",
+      'Kết quả trả về là một mảng mới ["NODE", "JS"] vì phương thức join sẽ bị hệ thống bỏ qua nếu kết quả trả về của hàm map chưa được lưu trữ vào một biến trung gian.',
+      'Kết quả trả về là chuỗi "node-js" vì các phương thức xử lý chuỗi bên trong hàm map sẽ không làm thay đổi định dạng gốc của các phần tử có trong mảng ban đầu.',
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -950,10 +950,10 @@ const questions = [
   {
     q: "Giá trị in ra là gì?\nconst obj = { a: 1, b: 2 };\nconst keys = Object.keys(obj);\nconsole.log(keys.length + keys[0]);",
     opts: [
-      "Lỗi không hỗ trợ",
-      '"2a" (Độ dài mảng keys là 2, nối với phần tử đầu tiên là chuỗi "a").',
-      "3",
-      '"21"',
+      "Kết quả trả về là một lỗi vì phương thức Object.keys không được hỗ trợ để làm việc với các đối tượng có cấu trúc đơn giản gồm các cặp khóa và giá trị.",
+      'Kết quả trả về là chuỗi "2a" vì Object.keys trả về mảng các khóa ["a", "b"] có độ dài là 2 và phần tử đầu tiên của mảng khóa này chính là chuỗi "a".',
+      'Kết quả trả về là giá trị số 3 vì hệ thống sẽ tự động chuyển đổi khóa "a" sang mã số tương ứng để thực hiện phép cộng với độ dài hiện tại của mảng các khóa.',
+      'Kết quả trả về là chuỗi "21" vì keys[0] sẽ truy cập vào giá trị của thuộc tính đầu tiên bên trong đối tượng thay vì truy cập vào tên của thuộc tính đó.',
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -961,10 +961,10 @@ const questions = [
   {
     q: "Đoạn mã sau trả về kết quả nào?\nconst part1 = [1, 2]; const part2 = [3, 4];\nconst combined = [...part1, ...part2];\nconsole.log(combined.length);",
     opts: [
-      "4 (Spread đã trải các phần tử của hai mảng vào mảng mới).",
-      "2",
-      "Mảng lồng nhau",
-      "Lỗi cú pháp",
+      "Kết quả trả về là giá trị số 4 vì toán tử spread đã thực hiện việc trải các phần tử của hai mảng vào mảng mới, tạo ra một mảng duy nhất có tổng cộng 4 phần tử.",
+      "Kết quả trả về là giá trị số 2 vì toán tử spread chỉ thực hiện việc sao chép địa chỉ của các mảng gốc thay vì sao chép các phần tử dữ liệu thực tế bên trong chúng.",
+      "Kết quả trả về là một mảng lồng nhau [[1, 2], [3, 4]] và thuộc tính length sẽ trả về số lượng các mảng con có mặt bên trong cấu trúc mảng lớn này.",
+      "Kết quả trả về là một lỗi cú pháp vì dấu ba chấm chỉ được phép sử dụng trong các tham số của hàm số và không được dùng để khởi tạo một mảng dữ liệu mới.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 0,
@@ -972,10 +972,10 @@ const questions = [
   {
     q: "Kết quả của đoạn mã sau là gì?\nconst numbers = [10, 20, 30];\nconst [x, , z] = numbers;\nconsole.log(x + z);",
     opts: [
-      "NaN",
-      "40 (Dấu phẩy trống bỏ qua phần tử thứ hai, gán x=10 và z=30).",
-      "30",
-      "Lỗi cú pháp",
+      "Kết quả trả về là giá trị NaN vì biến nằm sau dấu phẩy trống sẽ bị hệ thống coi là không có giá trị và không thể tham gia vào các phép toán số học thông thường.",
+      "Kết quả trả về là giá trị số 40 vì kỹ thuật destructuring đã bỏ qua phần tử thứ hai nhờ dấu phẩy trống, gán giá trị 10 cho biến x và giá trị 30 cho biến z.",
+      "Kết quả trả về là giá trị số 30 vì khi có dấu phẩy trống, hệ thống sẽ tự động dồn các phần tử còn lại về phía trước và biến z sẽ nhận giá trị của phần tử thứ hai.",
+      "Kết quả trả về là một lỗi vì chúng ta không được phép để trống các vị trí giữa các dấu phẩy khi thực hiện việc trích xuất dữ liệu từ mảng trong JavaScript.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
@@ -983,342 +983,342 @@ const questions = [
   {
     q: 'Đoạn mã sau in ra kiểu dữ liệu gì?\nconst arr = [1, 2];\nconsole.log(typeof arr === "object" && Array.isArray(arr));',
     opts: [
-      '"object"',
-      "true (Mảng là đối tượng đặc biệt và Array.isArray xác nhận nó là mảng).",
-      "false",
-      "Lỗi so sánh",
+      'Kết quả trả về là chuỗi "object" vì toán tử logic AND sẽ ưu tiên trả về giá trị của vế đầu tiên nếu vế đó được hệ thống đánh giá là một điều kiện đúng.',
+      "Kết quả trả về là giá trị logic true vì trong JavaScript mảng thực chất là một đối tượng đặc biệt và phương thức Array.isArray dùng để xác nhận chính xác nó là mảng.",
+      'Kết quả trả về là giá trị logic false vì kiểu dữ liệu của mảng khi sử dụng toán tử typeof bắt buộc phải trả về chuỗi "array" thay vì chuỗi "object".',
+      "Kết quả trả về là một lỗi vì chúng ta không được phép kết hợp toán tử typeof và phương thức Array.isArray bên trong cùng một biểu thức so sánh logic.",
     ],
     chapter: "Chương 2: JS Cơ bản",
     ans: 1,
   },
   {
-    q: 'Vấn đề "Callback Hell" trong Node.js được hiểu như thế nào?',
+    q: 'Vấn đề "Callback Hell" (Địa ngục callback) trong lập trình Node.js được hiểu như thế nào?',
     opts: [
-      "Dữ liệu bị sập do thực thi quá nhanh.",
-      "Hiện tượng hàm callback lồng nhau quá nhiều lớp gây khó đọc và bảo trì mã.",
-      "Kỹ thuật tối ưu hóa luồng phụ.",
-      "Lỗi thiếu tham số error.",
+      "Đây là tình trạng xảy ra khi các hàm callback được thực thi quá nhanh khiến cho hệ thống không kịp xử lý dữ liệu, dẫn đến việc bộ nhớ bị quá tải và ứng dụng bị sập hoàn toàn ngay lập tức.",
+      "Đây là hiện tượng các hàm callback được lồng ghép vào nhau quá nhiều lớp, tạo ra cấu trúc mã nguồn dạng hình kim tháp (pyramid of doom) làm cho việc đọc, hiểu và bảo trì mã trở nên cực kỳ khó khăn.",
+      "Đây là một kỹ thuật lập trình nâng cao được các chuyên gia khuyến khích sử dụng để tối ưu hóa hiệu suất xử lý của các tác vụ I/O bằng cách tận dụng tối đa khả năng xử lý của các luồng phụ trong hệ thống.",
+      "Đây là một loại lỗi cú pháp nghiêm trọng xảy ra khi lập trình viên quên khai báo tham số lỗi (error parameter) trong các hàm callback khiến cho chương trình không thể tiếp tục thực thi các bước tiếp theo.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
-    q: 'Trong "Error-first callback", tham số đầu tiên của hàm callback dùng để làm gì?',
+    q: 'Trong mô hình "Error-first callback" của Node.js, tham số đầu tiên của hàm callback luôn được dùng để làm gì?',
     opts: [
-      "Chứa kết quả thành công.",
-      "Chứa đối tượng lỗi; nếu thành công giá trị sẽ là null hoặc undefined.",
-      "Theo dõi hàng đợi sự kiện.",
-      "Xác định thời gian chờ (timeout).",
+      "Tham số này được dùng để chứa kết quả dữ liệu thành công sau khi tác vụ bất đồng bộ hoàn tất, giúp lập trình viên có thể truy cập ngay vào dữ liệu mà không cần thông qua bất kỳ bước kiểm tra trung gian nào.",
+      "Tham số này luôn được dành riêng để chứa đối tượng lỗi (error object); nếu tác vụ thành công thì giá trị của nó sẽ là null hoặc undefined, còn nếu có lỗi xảy ra thì nó sẽ chứa thông tin chi tiết về lỗi đó.",
+      "Tham số này đóng vai trò là một biến đếm (counter) dùng để theo dõi số lượng các yêu cầu bất đồng bộ đang được xử lý đồng thời trong hàng đợi sự kiện của hệ thống Node.js tại một thời điểm nhất định.",
+      "Tham số này được sử dụng để xác định thời gian chờ (timeout) cho phép đối với một tác vụ bất đồng bộ cụ thể, giúp hệ thống tự động hủy bỏ tác vụ nếu nó tiêu tốn quá nhiều tài nguyên của máy chủ.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
-    q: "Một Promise có thể tồn tại ở những trạng thái nào?",
+    q: "Một Promise trong JavaScript có thể tồn tại ở những trạng thái cơ bản nào sau đây?",
     opts: [
-      "Chỉ trạng thái Executing.",
-      "Waiting, Accepted, Processing, Archived.",
-      "Starting và Finished.",
-      "Pending, Fulfilled và Rejected.",
+      "Promise chỉ có một trạng thái hoạt động duy nhất là Thực thi (Executing), trong đó nó sẽ liên tục gửi yêu cầu đến máy chủ cho đến khi nhận được phản hồi cuối cùng hoặc cho đến khi người dùng tắt ứng dụng.",
+      "Promise bao gồm các trạng thái: Chờ đợi (Waiting), Chấp nhận (Accepted), Xử lý (Processing) và Lưu trữ (Archived) để giúp hệ thống quản lý vòng đời của dữ liệu một cách chặt chẽ và an toàn nhất.",
+      "Promise chỉ có hai trạng thái duy nhất là Bắt đầu (Starting) khi tác vụ vừa được khởi tạo và Kết thúc (Finished) khi dữ liệu đã được trả về hoàn toàn cho người dùng mà không quan tâm đến lỗi.",
+      "Promise hoạt động dựa trên ba trạng thái chính: Pending (đang chờ xử lý), Fulfilled (đã hoàn thành thành công và trả về kết quả) và Rejected (đã bị từ chối do xảy ra lỗi trong quá trình thực thi).",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 3,
   },
   {
-    q: "Ưu điểm lớn nhất của Promise so với Callback truyền thống là gì?",
+    q: "Ưu điểm đáng kể nhất của việc sử dụng Promises so với phương pháp Callbacks truyền thống là gì?",
     opts: [
-      "Khả năng xâu chuỗi (chaining) các tác vụ rõ ràng, quản lý lỗi tập trung.",
-      "Tăng tính thẩm mỹ nhưng giảm hiệu suất.",
-      "Tự động sửa lỗi logic.",
-      "Can thiệp trực tiếp vào phần cứng CPU.",
+      "Promises cung cấp khả năng xâu chuỗi (chaining) các tác vụ bất đồng bộ một cách rõ ràng, giúp cải thiện khả năng đọc hiểu mã nguồn, quản lý lỗi tập trung và tránh được tình trạng lồng ghép mã quá sâu.",
+      "Promises giúp mã nguồn có tính thẩm mỹ cao hơn nhưng thực tế nó làm cho hiệu suất của ứng dụng bị giảm sút đáng kể do hệ thống phải tiêu tốn nhiều tài nguyên hơn để quản lý các trạng thái phức tạp.",
+      "Promises tự động sửa chữa tất cả các lỗi logic có trong mã nguồn của lập trình viên mà không cần phải viết thêm bất kỳ đoạn mã xử lý lỗi nào, giúp tiết kiệm tối đa thời gian phát triển và kiểm thử dự án.",
+      "Promises cho phép lập trình viên có thể can thiệp trực tiếp vào bộ vi xử lý của máy tính để tăng tốc độ thực thi các đoạn mã JavaScript lên gấp nhiều lần so với khi sử dụng các hàm callback thông thường.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
-    q: 'Từ khóa "await" có vai trò gì?',
+    q: 'Từ khóa "await" có vai trò gì và nó phải được sử dụng trong ngữ cảnh nào?',
     opts: [
-      "Buộc hệ thống bỏ qua tác vụ bất đồng bộ.",
-      "Tạm dừng thực thi hàm cho đến khi Promise trả kết quả, dùng bên trong hàm async.",
-      "Ưu tiên CPU tối đa cho đoạn mã đó.",
-      "Chuyển biến toàn cục thành hằng số.",
+      "Từ khóa await được dùng để buộc hệ thống phải bỏ qua các tác vụ bất đồng bộ và chuyển sang thực thi các tác vụ đồng bộ ngay lập tức để tiết kiệm thời gian chờ đợi của người dùng cuối khi sử dụng web.",
+      "Từ khóa await dùng để tạm dừng thực thi của hàm cho đến khi Promise trả về kết quả, và nó chỉ có thể được sử dụng hợp lệ bên trong một hàm đã được đánh dấu bằng từ khóa async ở phía trước định nghĩa.",
+      "Từ khóa await được sử dụng để thông báo cho trình duyệt web biết rằng đoạn mã tiếp theo là cực kỳ quan trọng và cần được ưu tiên cấp phát tài nguyên CPU tối đa để xử lý trước tất cả các đoạn mã khác.",
+      "Từ khóa await có tác dụng chuyển đổi tất cả các biến toàn cục của ứng dụng thành các hằng số không thể thay đổi để đảm bảo tính toàn vẹn của dữ liệu trong suốt quá trình ứng dụng thực thi các tác vụ ngầm.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
-    q: 'Phương thức "Promise.all()" hiệu quả nhất khi nào?',
+    q: 'Phương thức "Promise.all()" được sử dụng hiệu quả nhất trong tình huống nào?',
     opts: [
-      "Khi cần thực thi song song nhiều tác vụ và chỉ nhận kết quả khi tất cả đều thành công.",
-      "Khi cần sắp xếp thứ tự callback.",
-      "Khi chuyển đổi từ đơn luồng sang đa luồng.",
-      "Khi chỉ muốn chạy một tác vụ quan trọng nhất.",
+      "Khi lập trình viên cần thực thi song song nhiều tác vụ bất đồng bộ và chỉ muốn nhận kết quả cuối cùng sau khi tất cả các tác vụ đó đều đã hoàn thành thành công mà không có bất kỳ một lỗi nào xảy ra.",
+      "Khi hệ thống cần tự động sắp xếp lại thứ tự thực thi của các hàm callback dựa trên mức độ ưu tiên của chúng để đảm bảo các tác vụ nhẹ được hoàn thành trước các tác vụ nặng đòi hỏi nhiều thời gian.",
+      "Khi lập trình viên muốn chuyển đổi toàn bộ cấu trúc của một ứng dụng Node.js từ mô hình đơn luồng sang mô hình đa luồng để tận dụng tối đa sức mạnh xử lý của các bộ vi xử lý đa nhân hiện đại ngày nay.",
+      "Khi lập trình viên muốn thực thi duy nhất một tác vụ bất đồng bộ quan trọng nhất và hủy bỏ hoàn toàn tất cả các tác vụ khác đang chạy ngầm để tập trung tài nguyên xử lý cho yêu cầu hiện tại của người dùng.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
-    q: "Cách xử lý lỗi chuẩn khi dùng async/await là gì?",
+    q: "Cách thức xử lý lỗi (error handling) chuẩn khi sử dụng cú pháp async/await là gì?",
     opts: [
-      "Sử dụng cấu trúc try...catch bao quanh lệnh await.",
-      "Sử dụng hàm callback phụ.",
-      "Hệ thống tự động bắt lỗi mặc định.",
-      "Dùng từ khóa throw trực tiếp.",
+      "Lập trình viên nên sử dụng cấu trúc try...catch bao quanh các câu lệnh chứa từ khóa await để có thể bắt được các lỗi phát sinh khi Promise bị từ chối (rejected) và xử lý chúng một cách chủ động.",
+      "Lập trình viên phải sử dụng thêm một hàm callback phụ được truyền vào bên trong lệnh await để hệ thống có thể gửi thông báo lỗi về máy chủ quản trị mỗi khi có sự cố xảy ra trong quá trình ứng dụng vận hành.",
+      "Lập trình viên không cần thực hiện bất kỳ thao tác xử lý lỗi nào vì cú pháp async/await đã được tích hợp sẵn cơ chế tự động bắt lỗi và hiển thị thông báo chi tiết lên giao diện người dùng một cách mặc định.",
+      "Lập trình viên cần sử dụng từ khóa throw trực tiếp ngay sau lệnh await mà không cần bất kỳ cấu trúc kiểm soát nào khác để hệ thống tự động tắt ứng dụng và khởi động lại nhằm xóa bỏ các trạng thái lỗi.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
-    q: 'Tại sao lập trình bất đồng bộ là "trái tim" của Node.js?',
+    q: 'Tại sao lập trình bất đồng bộ lại được coi là "trái tim" của Node.js?',
     opts: [
-      "Giúp tạo hàng triệu luồng song song.",
-      "Tự động mã hóa dữ liệu.",
-      "Cho phép xử lý I/O (file, DB) ở chế độ nền mà không chặn luồng chính (Non-blocking).",
-      "Giúp chạy trực tiếp trên phần cứng máy chủ.",
+      "Vì lập trình bất đồng bộ giúp Node.js có thể tạo ra hàng triệu luồng (threads) thực thi song song cho mỗi yêu cầu của người dùng, giúp hệ thống không bao giờ rơi vào trạng thái chờ đợi dữ liệu từ bộ nhớ.",
+      "Vì lập trình bất đồng bộ tự động mã hóa toàn bộ dữ liệu truyền tải giữa máy chủ và máy khách bằng các thuật toán bảo mật tiên tiến nhất, giúp ứng dụng Node.js tuyệt đối an toàn trước mọi cuộc tấn công.",
+      "Vì nó cho phép Node.js xử lý các tác vụ I/O (như đọc file, truy vấn DB) ở chế độ nền mà không làm chặn (block) luồng chính, giúp máy chủ có thể phục vụ hàng ngàn kết nối đồng thời với hiệu suất cao.",
+      "Vì kỹ thuật này giúp các lập trình viên có thể viết mã JavaScript chạy trực tiếp trên phần cứng của máy chủ mà không cần thông qua các lớp trung gian như hệ điều hành hay môi trường thực thi runtime.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
-    q: "Mẫu thiết kế IIFE thường dùng trong lập trình bất đồng bộ để làm gì?",
+    q: "Mẫu thiết kế IIFE (Immediately Invoked Function Expression) thường được dùng trong lập trình bất đồng bộ để làm gì?",
     opts: [
-      "Nén kích thước mã nguồn.",
-      "Thực thi mã async/await ngay lập tức ở cấp độ cao nhất (top-level).",
-      "Tạo biến toàn cục mới.",
-      "Quản lý bộ nhớ tự động.",
+      "IIFE được dùng để nén kích thước của tệp tin mã nguồn JavaScript xuống mức thấp nhất có thể trước khi triển khai lên máy chủ nhằm tiết kiệm băng thông và tăng tốc độ tải trang web cho người dùng cuối.",
+      "IIFE cho phép lập trình viên thực thi mã async/await ngay lập tức ở cấp độ cao nhất (top-level) trong các môi trường cũ chưa hỗ trợ trực tiếp việc sử dụng từ khóa await bên ngoài hàm async.",
+      "IIFE được sử dụng để tạo ra các biến toàn cục mới mà không lo sợ bị trùng tên với các biến đã tồn tại trong các thư viện bên ngoài, giúp đảm bảo tính ổn định tuyệt đối cho toàn bộ hệ thống ứng dụng.",
+      "IIFE đóng vai trò là một trình quản lý bộ nhớ tự động, nó sẽ quét và xóa bỏ tất cả các biến không còn sử dụng ngay sau khi hàm vừa được thực thi xong để giải phóng tài nguyên cho hệ điều hành.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
-    q: "Sự khác biệt chính giữa lập trình đồng bộ (Sync) và bất đồng bộ (Async)?",
+    q: "Sự khác biệt chính giữa lập trình đồng bộ (Synchronous) và bất đồng bộ (Asynchronous) là gì?",
     opts: [
-      "Đồng bộ chạy song song, bất đồng bộ chạy tuần tự.",
-      "Đồng bộ thực hiện tuần tự và phải đợi dòng trước xong, bất đồng bộ cho phép tiếp tục việc khác trong khi chờ kết quả.",
-      "Đồng bộ chỉ dùng trên trình duyệt cũ.",
-      "Đồng bộ yêu cầu internet liên tục.",
+      "Trong lập trình đồng bộ, các dòng mã sẽ được thực thi song song cùng một lúc, còn trong lập trình bất đồng bộ, các dòng mã bắt buộc phải chờ đợi dòng mã phía trước hoàn thành xong mới được chạy.",
+      "Trong lập trình đồng bộ, các dòng mã thực thi tuần tự và dòng sau phải đợi dòng trước xong, còn lập trình bất đồng bộ cho phép bắt đầu tác vụ và tiếp tục làm việc khác trong khi chờ kết quả trả về sau.",
+      "Lập trình đồng bộ chỉ có thể thực hiện được trên các trình duyệt web cũ, trong khi lập trình bất đồng bộ là tiêu chuẩn duy nhất được hỗ trợ trên các nền tảng máy chủ hiện đại như Node.js hay Golang.",
+      "Lập trình đồng bộ yêu cầu người dùng phải kết nối internet liên tục để mã nguồn có thể chạy được, còn lập trình bất đồng bộ cho phép ứng dụng vẫn hoạt động bình thường ngay cả khi không có mạng.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
     q: "Dự đoán thứ tự in ra của đoạn mã sau khi kết hợp cả setTimeout và Promise:\nconsole.log('1');\nsetTimeout(() => console.log('2'), 0);\nPromise.resolve().then(() => console.log('3'));\nconsole.log('4');",
     opts: [
-      "1, 3, 4, 2",
-      "1, 2, 3, 4",
-      "1, 4, 2, 3",
-      "1, 4, 3, 2 (Mã đồng bộ chạy trước, sau đó Event Loop ưu tiên Microtask là Promise rồi mới đến Macrotask là setTimeout).",
+      "Kết quả in ra là 1, 3, 4, 2 vì khi một Promise được giải quyết (resolved), nó sẽ ngay lập tức ngắt quãng luồng thực thi hiện tại của chương trình để in kết quả ra màn hình trước khi tiếp tục các lệnh khác.",
+      "Kết quả in ra là 1, 2, 3, 4 vì JavaScript thực hiện mã nguồn theo trình tự từ trên xuống dưới và các tác vụ có thời gian chờ là 0 giây sẽ được ưu tiên thực hiện trước các tác vụ khác.",
+      "Kết quả in ra là 1, 4, 2, 3 vì sau khi thực hiện các lệnh đồng bộ, hệ thống sẽ ưu tiên thực hiện các tác vụ trong hàng đợi Macrotask (như setTimeout) trước khi kiểm tra các tác vụ trong hàng đợi Microtask.",
+      "Kết quả in ra là 1, 4, 3, 2 vì mã đồng bộ chạy trước, sau đó Event Loop ưu tiên thực hiện toàn bộ hàng đợi Microtask (Promise) rồi mới chuyển sang thực hiện các tác vụ trong hàng đợi Macrotask (setTimeout).",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 3,
   },
   {
     q: "Đoạn mã sử dụng async/await sau đây sẽ in kết quả theo thứ tự nào?\nasync function run() {\n  console.log('A');\n  await Promise.resolve();\n  console.log('B');\n}\nrun();\nconsole.log('C');",
     opts: [
-      "C, A, B",
-      "A và C, chữ B không bao giờ in ra.",
-      "A, B, C",
-      "A, C, B (Lệnh in 'A' chạy đồng bộ, từ khóa await tạm dừng hàm run để chạy lệnh 'C' bên ngoài, sau đó mới quay lại in 'B').",
+      "Kết quả in ra là C, A, B vì tất cả các hàm được đánh dấu là async đều được hệ thống coi là tác vụ bất đồng bộ hoàn toàn và sẽ chỉ bắt đầu chạy sau khi toàn bộ mã đồng bộ bên ngoài đã kết thúc.",
+      "Kết quả in ra là A và C, còn chữ 'B' sẽ không bao giờ được in ra vì lệnh await Promise.resolve() không trả về giá trị cụ thể nào khiến hàm bị treo vĩnh viễn ở trạng thái chờ đợi.",
+      "Kết quả in ra là A, B, C vì hàm async đảm bảo rằng mọi câu lệnh bên trong nó phải được hoàn thành toàn bộ trước khi các lệnh bên ngoài hàm được phép tiếp tục thực thi.",
+      "Kết quả in ra là A, C, B vì lệnh in 'A' chạy đồng bộ, nhưng từ khóa await sẽ tạm dừng thực thi phần còn lại của hàm run và đưa nó vào hàng đợi Microtask, cho phép lệnh in 'C' bên ngoài chạy tiếp.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 3,
   },
   {
     q: "Kết quả hiển thị ở bảng điều khiển sau khi chạy đoạn mã xử lý lỗi Promise này là gì?\nPromise.resolve('Dữ liệu')\n.then(res => { throw new Error('Lỗi rồi'); })\n.catch(err => 'Đã xử lý')\n.then(res => console.log(res));",
     opts: [
-      "Lỗi rồi",
-      "Đã xử lý (Phương thức .catch() đã bắt được lỗi và trả về một giá trị mới, giá trị này truyền tiếp xuống .then() cuối cùng).",
-      "Dữ liệu",
-      "Lỗi nghiêm trọng Uncaught Error",
+      "Kết quả in ra là 'Lỗi rồi' vì khi một lỗi được ném ra (throw) bên trong chuỗi Promise, hệ thống sẽ ngay lập tức dừng toàn bộ chương trình và in thông báo lỗi lên bảng điều khiển mà không chạy Kết quả in ra là một lỗi nghiêm trọng Uncaught Error vì phương thức .then() cuối cùng không thể nhận dữ liệu từ một phương thức .catch() vốn chỉ chuyên dùng để xử lý các tình huống thất bại.",
+      "tiếp.",
+      "Kết quả in ra là 'Đã xử lý' vì phương thức .catch() đã bắt được lỗi từ .then() phía trước và trả về một giá trị mới, giá trị này sau đó được truyền tiếp xuống phương thức .then() cuối cùng để in ra.",
+      "Kết quả in ra là 'Dữ liệu' vì phương thức .catch() chỉ có tác dụng thông báo lỗi chứ không thể làm thay đổi luồng dữ liệu ban đầu đã được truyền đi từ lệnh Promise.resolve() ở đầu chuỗi.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
     q: "Dự đoán thứ tự các số được in ra trong đoạn mã lồng nhau dưới đây:\nasync function first() { console.log('1'); return '2'; }\nasync function second() {\n  const val = await first();\n  console.log(val);\n  console.log('3');\n}\nsecond();\nconsole.log('4');",
     opts: [
-      "1, 2, 3, 4",
-      "1, 4, 2, 3 (Lệnh in '1' chạy đồng bộ khi gọi first, await tạm dừng second để chạy lệnh '4' bên ngoài, cuối cùng quay lại in '2' và '3').",
-      "4, 1, 2, 3",
-      "1, 2, 4, 3",
+      "Kết quả in ra là 1, 2, 3, 4 vì trình tự gọi hàm second() diễn ra trước lệnh in '4', nên toàn bộ logic bên trong hàm second và hàm first sẽ được thực hiện xong trước khi lệnh cuối cùng chạy.",
+      "Kết quả in ra là 1, 4, 2, 3 vì lệnh in '1' trong hàm first chạy đồng bộ khi được gọi bởi await, sau đó await tạm dừng hàm second để chạy lệnh '4' bên ngoài, cuối cùng mới quay lại in '2' và '3'.",
+      "Kết quả in ra là 4, 1, 2, 3 vì các hàm được đánh dấu async sẽ có độ ưu tiên thấp nhất trong hàng đợi Event Loop và chỉ được thực hiện sau khi tất cả các tác vụ khác đã hoàn tất.",
+      "Kết quả in ra là 1, 2, 4, 3 vì giá trị trả về '2' từ hàm first sẽ được in ra ngay lập tức do cơ chế tối ưu hóa của Node.js đối với các hàm async có nội dung đơn giản và không chứa tác vụ I/O.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
     q: "Phương thức \"Promise.all\" sẽ trả về kết quả gì nếu có một Promise bị reject?\nconst p1 = Promise.resolve('A');\nconst p2 = Promise.reject('B');\nconst p3 = Promise.resolve('C');\nPromise.all([p1, p2, p3]).catch(err => console.log(err));",
     opts: [
-      "Chuỗi 'B' (Promise.all hoạt động theo nguyên tắc 'fail-fast', sẽ reject ngay khi có bất kỳ một Promise nào trong mảng bị lỗi).",
-      "Thành công",
-      "Mảng ['A', 'B', 'C']",
-      "Lỗi cú pháp",
+      "Kết quả in ra là chuỗi 'B' vì phương thức Promise.all hoạt động theo nguyên tắc \"fail-fast\", nghĩa là nó sẽ ngay lập tức chuyển sang trạng thái Rejected nếu có bất kỳ một Promise nào trong mảng bị lỗi.",
+      "Kết quả in ra là 'Thành công' vì hai Promise p1 và p3 đã hoàn thành thành công, chiếm đa số trong mảng nên hệ thống sẽ bỏ qua lỗi duy nhất của p2 để tiếp tục thực hiện lệnh trong khối .then().",
+      "Kết quả in ra là một mảng ['A', 'B', 'C'] vì Promise.all đảm bảo sẽ thu thập đầy đủ kết quả của tất cả các tác vụ bất kể chúng thành công hay thất bại để người dùng có thể tự xử lý sau đó.",
+      "Hệ thống sẽ báo lỗi cú pháp vì chúng ta không được phép đưa một Promise đã bị từ chối (Rejected) vào trong danh sách các tham số của phương thức Promise.all theo quy định của JavaScript.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
     q: "Thư viện lõi (Core Libraries) trong Node.js được định nghĩa như thế nào?",
     opts: [
-      "Các gói phải cài đặt qua npm.",
-      "Các mô-đun được tích hợp sẵn vào môi trường thực thi Node.js, sử dụng được ngay mà không cần cài đặt.",
-      "Tập hợp mã JS chỉ hoạt động trên trình duyệt.",
-      "Tệp cấu hình hệ thống.",
+      "Thư viện lõi là các gói phần mềm được cộng đồng phát triển và yêu cầu lập trình viên phải cài đặt thông qua trình quản lý gói npm trước khi có thể sử dụng trong dự án.",
+      "Thư viện lõi là các mô-đun được tích hợp sẵn vào môi trường thực thi Node.js, cho phép nhà phát triển sử dụng ngay lập tức mà không cần thực hiện thao tác cài đặt từ bên ngoài.",
+      "Thư viện lõi là tập hợp các đoạn mã JavaScript được thiết kế riêng để chỉ hoạt động trên môi trường trình duyệt web nhằm mục đích tương tác với giao diện người dùng.",
+      "Thư viện lõi là các tệp tin cấu hình hệ thống giúp Node.js có thể kết nối với các hệ điều hành khác nhau mà không cần thông qua các lệnh lập trình JavaScript thông thường.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
     q: 'Chỉ số ổn định (Stability Index) mức "2 - Stable" của một thư viện lõi có ý nghĩa gì?',
     opts: [
-      "Tính năng đã lỗi thời.",
-      "Chỉ dành cho nhà phát triển đóng góp mã nguồn cho Node.js.",
-      "Đang trong quá trình thử nghiệm sơ khai.",
-      "Tính năng đã đạt đến độ chín muồi, API ổn định và không có thay đổi lớn gây phá vỡ tính tương thích trong tương lai gần.",
+      "Tính năng này đã lỗi thời và không còn được khuyến khích sử dụng, lập trình viên nên tìm kiếm các giải pháp thay thế khác vì nó sẽ bị loại bỏ trong phiên bản chính tiếp theo.",
+      "Tính năng này chỉ dành riêng cho các nhà phát triển đóng góp mã nguồn cho nhân của Node.js và không được phép sử dụng trong các ứng dụng thương mại thông thường.",
+      "Tính năng này vẫn đang trong quá trình thử nghiệm sơ khai và có thể bị thay đổi hoàn toàn về cấu trúc hoặc bị xóa bỏ trong các phiên bản cập nhật nhỏ tiếp theo của Node.js.",
+      "Tính năng này đã đạt đến độ chín muồi về kỹ thuật, các API của nó được coi là ổn định và sẽ không có những thay đổi lớn gây phá vỡ tính tương thích trong tương lai gần.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 3,
   },
   {
     q: 'Mô-đun "fs" (File System) trong Node.js chủ yếu được sử dụng để làm gì?',
     opts: [
-      "Quản lý kết nối mạng không dây.",
-      "Cung cấp các API để tương tác với hệ thống tệp tin (đọc, ghi, xóa, quản lý thư mục).",
-      "Điều khiển bàn phím, chuột.",
-      "Tối ưu hóa GPU.",
+      "Mô-đun này được thiết kế để quản lý các kết nối mạng không dây và cấu hình các giao thức bảo mật cho máy chủ web chạy trên nền tảng đám mây.",
+      "Mô-đun này cung cấp các giao diện lập trình ứng dụng để tương tác với hệ thống tệp tin, cho phép đọc, ghi, xóa và quản lý các thư mục trên ổ đĩa vật lý.",
+      "Mô-đun này chịu trách nhiệm điều khiển các thiết bị ngoại vi của máy tính như bàn phím, chuột và màn hình thông qua các lệnh lập trình JavaScript.",
+      "Mô-đun này được dùng để tối ưu hóa hiệu suất của các phép toán logic phức tạp bằng cách chuyển hướng xử lý sang các đơn vị xử lý đồ họa (GPU) của máy chủ.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
-    q: "Sự khác biệt giữa các phương thức đồng bộ (Sync) và bất đồng bộ (Async) trong mô-đun fs là gì?",
+    q: "Sự khác biệt giữa các phương thức đồng bộ (Synchronous) và bất đồng bộ (Asynchronous) trong mô-đun fs là gì?",
     opts: [
-      "Sync bắt buộc đặt trong hàm async.",
-      "Không có sự khác biệt hiệu năng.",
-      "Phương thức đồng bộ sẽ dừng luồng chính cho đến khi hoàn tất, trong khi bất đồng bộ dùng callback/promise để không chặn luồng chính.",
-      "Bất đồng bộ chậm hơn và tốn bộ nhớ hơn.",
+      "Các phương thức đồng bộ bắt buộc phải được đặt bên trong các hàm async, trong khi các phương thức bất đồng bộ có thể chạy trực tiếp ở cấp độ cao nhất của mã nguồn.",
+      "Không có sự khác biệt nào về mặt hiệu năng giữa hai loại phương thức này, chúng chỉ khác nhau ở cách thức viết cú pháp lệnh để làm cho mã nguồn trông đẹp hơn.",
+      "Phương thức đồng bộ sẽ dừng luồng thực thi chính cho đến khi tác vụ hoàn tất, trong khi phương thức bất đồng bộ sử dụng callback hoặc promise để không chặn luồng chính.",
+      "Phương thức bất đồng bộ sẽ tiêu tốn nhiều tài nguyên bộ nhớ hơn và có tốc độ xử lý chậm hơn nhiều so với việc sử dụng các phương thức đồng bộ truyền thống.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
     q: 'Mô-đun "path" trong thư viện lõi cung cấp các tính năng quan trọng nào?',
     opts: [
-      "Xử lý và biến đổi đường dẫn tệp tin, giúp mã nguồn hoạt động chính xác trên các hệ điều hành khác nhau (Windows, Linux).",
-      "Thuật toán tìm đường đi ngắn nhất.",
-      "Mã hóa dữ liệu đường truyền.",
-      "Giao diện đồ họa kéo thả tệp tin.",
+      "Cung cấp các phương thức để xử lý và biến đổi đường dẫn tệp tin, giúp đảm bảo mã nguồn hoạt động chính xác trên các hệ điều hành khác nhau như Windows hay Linux.",
+      "Cung cấp các thuật toán để tìm kiếm đường đi ngắn nhất giữa các nút dữ liệu trong một cấu trúc cây thư mục phức tạp của các ứng dụng quản lý dữ liệu lớn.",
+      "Cung cấp các công cụ để thực hiện việc mã hóa dữ liệu đường truyền giữa máy chủ và trình duyệt nhằm bảo vệ thông tin cá nhân của người dùng cuối.",
+      "Cung cấp giao diện đồ họa để người dùng có thể kéo thả và sắp xếp các tệp tin trực tiếp trên máy chủ thông qua giao diện dòng lệnh của Node.js.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
-    q: 'Phương thức "path.join()" có đặc điểm gì nổi bật so với nối chuỗi đường dẫn thông thường?',
+    q: 'Phương thức "path.join()" có đặc điểm gì nổi bật so với việc cộng chuỗi đường dẫn thông thường?',
     opts: [
-      "Bắt buộc dùng đường dẫn tuyệt đối.",
-      "Kiểm tra tệp tin có tồn tại hay không.",
-      "Tự động dùng dấu phân cách phù hợp với OS và làm sạch các đoạn đường dẫn thừa dấu gạch chéo.",
-      "Nén đường dẫn thành định dạng nhị phân.",
+      "Nó bắt buộc lập trình viên phải cung cấp đường dẫn tuyệt đối bắt đầu từ ổ đĩa gốc, nếu không hệ thống sẽ báo lỗi và dừng toàn bộ chương trình ngay lập tức.",
+      "Nó thực hiện việc kiểm tra xem tệp tin có thực sự tồn tại trên ổ đĩa hay không trước khi thực hiện việc nối các đoạn đường dẫn lại với nhau thành một chuỗi.",
+      "Nó tự động sử dụng các dấu phân cách phù hợp với hệ điều hành đang chạy và làm sạch các đoạn đường dẫn bị thừa dấu gạch chéo để tạo ra một đường dẫn chuẩn.",
+      "Nó thực hiện việc nén đường dẫn thành một định dạng tệp tin nhị phân có dung lượng nhỏ hơn để tăng tốc độ truy cập dữ liệu cho hệ thống tệp tin của máy chủ.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
     q: 'Đối tượng "process" trong Node.js đại diện cho điều gì?',
     opts: [
-      "Quy trình cài đặt Node.js.",
-      "Tiến trình đang thực thi của ứng dụng, cung cấp thông tin môi trường chạy, biến hệ thống và kiểm soát luồng thoát.",
-      "Luồng dữ liệu hình ảnh.",
-      "Giao thức truyền tải thay thế HTTP.",
+      "Đại diện cho một quy trình cài đặt phần mềm Node.js lên máy tính của người dùng và quản lý các khóa bản quyền của các thư viện thương mại đi kèm.",
+      "Đại diện cho tiến trình đang thực thi của ứng dụng Node.js, cung cấp thông tin về môi trường chạy, các biến hệ thống và khả năng kiểm soát luồng thoát của ứng dụng.",
+      "Đại diện cho một luồng dữ liệu hình ảnh đang được xử lý trong các ứng dụng đa phương tiện, giúp tăng tốc độ hiển thị các khung hình lên màn hình máy tính.",
+      "Đại diện cho một giao thức truyền tải dữ liệu mới được thiết kế để thay thế hoàn toàn cho giao thức HTTP truyền thống trong các kết nối mạng tốc độ cao.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
     q: "Cách thức truy cập vào các biến môi trường (Environment Variables) thông qua đối tượng process là gì?",
     opts: [
-      "Phải nạp mô-đun 'dotenv'.",
-      "Chỉ truy cập qua callback bất đồng bộ.",
-      "Sử dụng thuộc tính process.env để lấy đối tượng chứa tất cả các biến môi trường.",
-      "Sử dụng phương thức process.getEnv().",
+      "Lập trình viên phải thực hiện nạp mô-đun 'dotenv' từ thư viện lõi trước khi có thể truy cập vào các thuộc tính bên trong đối tượng process liên quan đến môi trường.",
+      "Các biến môi trường chỉ có thể được truy cập thông qua các hàm callback bất đồng bộ để đảm bảo tính bảo mật và tránh việc rò rỉ thông tin nhạy cảm của hệ thống.",
+      "Sử dụng thuộc tính process.env để lấy về một đối tượng chứa tất cả các biến môi trường đã được thiết lập trong hệ điều hành hoặc tệp cấu hình của dự án.",
+      "Sử dụng phương thức process.getEnv() và truyền vào tên của biến cần lấy dưới dạng một chuỗi văn bản để hệ thống thực hiện tìm kiếm trong bộ nhớ đệm.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
     q: 'Mô-đun "os" trong thư viện lõi thường được sử dụng khi nào?',
     opts: [
-      "Khi cần lấy thông tin phần cứng và hệ điều hành (RAM, CPU, địa chỉ mạng).",
-      "Khi muốn tạo cửa sổ giao diện đồ họa.",
-      "Khi cần cài đặt lại hệ điều hành.",
-      "Khi cần tối ưu hóa hình ảnh/video.",
+      "Khi lập trình viên cần lấy các thông tin về phần cứng và hệ điều hành của máy chủ như dung lượng bộ nhớ RAM, thông tin CPU, tên máy chủ hoặc địa chỉ mạng.",
+      "Khi lập trình viên muốn tạo ra các cửa sổ giao diện đồ họa (windows) để người dùng tương tác trực tiếp trên màn hình máy tính thay vì sử dụng trình duyệt web.",
+      "Khi lập trình viên cần thực hiện việc cài đặt lại hệ điều hành hoặc cập nhật các bản vá lỗi bảo mật cho máy chủ từ bên trong mã nguồn JavaScript của ứng dụng.",
+      "Khi cần thực hiện việc tối ưu hóa các tệp tin hình ảnh và video để giảm dung lượng lưu trữ trên các thiết bị di động có cấu hình phần cứng hạn chế.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
     q: "Đặc điểm của hệ thống mô-đun CommonJS (CJS) truyền thống trong Node.js là gì?",
     opts: [
-      "Sử dụng require() để nạp mô-đun đồng bộ và module.exports để chia sẻ mã nguồn.",
-      "Tự động nạp tất cả tệp trong thư mục.",
-      "Sử dụng import/export.",
-      "Yêu cầu phần mở rộng .mjs.",
+      "Sử dụng hàm require() để nạp các mô-đun một cách đồng bộ và đối tượng module.exports để chia sẻ mã nguồn giữa các tệp tin JavaScript khác nhau trong dự án.",
+      "Tự động nạp tất cả các tệp tin có trong thư mục hiện tại mà không cần lập trình viên phải viết mã lệnh yêu cầu nạp mô-đun một cách thủ công và tường minh.",
+      "Sử dụng cú pháp import và export để quản lý mã nguồn và hỗ trợ việc nạp các mô-đun một cách bất đồng bộ ngay từ khi ứng dụng bắt đầu khởi chạy.",
+      "Yêu cầu tất cả các tệp tin phải được đặt tên với phần mở rộng là .mjs để hệ thống có thể nhận diện và thực thi các đoạn mã lệnh theo tiêu chuẩn mới nhất.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
     q: "Sự khác biệt chính của ECMAScript Modules (ESM) so với CommonJS là gì?",
     opts: [
-      "ESM sử dụng cú pháp import/export hiện đại, nạp mô-đun theo cơ chế bất đồng bộ và tĩnh.",
-      "ESM chỉ chạy trên phiên bản Node.js cũ.",
-      "ESM bắt buộc dùng 'use strict'.",
-      "ESM không hỗ trợ thư viện lõi.",
+      "ESM sử dụng cú pháp import/export theo tiêu chuẩn ngôn ngữ JavaScript hiện đại và cho phép việc nạp các mô-đun diễn ra theo cơ chế bất đồng bộ và tĩnh.",
+      "ESM chỉ có thể hoạt động trên các phiên bản Node.js cũ và không còn được hỗ trợ trong các phiên bản LTS (Long Term Support) mới nhất hiện nay của nhà phát triển.",
+      "ESM bắt buộc lập trình viên phải sử dụng từ khóa 'use strict' ở đầu mỗi tệp tin mã nguồn để hệ thống có thể thực hiện việc kiểm tra các lỗi cú pháp nghiêm trọng.",
+      "ESM không hỗ trợ việc nạp các thư viện lõi của Node.js như fs hay path mà chỉ cho phép nạp các mô-đun do người dùng tự định nghĩa trong thư mục dự án.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
     q: 'Mô-đun "util" cung cấp phương thức promisify() nhằm mục đích gì?',
     opts: [
-      "Sửa lỗi logic đơn giản.",
-      "Tạo bản sao sâu (deep copy).",
-      "Chuyển đổi hàm sử dụng callback truyền thống sang định dạng trả về Promise để dùng với async/await.",
-      "Nén tệp tin JS.",
+      "Kiểm tra tính hợp lệ của các đối tượng dữ liệu phức tạp và tự động sửa chữa các lỗi logic đơn giản trước khi dữ liệu được gửi xuống cơ sở dữ liệu để lưu trữ.",
+      "Tạo ra một bản sao hoàn toàn độc lập của một đối tượng (deep copy) để tránh các vấn đề liên quan đến việc chia sẻ tham chiếu bộ nhớ trong các tác vụ bất đồng bộ.",
+      "Chuyển đổi các hàm sử dụng callback theo kiểu truyền thống của Node.js sang định dạng trả về một Promise để có thể sử dụng dễ dàng với cú pháp async/await.",
+      "Thực hiện việc nén các tệp tin mã nguồn JavaScript thành các định dạng bảo mật hơn nhằm ngăn chặn việc sao chép trái phép mã nguồn của các ứng dụng thương mại.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
     q: 'Vai trò của mô-đun "events" và lớp EventEmitter là gì?',
     opts: [
-      "Cung cấp nền tảng cho kiến trúc hướng sự kiện (event-driven), cho phép phát và lắng nghe sự kiện.",
-      "Theo dõi thao tác bàn phím/chuột.",
-      "Quản lý lập lịch (cron jobs).",
-      "Tạo kênh giao tiếp bảo mật giữa các tiến trình.",
+      "Cung cấp nền tảng cho kiến trúc hướng sự kiện (event-driven architecture), cho phép các đối tượng phát ra sự kiện và các đối tượng khác lắng nghe để phản hồi.",
+      "Thực hiện việc theo dõi các thao tác của người dùng trên bàn phím và chuột để ghi lại nhật ký hoạt động nhằm mục đích phân tích hành vi và trải nghiệm người dùng.",
+      "Chịu trách nhiệm quản lý việc lập lịch thực thi các công việc định kỳ (cron jobs) như sao lưu dữ liệu hoặc gửi email thông báo tự động cho người dùng hàng ngày.",
+      "Tạo ra các kênh giao tiếp bảo mật giữa các tiến trình khác nhau đang chạy trên cùng một máy chủ để trao đổi dữ liệu một cách nhanh chóng và an toàn nhất.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
     q: "Trong mô-đun fs, sự khác biệt giữa fs.readFile() và fs.promises.readFile() là gì?",
     opts: [
-      "Chỉ fs.readFile() đọc được tệp nhị phân.",
-      "fs.readFile() trả về dữ liệu ngay lập tức.",
-      "fs.readFile() dùng cơ chế callback, còn fs.promises.readFile() trả về Promise để xử lý.",
-      "Phiên bản promises chậm hơn.",
+      "Chỉ có phiên bản fs.readFile() là có khả năng đọc được các tệp tin nhị phân lớn, còn phiên bản promises chỉ giới hạn cho việc đọc các tệp tin văn bản đơn giản.",
+      "Phương thức fs.readFile() trả về dữ liệu ngay lập tức dưới dạng một chuỗi văn bản, còn phiên bản promises yêu cầu người dùng phải cung cấp một hàm callback.",
+      "Phương thức fs.readFile() sử dụng cơ chế callback truyền thống để trả về kết quả, trong khi fs.promises.readFile() trả về một đối tượng Promise để xử lý.",
+      "Phiên bản promises có tốc độ đọc tệp tin chậm hơn do hệ thống phải mất thêm thời gian để khởi tạo các đối tượng quản lý trạng thái phức tạp cho mỗi yêu cầu.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
-    q: "Để đăng ký một hàm lắng nghe (listener) cho sự kiện trong lớp EventEmitter, ta dùng phương thức nào?",
+    q: "Để đăng ký một hàm lắng nghe (listener) cho một sự kiện cụ thể trong lớp EventEmitter, lập trình viên sử dụng phương thức nào?",
     opts: [
-      "Sử dụng .on() hoặc .addListener().",
-      "Sử dụng thuộc tính .onEvent.",
-      "Sử dụng phương thức .emit().",
-      "Sử dụng từ khóa new Event().",
+      "Lập trình viên sử dụng các phương thức như .on() hoặc .addListener() để thực hiện việc đăng ký một hàm callback (listener) cho một sự kiện cụ thể, giúp đối tượng có thể phản hồi lại mỗi khi sự kiện đó được kích hoạt.",
+      "Lập trình viên sử dụng thuộc tính .onEvent được tích hợp sẵn bên trong mọi đối tượng của Node.js để đăng ký các hàm xử lý sự kiện mà không cần phải thực hiện việc nạp thêm bất kỳ mô-đun nào từ thư viện lõi.",
+      "Lập trình viên sử dụng phương thức .emit() để định nghĩa các hàm lắng nghe sự kiện, phương thức này đóng vai trò là một trình quản lý giúp hệ thống tự động nhận diện các thay đổi từ phía người dùng cuối một cách nhanh chóng.",
+      "Lập trình viên bắt buộc phải sử dụng từ khóa 'new Event()' kết hợp với phương thức .register() từ mô-đun 'events' để có thể thiết lập các trình lắng nghe sự kiện cho các đối tượng không kế thừa từ lớp EventEmitter.",
     ],
-    chapter: "Chương 3.2: Thư viện lõi Node.js",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1329,7 +1329,7 @@ const questions = [
       "Không có sự khác biệt thực tế nào giữa hai phương thức này, chúng được thiết kế để có thể dùng thay thế cho nhau hoàn toàn nhằm mục đích làm phong phú cú pháp lệnh.",
       "path.resolve() được thiết kế để chỉ làm việc với các địa chỉ URL trang web, còn path.join() được dùng chuyên biệt cho các đường dẫn tệp tin cục bộ trên máy tính.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1340,7 +1340,7 @@ const questions = [
       "Nó yêu cầu người dùng phải có quyền quản trị cao nhất của hệ điều hành mới có thể thực thi được lệnh thoát, nếu không hệ thống sẽ báo lỗi phân quyền nghiêm trọng.",
       "Lệnh này chỉ hoạt động được trên các môi trường phát triển cục bộ và sẽ hoàn toàn bị vô hiệu hóa khi ứng dụng được triển khai lên các máy chủ sản xuất thực tế.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1351,7 +1351,7 @@ const questions = [
       "Cài đặt thêm một thư viện hỗ trợ từ bên ngoài có tên là 'esm-loader' và nạp nó vào ứng dụng thông qua tham số dòng lệnh --require khi khởi chạy máy chủ Node.js.",
       "Thực hiện việc nén toàn bộ dự án thành một định dạng tệp tin duy nhất và sử dụng trình biên dịch Babel để chuyển đổi mã nguồn sang định dạng mà Node.js có thể hiểu được.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1362,73 +1362,73 @@ const questions = [
       "Chúng chỉ có sẵn trong hệ thống mô-đun CommonJS; trong ECMAScript Modules, lập trình viên phải sử dụng các cách tiếp cận khác thông qua import.meta.url để lấy thông tin tương tự.",
       "Chúng là các biến toàn cục thực sự của Node.js, tương tự như đối tượng process hoặc console, và có thể được truy cập từ bất kỳ tệp tin nào mà không phụ thuộc vào loại mô-đun.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
     q: "Tại sao việc sử dụng các thư viện lõi lại giúp ứng dụng Node.js có hiệu năng tốt hơn?",
     opts: [
-      "Vì chúng được viết một phần bằng ngôn ngữ C++ và được tối ưu hóa sâu trong nhân của Node.js, giúp tận dụng tối đa sức mạnh của phần cứng hơn các thư viện bên ngoài.",
-      "Vì các thư viện lõi không chứa bất kỳ đoạn mã JavaScript nào mà chỉ bao gồm các lệnh máy thuần túy, giúp bỏ qua bước thông dịch của công cụ V8 trong quá trình chạy.",
+      "Vì chúng được viết một phần bằng ngôn ngữ C++ và được tối ưu hóa sâu trong nhân của Vì các thư viện lõi không chứa bất kỳ đoạn mã JavaScript nào mà chỉ bao gồm các lệnh máy thuần túy, giúp bỏ qua bước thông dịch của công cụ V8 trong quá trình chạy.",
+      "Node.js, giúp tận dụng tối đa sức mạnh của phần cứng hơn các thư viện bên ngoài.",
       "Vì chúng tự động nén tất cả dữ liệu đầu vào và đầu ra bằng các thuật toán nén hiện đại nhất, giúp giảm thiểu tối đa băng thông truyền tải và dung lượng bộ nhớ sử dụng.",
       "Vì chúng có khả năng tự động phát hiện và sửa chữa các lỗi phần cứng của máy chủ ngay trong quá trình thực thi để đảm bảo ứng dụng luôn hoạt động ổn định nhất có thể.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
-    q: "Dự đoán kết quả của đoạn mã xử lý đường dẫn: path.join('/users', 'admin', '..', 'projects', 'node');",
+    q: "Dự đoán kết quả của đoạn mã xử lý đường dẫn sau đây: const path = require(&#39;path&#39;)\;\nconst result = path.join(&#39;/users&#39;, &#39;admin&#39;, &#39;..&#39;, &#39;projects&#39;, &#39;node&#39;)\;\nconsole.log(result)\;",
     opts: [
       'Kết quả trả về là chuỗi văn bản "/users/projects/node" vì phương thức này đã thực hiện việc chuẩn hóa đường dẫn, trong đó ký hiệu ".." có tác dụng lùi lại một cấp thư mục, làm loại bỏ thư mục "admin" ra khỏi kết quả cuối cùng.',
       'Hệ thống sẽ báo một lỗi thực thi nghiêm trọng vì đường dẫn chứa ký hiệu ".." được coi là một hành vi truy cập trái phép vào các thư mục cấp cao hơn và bị các thư viện lõi của Node.js ngăn chặn vì lý do bảo mật.',
       'Kết quả trả về là chuỗi văn bản "/users/admin/../projects/node" vì phương thức path.join chỉ thực hiện việc nối các đoạn chuỗi lại với nhau bằng dấu gạch chéo mà không quan tâm đến ý nghĩa của các ký hiệu đặc biệt.',
       'Kết quả trả về là chuỗi văn bản "/projects/node" vì khi gặp ký hiệu ".." hệ thống sẽ tự động hiểu rằng cần phải quay trở lại thư mục gốc của hệ điều hành và bắt đầu tính lại đường dẫn từ đầu cho đến hết các tham số.',
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
-    q: "Thứ tự các ký tự in ra màn hình console khi thực thi đoạn mã emitter.emit('update') sau khi đăng ký A rồi đến B?",
+    q: "Thứ tự các ký tự in ra màn hình console khi thực thi đoạn mã sự kiện sau là gì?",
     opts: [
       'Kết quả in ra là ký tự "B" rồi đến ký tự "A" vì hệ thống ưu tiên thực hiện các trình lắng nghe được khai báo sau cùng nhằm đảm bảo các tính năng mới nhất của ứng dụng luôn được cập nhật và xử lý trước tiên.',
       'Kết quả in ra là hai ký tự "A" và "B" nhưng thứ tự xuất hiện của chúng là hoàn toàn ngẫu nhiên vì Node.js sẽ thực hiện các trình lắng nghe sự kiện dưới dạng các tác vụ bất đồng bộ song song trên các luồng khác nhau.',
       'Kết quả in ra là ký tự "A" rồi đến ký tự "B" vì trong Node.js, các trình lắng nghe sự kiện (listeners) sẽ được thực thi theo đúng thứ tự mà chúng đã được đăng ký với đối tượng EventEmitter trước đó.',
       'Kết quả in ra chỉ bao gồm duy nhất ký tự "B" vì mỗi một sự kiện trong Node.js chỉ cho phép có tối đa một trình lắng nghe hoạt động, và trình lắng nghe sau sẽ tự động ghi đè hoàn toàn lên trình lắng nghe trước đó.',
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
-    q: 'Nếu chạy "node app.js hello 123", kết quả của console.log(process.argv[2] + process.argv[1]) là gì?',
+    q: 'Nếu bạn chạy lệnh "node app.js hello 123" và trong tệp app.js có đoạn mã sau, kết quả là gì?',
     opts: [
       "Hệ thống sẽ báo lỗi vì mảng process.argv chỉ được phép chứa tối đa hai phần tử mặc định và việc truy cập vào chỉ số thứ hai sẽ dẫn đến lỗi vượt quá phạm vi của mảng dữ liệu trong JavaScript.",
       'Kết quả trả về là chuỗi văn bản "hello123" vì hệ thống sẽ lấy tham số đầu tiên người dùng truyền vào (hello) nối với tham số thứ hai (123) để tạo thành một chuỗi duy nhất hiển thị trên màn hình.',
       'Kết quả trả về là một chuỗi bao gồm nội dung "hello" kết hợp với đường dẫn tuyệt đối của tệp tin app.js vì trong mảng process.argv, chỉ số 1 luôn lưu trữ đường dẫn đến tệp tin script đang được thực thi.',
       'Kết quả trả về là giá trị số 123 vì hệ thống sẽ bỏ qua tham số văn bản "hello" và chỉ thực hiện việc in ra giá trị của tham số dạng số duy nhất được tìm thấy trong danh sách các đối số dòng lệnh.',
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
-    q: "Dự đoán thứ tự in ra của đoạn mã kết hợp giữa fs.readFile (bất đồng bộ) và fs.readFileSync (đồng bộ):",
+    q: "Dự đoán thứ tự in ra của đoạn mã kết hợp giữa fs đồng bộ và bất đồng bộ này:",
     opts: [
       "Thứ tự in ra là X, Y, Z vì JavaScript sẽ thực hiện nạp tệp tin ở chế độ bất đồng bộ trước, sau đó mới lần lượt thực hiện các lệnh in dữ liệu ra màn hình bảng điều khiển theo thứ tự dòng lệnh.",
       "Thứ tự in ra là Y, Z, X vì lệnh in 'Y' và lệnh đọc tệp đồng bộ kèm in 'Z' sẽ chạy ngay lập tức trên luồng chính, còn lệnh in 'X' phải chờ tệp được đọc xong ở chế độ bất đồng bộ mới được thực thi.",
       "Thứ tự in ra là Y, X, Z vì sau khi thực hiện lệnh in 'Y', hệ thống sẽ ưu tiên thực hiện các hàm callback của tác vụ bất đồng bộ trước khi cho phép các lệnh đồng bộ tiếp theo được phép hoạt động.",
       'Kết quả in ra là Z, Y, X vì các phương thức có hậu tố "Sync" luôn được Node.js ưu tiên đẩy lên đầu hàng đợi thực thi để đảm bảo dữ liệu quan trọng luôn được xử lý trước các tác vụ thông thường khác.',
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
-    q: "Đoạn mã \"path.resolve('/etc', 'nginx', 'sites-available')\" trả về kết quả như thế nào trên Linux?",
+    q: 'Đoạn mã sử dụng "path.resolve" sau đây trả về kết quả như thế nào trên Linux?',
     opts: [
       'Kết quả trả về là chuỗi "nginx/sites-available" vì phương thức resolve sẽ tự động loại bỏ thư mục gốc đầu tiên nếu nó nhận thấy có quá nhiều cấp thư mục được truyền vào trong các tham số.',
       "Hệ thống sẽ trả về giá trị undefined vì phương thức path.resolve chỉ hoạt động với các đường dẫn tương đối và sẽ không chấp nhận các tham số bắt đầu bằng dấu gạch chéo đại diện cho thư mục gốc.",
       'Kết quả trả về là đường dẫn tuyệt đối "/etc/nginx/sites-available" vì khi tham số đầu tiên bắt đầu bằng dấu gạch chéo, resolve sẽ coi đó là gốc và nối các đoạn đường dẫn tiếp theo một cách tuần tự.',
       'Kết quả trả về là đường dẫn bao gồm cả thư mục làm việc hiện tại của ứng dụng được nối thêm vào phía trước của đoạn chuỗi "/etc/nginx/sites-available" để tạo thành một địa chỉ duy nhất.',
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
@@ -1439,7 +1439,7 @@ const questions = [
       "npm đóng vai trò là một trình quản lý gói mặc định cho Node.js, bao gồm một kho lưu trữ trực tuyến chứa hàng triệu thư viện và một công cụ dòng lệnh để quản lý các gói phụ thuộc của dự án.",
       "npm đóng vai trò là một hệ điều hành siêu nhỏ được tích hợp vào Node.js để quản lý việc giao tiếp giữa phần mềm và các thiết bị phần cứng vật lý thông qua các trình điều khiển chuyên dụng.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
@@ -1450,7 +1450,7 @@ const questions = [
       "Tệp tin này dùng để lưu trữ toàn bộ mã nguồn nhị phân của các thư viện bên ngoài nhằm mục đích tăng tốc độ khởi động cho ứng dụng mỗi khi máy chủ được kích hoạt lại từ đầu.",
       "Tệp tin này dùng để lưu trữ lịch sử các lần chỉnh sửa mã nguồn của lập trình viên và tự động đồng bộ hóa các thay đổi đó lên các dịch vụ lưu trữ đám mây như GitHub hay GitLab.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1461,7 +1461,7 @@ const questions = [
       "Dependencies là các gói cần thiết để ứng dụng chạy trong môi trường thực tế, còn devDependencies là các gói chỉ phục vụ cho việc phát triển như kiểm thử, định dạng mã hoặc biên dịch.",
       "Dependencies là các thư viện mã nguồn mở hoàn toàn miễn phí, trong khi devDependencies là các thư viện thương mại yêu cầu lập trình viên phải trả phí bản quyền hàng tháng để sử dụng.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
@@ -1472,7 +1472,7 @@ const questions = [
       "Hệ thống sẽ tự động xóa bỏ gói này nếu phát hiện có một gói khác tương đương được cài đặt vào dự án nhằm mục đích tiết kiệm dung lượng lưu trữ cho thư mục node_modules hiện tại.",
       "Hệ thống chỉ cho phép cập nhật lên các phiên bản có sự thay đổi ở số cuối cùng (Patch) để đảm bảo tính ổn định tối đa cho ứng dụng và tránh mọi xung đột về mã nguồn có thể xảy ra.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1483,7 +1483,7 @@ const questions = [
       "Tệp tin này dùng để khóa toàn bộ mã nguồn của dự án lại để người dùng khác không thể xem hoặc chỉnh sửa các đoạn mã nhạy cảm bên trong các thư viện được cài đặt từ internet.",
       "Tệp tin này chứa các thông tin đăng nhập và mã khóa bảo mật của lập trình viên để hệ thống tự động xác thực quyền truy cập vào các kho lưu trữ gói riêng tư của doanh nghiệp.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1494,7 +1494,7 @@ const questions = [
       "Thư mục này chứa các tệp tin thực thi của hệ điều hành giúp các ứng dụng Node.js có thể giao tiếp trực tiếp với bộ vi xử lý và card đồ họa của máy tính nhằm tăng hiệu suất xử lý tác vụ.",
       "Thư mục này là nơi lưu trữ các tệp tin tạm thời được sinh ra trong quá trình ứng dụng vận hành và sẽ tự động được hệ thống xóa sạch mỗi khi lập trình viên tắt máy tính hoặc đóng trình duyệt.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1505,7 +1505,7 @@ const questions = [
       "Khi lập trình viên muốn khởi tạo một dự án Node.js mới, lệnh này sẽ dẫn dắt người dùng qua các câu hỏi để tự động tạo ra một tệp tin package.json cơ bản cho dự án đó.",
       "Khi lập trình viên muốn xóa bỏ toàn bộ các gói phụ thuộc hiện có trong thư mục node_modules để thực hiện việc cài đặt lại từ đầu nhằm sửa chữa các lỗi liên quan đến phiên bản gói.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
@@ -1516,7 +1516,7 @@ const questions = [
       "npx cho phép lập trình viên thực thi trực tiếp các gói nhị phân (binary) từ kho lưu trữ npm mà không cần phải thực hiện thao tác cài đặt vĩnh viễn chúng vào hệ thống máy tính.",
       "npx là một thư viện hỗ trợ chuyên dùng để chuyển đổi các đoạn mã JavaScript từ định dạng ESM sang định dạng CommonJS để đảm bảo tính tương thích trên các phiên bản Node.js cũ.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
@@ -1527,7 +1527,7 @@ const questions = [
       "Khi gói đó cung cấp các công cụ dòng lệnh (CLI tools) được sử dụng rộng rãi cho nhiều dự án khác nhau trên máy tính, ví dụ như các trình quản lý phiên bản Node.js hoặc trình biên dịch mã.",
       "Khi lập trình viên muốn chia sẻ gói thư viện đó cho tất cả các người dùng khác trên internet thông qua kho lưu trữ công khai của npm mà không cần phải đăng ký tài khoản thành viên.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
@@ -1538,7 +1538,7 @@ const questions = [
       "Lệnh này thực hiện việc quét toàn bộ hệ thống để tìm kiếm và xóa bỏ các phiên bản thư viện cũ đã lỗi thời, sau đó tự động thay thế chúng bằng các phiên bản mới nhất từ kho lưu trữ npm.",
       "Lệnh này sẽ kích hoạt chế độ hiệu suất cao cho các thư viện hiện có, cho phép chúng sử dụng tối đa sức mạnh của bộ vi xử lý để xử lý các yêu cầu từ phía người dùng một cách nhanh nhất.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1549,7 +1549,7 @@ const questions = [
       "Dùng để kiểm tra hiệu suất thực thi của các đoạn mã lệnh trong ứng dụng và đưa ra các đề xuất tối ưu hóa để ứng dụng có thể chạy nhanh hơn trên các thiết bị di động cấu hình yếu.",
       "Dùng để tự động gửi báo cáo lỗi của ứng dụng về máy chủ quản trị của npm mỗi khi ứng dụng gặp sự cố hoặc bị treo trong quá trình người dùng cuối đang thực hiện các thao tác trên web.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1560,7 +1560,7 @@ const questions = [
       "Dùng để lưu trữ các câu lệnh SQL phục vụ cho việc khởi tạo cấu trúc cơ sở dữ liệu và nạp dữ liệu mẫu vào ứng dụng trong lần đầu tiên cài đặt môi trường phát triển trên máy tính mới.",
       "Dùng để viết các đoạn ghi chú và hướng dẫn sử dụng chi tiết cho các lập trình viên khác trong nhóm, giúp họ hiểu rõ hơn về logic xử lý của từng mô-đun bên trong ứng dụng.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1571,7 +1571,7 @@ const questions = [
       "X là năm phát hành, Y là tháng phát hành, và Z là số thứ tự của bản cập nhật trong tháng đó nhằm giúp lập trình viên dễ dàng theo dõi lịch sử phát triển của thư viện theo thời gian.",
       "X đại diện cho mức độ bảo mật của gói, Y đại diện cho tốc độ thực thi của các đoạn mã lệnh, và Z đại diện cho độ bao phủ kiểm thử (test coverage) hiện có của thư viện đó trong thực tế.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1582,7 +1582,7 @@ const questions = [
       "Vì hệ thống Git không hỗ trợ việc quản lý các tệp tin có cấu trúc lồng ghép phức tạp và sẽ tự động báo lỗi nếu lập trình viên cố tình đưa thư mục này vào trong quá trình đồng bộ hóa mã nguồn.",
       "Vì các thư viện trong thư mục này chỉ có tác dụng trên máy tính của người tạo ra dự án và hoàn toàn không có khả năng hoạt động trên các máy tính của những thành viên khác trong cùng một nhóm.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1593,7 +1593,7 @@ const questions = [
       "Khi ứng dụng cần thực hiện việc kết nối với các thiết bị phần cứng cùng cấp trong mạng nội bộ để thực hiện việc tính toán song song và chia sẻ gánh nặng xử lý cho máy chủ trung tâm.",
       "Khi một gói thư viện chứa các đoạn mã lệnh bị trùng lặp với các gói khác và hệ thống cần phải thực hiện việc gộp chúng lại thành một thực thể duy nhất để tiết kiệm tài nguyên bộ nhớ đệm.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1604,7 +1604,7 @@ const questions = [
       "Dùng để kiểm tra các gói phụ thuộc hiện có và liệt kê danh sách các gói đã có phiên bản mới hơn trên kho lưu trữ trực tuyến của npm để lập trình viên có thể cân nhắc việc thực hiện cập nhật.",
       "Dùng để tự động xóa bỏ các đoạn mã lệnh không còn được sử dụng trong ứng dụng (dead code) nhằm mục đích làm sạch dự án và tăng tốc độ thực thi cho các tác vụ xử lý dữ liệu phức tạp.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
@@ -1615,7 +1615,7 @@ const questions = [
       "Các trình quản lý gói như Yarn hay pnpm thường tập trung vào việc cải thiện tốc độ cài đặt gói thông qua cơ chế lưu trữ đệm hiệu quả hơn và cách thức quản lý cấu trúc thư mục node_modules tối ưu hơn.",
       "Yarn và pnpm yêu cầu người dùng phải trả phí thuê bao hàng năm để sử dụng các tính năng nâng cao, trong khi npm hoàn toàn miễn phí cho tất cả mọi đối tượng lập trình viên trên toàn thế giới.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
@@ -1626,7 +1626,7 @@ const questions = [
       "Dùng để ghi lại toàn bộ nhật ký các lỗi phát sinh trong quá trình cài đặt gói và tự động gửi các báo cáo này về cho nhà phát triển hệ điều hành để họ có thể thực hiện việc sửa lỗi từ xa.",
       "Dùng để lưu trữ các thông tin về quyền sở hữu trí tuệ và các giấy phép bản quyền của tất cả các thư viện bên ngoài đang được sử dụng trong ứng dụng để phục vụ cho các mục đích pháp lý.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1637,7 +1637,7 @@ const questions = [
       "Hệ thống chỉ thực hiện việc tải mã nguồn của gói đó về máy tính dưới định dạng tệp nén và chờ đợi lệnh giải nén thủ công từ phía lập trình viên trước khi chính thức đưa vào sử dụng trong mã nguồn.",
       "Hệ thống sẽ xóa bỏ gói thư viện đó khỏi dự án hiện tại nếu phát hiện thấy nó đã tồn tại từ trước nhằm mục đích đảm bảo rằng ứng dụng luôn sử dụng phiên bản gốc ban đầu của thư viện đó.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1648,7 +1648,7 @@ const questions = [
       "Việc thư mục quá nặng sẽ giúp cho ứng dụng web của người dùng cuối có tốc độ tải trang nhanh hơn gấp nhiều lần vì toàn bộ thư viện đã được máy chủ Node.js tối ưu hóa một cách triệt để nhất.",
       "Đây là dấu hiệu cho thấy phần cứng máy tính của lập trình viên đang gặp sự cố và cần phải thực hiện việc thay thế ổ đĩa cứng mới có dung lượng lớn hơn để đảm bảo tính ổn định cho dự án Node.js.",
     ],
-    chapter: "Chương 3: Lập trình bất đồng bộ - Node Module",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1659,7 +1659,7 @@ const questions = [
       "Đây là một kỹ thuật lập trình cho phép ứng dụng Node.js có thể tự động tạo ra hàng loạt các luồng (threads) mới mỗi khi có một yêu cầu truy cập dữ liệu từ phía người dùng gửi tới máy chủ.",
       "Đây là một cấu trúc dữ liệu đặc biệt dùng để lưu trữ các tệp tin hình ảnh và video dưới dạng các sự kiện nhị phân nhằm mục đích tối ưu hóa dung lượng bộ nhớ đệm cho các ứng dụng đa phương tiện.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1670,7 +1670,7 @@ const questions = [
       "Lớp FileSystem nằm trong mô hình mô-đun fs, chịu trách nhiệm quản lý việc đọc và ghi dữ liệu đồng thời phát ra các tín hiệu khi quá trình tương tác với ổ đĩa vật lý hoàn tất thành công.",
       "Lớp HttpInternal được thiết kế để quản lý các kết nối mạng và chỉ có khả năng phát ra các sự kiện liên quan đến giao thức truyền tải văn bản siêu văn bản giữa máy chủ và trình duyệt web.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1681,7 +1681,7 @@ const questions = [
       "Lập trình viên sử dụng phương thức .trigger() vốn là một tiêu chuẩn của các thư viện phía khách (frontend) để yêu cầu Node.js thực hiện việc gửi thông báo đến các đối tượng đang quan tâm.",
       "Lập trình viên sử dụng phương thức .send() để chuyển tiếp các thông điệp sự kiện từ đối tượng phát đến đối tượng nhận thông qua các kênh giao tiếp bảo mật được thiết lập sẵn trong bộ nhớ.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1692,7 +1692,7 @@ const questions = [
       "Phương thức .on() yêu cầu lập trình viên phải cung cấp một hàm callback có tên, trong khi .once() chỉ chấp nhận các hàm ẩn danh (anonymous functions) để đảm bảo tính bảo mật cho ứng dụng.",
       "Không có sự khác biệt thực tế nào về cách hoạt động giữa hai phương thức này, chúng chỉ được thiết kế để làm phong phú thêm cú pháp lệnh giúp mã nguồn trông chuyên nghiệp hơn trong mắt người đọc.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1703,18 +1703,18 @@ const questions = [
       "Các trình lắng nghe sẽ được thực thi song song trên các luồng xử lý khác nhau của CPU để tối ưu hóa hiệu suất tính toán và giảm thiểu thời gian phản hồi cho các ứng dụng có nhiều người dùng.",
       "Thứ tự thực thi của các trình lắng nghe là hoàn toàn ngẫu nhiên và không thể dự đoán trước, do Node.js sử dụng thuật toán xáo trộn để tránh việc một trình lắng nghe chiếm dụng quá nhiều tài nguyên.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
     q: "Làm thế nào để đảm bảo một trình lắng nghe sự kiện được thực thi bất đồng bộ?",
     opts: [
-      "Lập trình viên có thể sử dụng các hàm như setImmediate() hoặc process.nextTick() bên trong trình lắng nghe để bao bọc các đoạn mã xử lý, giúp đẩy việc thực thi xuống hàng đợi sự kiện.",
-      "Lập trình viên chỉ cần khai báo hàm lắng nghe bằng từ khóa async, hệ thống sẽ tự động chuyển đổi toàn bộ cơ chế phát sự kiện của EventEmitter sang chế độ không chặn một cách mặc định.",
-      "Lập trình viên phải cài đặt thêm một thư viện quản lý luồng từ bên ngoài và thực hiện việc nạp mô-đun đó vào dự án trước khi thực hiện việc đăng ký trình lắng nghe cho các đối tượng EventEmitter.",
-      "Node.js không cho phép thực thi bất đồng bộ các trình lắng nghe sự kiện vì điều này sẽ làm hỏng cấu trúc hướng sự kiện và gây ra các lỗi nghiêm trọng liên quan đến việc rò rỉ bộ nhớ hệ thống.",
+      "## ***Khi một sự kiện được phát ra kèm theo các tham số, các trình lắng nghe sẽ nhận dữ liệu đó như thế nào?***",
+      "Tất cả các tham số sẽ được hệ thống gộp lại thành một mảng duy nhất và trình lắng nghe phải thực hiện việc trích xuất dữ liệu bằng kỹ thuật destructuring thì mới có thể sử dụng được.",
+      "Các tham số được truyền vào phương thức .emit() sau tên sự kiện sẽ được chuyển thành các đối số tương ứng cho hàm callback của trình lắng nghe theo đúng thứ tự mà chúng được phát đi.",
+      "Các tham số truyền vào sẽ tự động được mã hóa thành định dạng JSON và lưu trữ vào bộ nhớ đệm của máy chủ, trình lắng nghe cần phải thực hiện giải mã trước khi tiến hành xử lý logic.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1725,7 +1725,7 @@ const questions = [
       "Các tham số truyền vào sẽ tự động được mã hóa thành định dạng JSON và lưu trữ vào bộ nhớ đệm của máy chủ, trình lắng nghe cần phải thực hiện giải mã trước khi tiến hành xử lý logic.",
       "Trình lắng nghe không thể nhận trực tiếp tham số mà phải truy cập thông qua một đối tượng toàn cục có tên là event.data để lấy về các thông tin được gửi kèm theo trong quá trình phát sự kiện.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1736,7 +1736,7 @@ const questions = [
       "Đây là một sự kiện thông thường giống như mọi sự kiện khác và nếu không có trình lắng nghe nào được đăng ký thì hệ thống sẽ bỏ qua và tiếp tục thực hiện các tác vụ tiếp theo của ứng dụng.",
       "Nếu một sự kiện 'error' được phát ra mà không có ít nhất một trình lắng nghe nào đăng ký để xử lý, Node.js sẽ in thông báo lỗi ra màn hình và ngay lập tức dừng tiến trình đang chạy của ứng dụng.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 3,
   },
   {
@@ -1747,7 +1747,7 @@ const questions = [
       "Mỗi sự kiện chỉ được phép có duy nhất một trình lắng nghe hoạt động tại một thời điểm nhất định để đảm bảo rằng các luồng dữ liệu không bị xung đột hoặc gây ra các sai lệch về mặt logic tính toán.",
       "Giới hạn mặc định được thiết lập dựa trên số lượng nhân vật lý của bộ vi xử lý máy chủ, ví dụ nếu máy chủ có 4 nhân thì mỗi sự kiện sẽ được phép đăng ký tối đa là 4 trình lắng nghe tương ứng.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1758,7 +1758,7 @@ const questions = [
       "Yêu cầu người dùng phải cung cấp mã định danh duy nhất (ID) của trình lắng nghe vốn được hệ thống trả về ngay sau khi thực hiện thao tác đăng ký sự kiện thành công bằng phương thức .on().",
       "Lập trình viên phải cung cấp mật khẩu quản trị hệ thống bên trong các tham số của phương thức để xác nhận rằng hành động xóa trình lắng nghe là một thao tác hợp lệ và an toàn cho máy chủ.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1769,7 +1769,7 @@ const questions = [
       'Lập trình viên phải sử dụng kỹ thuật "Dependency Injection" để truyền một đối tượng EventEmitter vào trong hàm khởi tạo của lớp và lưu trữ nó dưới dạng một thuộc tính riêng tư của đối tượng.',
       "Chỉ các lớp được tích hợp sẵn trong nhân của Node.js mới có quyền sử dụng các tính năng hướng sự kiện, các lớp do người dùng tự định nghĩa sẽ bị hệ thống từ chối nếu cố tình kế thừa.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1780,7 +1780,7 @@ const questions = [
       "Kiến trúc hướng sự kiện giúp mã nguồn thực thi nhanh hơn nhiều lần vì nó loại bỏ hoàn toàn nhu cầu sử dụng các biến toàn cục và các cấu trúc điều khiển logic phức tạp như if...else hay switch.",
       "Kiến trúc hướng sự kiện cho phép ứng dụng vẫn hoạt động bình thường ngay cả khi bộ vi xử lý trung tâm (CPU) bị lỗi hoặc hệ điều hành của máy chủ gặp phải các sự cố kỹ thuật nghiêm trọng.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1791,7 +1791,7 @@ const questions = [
       "Trình lắng nghe mới sẽ được đưa lên vị trí đầu tiên của danh sách, đồng nghĩa với việc nó sẽ được hệ thống ưu tiên thực thi trước tất cả các trình lắng nghe đã được đăng ký từ trước đó.",
       "Phương thức này sẽ xóa bỏ toàn bộ danh sách các trình lắng nghe cũ và chỉ giữ lại duy nhất trình lắng nghe mới này để đảm bảo rằng không có sự chồng chéo trong việc xử lý các sự kiện.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
@@ -1802,7 +1802,7 @@ const questions = [
       "Dùng để tính toán dung lượng bộ nhớ mà mỗi trình lắng nghe đang chiếm dụng trong hệ thống và đưa ra các cảnh báo nếu tổng dung lượng vượt quá giới hạn cho phép của máy chủ web.",
       "Dùng để xác định số lượng các đối tượng khác nhau trên toàn hệ thống đang thực hiện việc lắng nghe sự kiện này một cách đồng thời thông qua các kết nối mạng không dây từ xa.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1813,7 +1813,7 @@ const questions = [
       "Sự kiện sẽ được lưu trữ vào một hàng đợi tạm thời và hệ thống sẽ liên tục kiểm tra cho đến khi có một trình lắng nghe được đăng ký thì mới chính thức kích hoạt việc xử lý dữ liệu liên quan.",
       "Node.js sẽ tự động tạo ra một trình lắng nghe mặc định để ghi lại thông tin về sự kiện đó vào tệp tin nhật ký hệ thống nhằm giúp lập trình viên có thể tra cứu lại các sự kiện bị bỏ lỡ sau này.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1824,7 +1824,7 @@ const questions = [
       "Mỗi khi máy chủ được khởi động thành công và sẵn sàng nhận các kết nối từ phía trình duyệt của người dùng thông qua các cổng giao tiếp mạng đã được thiết lập từ trước trong cấu hình.",
       "Mỗi khi tệp tin mã nguồn của ứng dụng máy chủ có sự thay đổi và lập trình viên thực hiện thao tác lưu tệp, hệ thống sẽ phát ra sự kiện này để tự động cập nhật lại các tính năng mới.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1835,7 +1835,7 @@ const questions = [
       "Một con số nguyên đại diện cho tổng số lượng tất cả các sự kiện khác nhau mà lập trình viên đã định nghĩa trong mã nguồn của ứng dụng kể từ khi dự án bắt đầu được triển khai thực tế.",
       "Một mảng chứa tất cả các tên của các trình lắng nghe (hàm callback) đang hoạt động để lập trình viên có thể dễ dàng quản lý và kiểm tra xem hàm nào đang chiếm dụng nhiều bộ nhớ nhất.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1846,7 +1846,7 @@ const questions = [
       "Không có bất kỳ sự khác biệt nào về mặt kiến trúc, cả hai đều là những tên gọi khác nhau của cùng một kỹ thuật lập trình JavaScript được sử dụng trong các phiên bản Node.js cũ trước đây.",
       "Mô hình Request-Response chỉ có thể hoạt động trên các mạng nội bộ cục bộ, còn mô hình Event-Driven được thiết kế chuyên biệt để hoạt động trên môi trường internet toàn cầu với độ bảo mật cao.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1857,7 +1857,7 @@ const questions = [
       "Vì hệ thống hướng sự kiện tự động xóa bỏ các đoạn mã lệnh bị trùng lặp và thay thế chúng bằng các hàm xử lý tối ưu hơn dựa trên các thuật toán học máy được tích hợp sẵn trong nhân Node.js.",
       "Vì khi sử dụng sự kiện, lập trình viên bắt buộc phải viết mã nguồn theo các mẫu thiết kế chuẩn quốc tế, từ đó giúp giảm thiểu tối đa các lỗi do con người gây ra trong quá trình phát triển.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1868,7 +1868,7 @@ const questions = [
       "EventEmitter là một cấu trúc cấp cao được xây dựng trên nền tảng của Event Loop, cho phép lập trình viên tương tác với các tác vụ bất đồng bộ một cách dễ dàng hơn thông qua các sự kiện tùy chỉnh.",
       "Event Loop sẽ tự động tạm dừng hoạt động mỗi khi có một phương thức .emit() được thực hiện để đảm bảo rằng toàn bộ tài nguyên CPU sẽ được tập trung cho việc xử lý sự kiện hiện tại.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 2,
   },
   {
@@ -1879,7 +1879,7 @@ const questions = [
       "Kết quả in ra là chuỗi văn bản '21' vì hệ thống ưu tiên thực hiện các trình lắng nghe sự kiện theo thứ tự ngược lại (vào sau ra trước) để đảm bảo các logic mới nhất luôn được xử lý đầu tiên.",
       "Kết quả in ra là chuỗi văn bản '1' vì lớp EventEmitter chỉ cho phép thực thi trình lắng nghe đầu tiên được tìm thấy và tự động bỏ qua tất cả các trình lắng nghe còn lại cho cùng một sự kiện.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 0,
   },
   {
@@ -1890,7 +1890,7 @@ const questions = [
       "Kết quả trả về là giá trị số 2 vì sự kiện 'click' đã được phát đi hai lần liên tiếp bằng phương thức emit, do đó trình lắng nghe sẽ được kích hoạt tương ứng hai lần để tăng biến đếm.",
       "Kết quả trả về là giá trị số 1 vì phương thức once đảm bảo rằng trình lắng nghe chỉ được thực thi duy nhất một lần và hệ thống sẽ tự động hủy đăng ký trình lắng nghe đó ngay sau lần gọi đầu tiên.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 3,
   },
   {
@@ -1901,7 +1901,7 @@ const questions = [
       "Kết quả in ra là chuỗi văn bản '45' vì trong kiến trúc hướng sự kiện của Node.js, tất cả các đối số truyền vào sẽ mặc định được hệ thống ép kiểu về dạng chuỗi văn bản trước khi thực hiện phép tính.",
       "Kết quả in ra là một mảng dữ liệu [4, 5] vì tất cả các đối số truyền vào sẽ được hệ thống tự động đóng gói lại thành một mảng duy nhất để đảm bảo tính toàn vẹn của dữ liệu trong quá trình truyền tải.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1912,7 +1912,7 @@ const questions = [
       "Chương trình sẽ chỉ in ra dòng chữ 'Bắt đầu' và sau đó tạm dừng vĩnh viễn để chờ đợi lập trình viên bổ sung thêm trình lắng nghe lỗi vào mã nguồn trước khi có thể tiếp tục thực thi các dòng tiếp theo.",
       "Chương trình sẽ in ra 'Bắt đầu', sau đó in ra nội dung của đối tượng lỗi 'Sự cố' và tiếp tục in ra 'Kết thúc' giống như cách xử lý các sự kiện thông thường khác trong môi trường Node.js.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1923,7 +1923,7 @@ const questions = [
       "Thứ tự in ra là '3', '4', '2', '1' vì hệ thống sẽ ưu tiên thực hiện toàn bộ các mã lệnh đồng bộ ở cấp độ cao nhất trước khi bắt đầu kích hoạt việc thực thi các trình lắng nghe sự kiện của đối tượng.",
       "Thứ tự in ra là '1', '2', '3', '4' vì kiến trúc hướng sự kiện sẽ tự động sắp xếp lại tất cả các dòng mã lệnh theo đúng thứ tự logic từ khởi tạo đến thực thi để tránh các xung đột dữ liệu tiềm ẩn.",
     ],
-    chapter: "Chương 3.3: Kiến trúc hướng sự kiện",
+    chapter: "Chương 3: Lập trình bất đồng bộ - Module",
     ans: 1,
   },
   {
@@ -1934,7 +1934,7 @@ const questions = [
       "REST là một thư viện JavaScript chuyên dụng được tích hợp sẵn trong nhân của Node.js nhằm mục đích tự động hóa việc thiết kế các giao diện người dùng mà không cần can thiệp vào mã nguồn backend.",
       "REST là một ngôn ngữ lập trình mới dùng để thay thế cho SQL trong việc truy vấn và quản lý các cơ sở dữ liệu quan hệ phức tạp trên các hệ thống máy chủ chạy hệ điều hành Linux.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -1945,7 +1945,7 @@ const questions = [
       "Tài nguyên là các phần cứng vật lý của máy chủ như dung lượng RAM hay số lượng nhân CPU mà ứng dụng Node.js đang sử dụng để xử lý các yêu cầu từ phía người dùng cuối.",
       "Tài nguyên là các địa chỉ IP của các máy tính khách đang thực hiện việc kết nối tới máy chủ, giúp hệ thống có thể phân loại và điều hướng luồng dữ liệu một cách chính xác nhất.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -1956,7 +1956,7 @@ const questions = [
       'Phương thức này được thiết kế để yêu cầu máy chủ truy xuất và trả về thông tin của một tài nguyên cụ thể, nó được coi là phương thức "an toàn" vì không làm thay đổi trạng thái của dữ liệu.',
       "Phương thức này được dùng để xóa bỏ vĩnh viễn một tài nguyên khỏi máy chủ và hệ thống sẽ không trả về bất kỳ dữ liệu nào ngoại trừ mã trạng thái xác nhận việc xóa đã thành công.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -1967,7 +1967,7 @@ const questions = [
       "Phương thức PUT thực hiện việc thay thế hoàn toàn tài nguyên hiện tại bằng một nội dung mới, còn PATCH chỉ cập nhật một phần các thuộc tính cụ thể của tài nguyên mà không thay thế toàn bộ.",
       "Phương thức PUT có tốc độ thực thi nhanh hơn nhiều so với PATCH do nó không cần phải thực hiện bước kiểm tra các dữ liệu cũ đang tồn tại trong cơ sở dữ liệu của ứng dụng.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -1978,7 +1978,7 @@ const questions = [
       "Nhóm mã này cảnh báo rằng đã xảy ra một lỗi nghiêm trọng từ phía máy khách, ví dụ như sai cú pháp yêu cầu hoặc người dùng không có quyền truy cập vào tài nguyên đã chọn.",
       "Nhóm mã này đại diện cho các lỗi phát sinh từ phía hệ thống máy chủ, khiến cho máy chủ không thể hoàn thành việc xử lý yêu cầu mặc dù thông tin từ máy khách gửi lên là hợp lệ.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -1989,7 +1989,7 @@ const questions = [
       "Khi người dùng cố gắng thực hiện một thao tác vượt quá quyền hạn được cấp phép, ví dụ như một khách vãng lai cố gắng xóa bài viết của quản trị viên hệ thống.",
       "Khi máy chủ gặp phải một lỗi logic trong mã nguồn JavaScript khiến cho nó bị treo và không thể gửi trả lại kết quả phản hồi cho trình duyệt web trong thời gian quy định.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2000,7 +2000,7 @@ const questions = [
       "Máy chủ sẽ tự động lưu trữ toàn bộ lịch sử các yêu cầu của người dùng vào bộ nhớ RAM để có thể phục vụ các yêu cầu tiếp theo mà không cần người dùng phải gửi lại thông tin xác thực.",
       "Ứng dụng web sẽ không bao giờ bị dừng hoạt động (down-time) ngay cả khi máy chủ gặp sự cố phần cứng vì trạng thái của ứng dụng luôn được đồng bộ hóa trên toàn thế giới.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2011,7 +2011,7 @@ const questions = [
       "Headers là một lớp bảo mật đặc biệt dùng để mã hóa toàn bộ đường truyền internet giữa máy chủ Node.js và các thiết bị di động để ngăn chặn việc đánh cắp dữ liệu cá nhân.",
       "Headers đóng vai trò là một thanh tiêu đề hiển thị trên trình duyệt web để người dùng có thể biết được tên của trang web và biểu tượng favicon của ứng dụng đang truy cập.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2022,7 +2022,7 @@ const questions = [
       "Thông báo rằng toàn bộ mã nguồn của trang web sẽ được viết bằng ngôn ngữ Java và người dùng cần phải cài đặt thêm các phần mềm hỗ trợ thì mới có thể xem được nội dung.",
       "Thông báo rằng yêu cầu này chỉ được phép thực hiện thông qua một ứng dụng di động cụ thể và sẽ bị từ chối nếu người dùng truy cập từ các trình duyệt web thông thường trên máy tính.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2033,7 +2033,7 @@ const questions = [
       "Vì lỗi này cho thấy máy chủ đã gặp phải một tình huống bất ngờ hoặc một lỗi logic trong mã nguồn khiến nó không thể thực hiện được yêu cầu mặc dù dữ liệu từ khách gửi lên là đúng.",
       "Vì lỗi này thông báo rằng tài khoản của người dùng đã bị khóa vĩnh viễn do vi phạm các chính sách bảo mật của ứng dụng và họ không thể truy cập vào hệ thống được nữa.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2044,7 +2044,7 @@ const questions = [
       "Có nghĩa là hệ thống sẽ tự động tạo ra một bản sao lưu dữ liệu mới cho mỗi lần người dùng gửi yêu cầu lên máy chủ để đảm bảo an toàn tuyệt đối cho thông tin cá nhân.",
       "Có nghĩa là yêu cầu đó chỉ có thể được thực hiện thành công duy nhất một lần và tất cả các lần thử lại sau đó sẽ bị máy chủ từ chối một cách hoàn toàn tự động.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2055,7 +2055,7 @@ const questions = [
       "Mô-đun 'path' chịu trách nhiệm xử lý các đường dẫn URI và tự động định tuyến các yêu cầu đến các tệp tin JavaScript tương ứng bên trong cấu trúc thư mục của dự án.",
       "Mô-đun 'events' được sử dụng để tạo ra các sự kiện tùy chỉnh nhằm mục đích thông báo cho người dùng biết khi nào máy chủ bắt đầu quá trình xử lý dữ liệu từ cơ sở dữ liệu.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2066,7 +2066,7 @@ const questions = [
       "Chứa các thông tin về yêu cầu đang gửi tới như địa chỉ URL, phương thức HTTP (GET/POST), các tiêu đề (headers) và dữ liệu được gửi từ phía máy khách (body).",
       "Chứa danh sách tất cả các biến môi trường nhạy cảm của dự án nhằm mục đích bảo mật và giúp hệ thống tự động xác thực quyền truy cập của người dùng cuối.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2077,7 +2077,7 @@ const questions = [
       "Dùng để viết nội dung chính của trang web dưới định dạng HTML và gửi trực tiếp tới màn hình của người dùng để hiển thị các thông tin hình ảnh và văn bản của ứng dụng.",
       "Dùng để thiết lập mã trạng thái HTTP và các tiêu đề phản hồi (response headers) cho gói tin trước khi gửi bất kỳ phần nội dung nào về cho máy khách.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 3,
   },
   {
@@ -2088,7 +2088,7 @@ const questions = [
       "Vì nó giúp cấu trúc của API trở nên rõ ràng, dễ hiểu đối với các lập trình viên khác và phản ánh đúng quan hệ phân cấp giữa các tài nguyên trong hệ thống.",
       "Vì các công cụ tìm kiếm như Google chỉ có thể lập chỉ mục cho các trang web có địa chỉ đường dẫn chứa các ký tự đặc biệt và các con số ngẫu nhiên không có ý nghĩa.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2099,7 +2099,7 @@ const questions = [
       "Đảm bảo rằng ứng dụng sẽ không bao giờ bị lỗi vì nếu một lớp xử lý gặp sự cố thì các lớp khác sẽ tự động thay thế và thực hiện nhiệm vụ của lớp đó một cách hoàn hảo.",
       "Giúp tăng tốc độ xử lý dữ liệu bằng cách nén toàn bộ các lớp lại thành một tệp tin duy nhất để hệ điều hành của máy chủ có thể thực thi mã máy nhanh hơn gấp nhiều lần.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2110,7 +2110,7 @@ const questions = [
       "401 là mã lỗi dành riêng cho các ứng dụng di động, trong khi 403 là mã lỗi được thiết kế chuyên biệt để chỉ hiển thị trên các trình duyệt web của máy tính cá nhân.",
       "Không có sự khác biệt thực tế nào giữa hai mã lỗi này, chúng chỉ là những cách gọi khác nhau để thông báo rằng người dùng đã nhập sai mật khẩu đăng nhập vào hệ thống.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2121,7 +2121,7 @@ const questions = [
       "Vì mục đích chính của yêu cầu đã hoàn thành (xóa tài nguyên), nên thông thường chỉ cần trả về mã trạng thái thành công (như 204 No Content) là đủ cho phía máy khách.",
       "Vì các trình duyệt web hiện đại sẽ tự động chặn các gói tin phản hồi có dung lượng lớn từ các phương thức DELETE để bảo vệ người dùng trước các cuộc tấn công mạng.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2132,7 +2132,7 @@ const questions = [
       "Tách biệt rõ ràng trách nhiệm giữa giao diện người dùng (máy khách) và việc lưu trữ dữ liệu (máy chủ), giúp hai thành phần này có thể phát triển độc lập với nhau.",
       "Máy khách có quyền can thiệp trực tiếp vào mã nguồn và cấu trúc cơ sở dữ liệu của máy chủ để thay đổi các tính năng của ứng dụng theo ý muốn cá nhân của người dùng.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2143,7 +2143,7 @@ const questions = [
       "Dùng để gửi một tín hiệu cảnh báo tới hệ điều hành rằng ứng dụng đang tiêu tốn quá nhiều tài nguyên và cần được ưu tiên cấp phát thêm bộ nhớ RAM để xử lý dữ liệu.",
       "Dùng để xóa sạch toàn bộ dữ liệu trong bộ nhớ đệm của trình duyệt web để người dùng bắt buộc phải tải lại trang từ đầu trong lần truy cập tiếp theo vào ứng dụng.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2154,7 +2154,7 @@ const questions = [
       'Trình duyệt sẽ hiển thị nội dung "Kết thúc lần 1", nhưng ở phía máy chủ, ứng dụng sẽ gặp lỗi "ERR_HTTP_HEADERS_SENT" vì lập trình viên cố gắng gửi thêm dữ liệu sau khi phản hồi đã đóng.',
       'Trình duyệt sẽ hiển thị nội dung "Kết thúc lần 2" vì trong kiến trúc hướng sự kiện, lệnh thực thi sau cùng luôn có quyền ghi đè lên các giá trị đã được thiết lập bởi các lệnh trước đó.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2165,7 +2165,7 @@ const questions = [
       'Trình duyệt sẽ hiển thị chuỗi văn bản "AC" và sau đó khoảng 100ms sẽ hiển thị thêm chữ "B" (tổng là "ACB") vì các lệnh write bên ngoài là đồng bộ, còn lệnh bên trong setTimeout là bất đồng bộ.',
       'Trình duyệt sẽ chỉ hiển thị duy nhất chữ "A" vì ngay khi gặp một tác vụ bất đồng bộ như setTimeout, Node.js sẽ mặc định đóng kết nối để bảo vệ tài nguyên hệ thống khỏi việc chờ đợi quá lâu.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2176,7 +2176,7 @@ const questions = [
       'Giá trị trả về là "Yes" vì Node.js tự động chuyển đổi tất cả các tên phương thức HTTP sang định dạng viết hoa để lập trình viên có thể so sánh một cách dễ dàng mà không cần lo về định dạng.',
       'Giá trị trả về là "No" vì thuộc tính req.method trong Node.js luôn giữ nguyên định dạng mà máy khách gửi lên, và nếu trình duyệt gửi "post" thì nó sẽ không khớp với chuỗi "POST" do phân biệt chữ hoa thường.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 3,
   },
   {
@@ -2187,7 +2187,7 @@ const questions = [
       "Máy chủ sẽ tự động bỏ qua lệnh thiết lập tiêu đề và chỉ gửi nội dung văn bản thuần túy về cho trình duyệt mà không kèm theo bất kỳ thông tin mô tả loại dữ liệu nào khác.",
       "Hệ thống sẽ tạm dừng tiến trình và chờ đợi lập trình viên thực hiện việc di chuyển lệnh setHeader lên phía trên lệnh end thì mới cho phép máy chủ tiếp tục hoạt động trở lại.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2198,7 +2198,7 @@ const questions = [
       "Máy chủ sẽ bị treo vĩnh viễn ở trạng thái chờ đợi vì lệnh console.log(req.body) sẽ kích hoạt một vòng lặp vô hạn để tìm kiếm dữ liệu bên trong các gói tin đang được truyền tải qua mạng internet.",
       "Bảng điều khiển sẽ in ra đối tượng dữ liệu JSON đã được phân tách (parsed) hoàn chỉnh vì Node.js mặc định tự động xử lý và chuyển đổi thân của yêu cầu POST thành một thuộc tính có tên là body.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2209,7 +2209,7 @@ const questions = [
       "Express.js là một ngôn ngữ lập trình cấp cao được xây dựng dựa trên cú pháp của JavaScript để chuyên xử lý các thuật toán nén dữ liệu và bảo mật cho các ứng dụng ngân hàng trực tuyến.",
       "Express.js là một khung làm việc (framework) ứng dụng web Node.js tối giản, linh hoạt và không áp đặt (unopinionated), cung cấp các tính năng mạnh mẽ để xây dựng ứng dụng web và API.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 3,
   },
   {
@@ -2220,7 +2220,7 @@ const questions = [
       "Vì nó bắt buộc lập trình viên phải tuân theo một cấu trúc thư mục cực kỳ nghiêm ngặt và không được phép thay đổi tên của bất kỳ tệp tin cấu hình nào trong dự án của mình.",
       "Vì nó chỉ hỗ trợ duy nhất một loại kiến trúc phần mềm cố định và sẽ từ chối thực thi nếu lập trình viên cố tình cài đặt thêm các mô-đun bên ngoài từ kho lưu trữ npm.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2231,7 +2231,7 @@ const questions = [
       "Middleware là công cụ dùng để nén toàn bộ mã nguồn của ứng dụng thành một tệp tin duy nhất nhằm mục đích giảm thiểu dung lượng khi triển khai ứng dụng lên môi trường internet.",
       "Middleware là các đoạn mã lệnh chuyên dùng để hiển thị các thông báo lỗi bằng hình ảnh sinh động lên trình duyệt web mỗi khi máy chủ gặp sự cố kỹ thuật hoặc bị quá tải tài nguyên.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2242,7 +2242,7 @@ const questions = [
       "Dùng để đăng ký các hàm middleware cho ứng dụng, các hàm này sẽ được thực thi cho mọi yêu cầu gửi tới máy chủ nếu không được giới hạn bởi một đường dẫn cụ thể nào đó.",
       "Dùng để khởi động máy chủ Node.js và yêu cầu hệ thống phải ưu tiên cấp phát tài nguyên bộ nhớ RAM tối đa cho các tác vụ xử lý dữ liệu từ cơ sở dữ liệu của ứng dụng.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2253,7 +2253,7 @@ const questions = [
       "Sử dụng thuộc tính req.query.id để hệ thống tự động trích xuất giá trị từ các tham số nằm sau dấu chấm hỏi trên địa chỉ URL của trình duyệt web người dùng đang sử dụng.",
       "Lập trình viên phải thực hiện việc phân tích chuỗi URL một cách thủ công bằng các hàm xử lý chuỗi của JavaScript để tìm ra vị trí của con số id cần lấy từ địa chỉ web.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2264,7 +2264,7 @@ const questions = [
       "Phương thức res.send() sẽ ngay lập tức đóng kết nối máy chủ, còn res.json() sẽ giữ kết nối mở cho đến khi người dùng cuối thực hiện thao tác tải lại trang web trên trình duyệt.",
       "Cả hai phương thức đều giống hệt nhau về mọi mặt và Express cung cấp hai tên gọi khác nhau chỉ nhằm mục đích giúp lập trình viên viết mã nguồn theo sở thích cá nhân của mình.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2275,7 +2275,7 @@ const questions = [
       "Đây là loại hàm middleware có đúng 4 tham số đầu vào (err, req, res, next), trong đó tham số đầu tiên đại diện cho đối tượng lỗi xảy ra trong quá trình ứng dụng thực thi.",
       "Đây là middleware tự động được hệ điều hành kích hoạt mỗi khi máy tính bị mất kết nối mạng internet để thông báo cho người dùng biết về trạng thái ngoại tuyến của thiết bị.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2286,7 +2286,7 @@ const questions = [
       "Sử dụng phương thức app.serveFiles() và liệt kê danh sách tất cả các tệp tin cần chia sẻ vào một mảng dữ liệu để hệ thống tự động nạp chúng vào bộ nhớ đệm của máy chủ.",
       "Lập trình viên phải viết các hàm xử lý sự kiện đọc tệp thủ công cho từng hình ảnh và tệp tin CSS thông qua thư viện lõi fs trước khi gửi dữ liệu về cho trình duyệt.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2297,7 +2297,7 @@ const questions = [
       "Dùng để thực hiện việc vẽ các biểu đồ toán học phức tạp trực tiếp trên máy chủ rồi chuyển đổi chúng thành định dạng hình ảnh để hiển thị lên trang web của ứng dụng.",
       "Dùng để thông báo cho hệ điều hành rằng ứng dụng cần được ưu tiên cấp phát thêm tài nguyên đồ họa nhằm mục đích xử lý các tác vụ liên quan đến video chất lượng cao.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2308,7 +2308,7 @@ const questions = [
       "Vì nếu khai báo sai thứ tự thì hệ điều hành sẽ từ chối thực thi tệp tin JavaScript đó và yêu cầu lập trình viên phải thực hiện việc sắp xếp lại danh sách các hàm xử lý lỗi.",
       "Thực tế thứ tự khai báo không quan trọng vì Express có cơ chế trí tuệ nhân tạo để tự động nhận diện và sắp xếp lại các hàm xử lý theo mức độ quan trọng của từng yêu cầu HTTP.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2319,7 +2319,7 @@ const questions = [
       "Cho phép chia nhỏ các route thành các mô-đun riêng biệt, giúp quản lý mã nguồn dễ dàng hơn, tăng khả năng tái sử dụng và giữ cho tệp tin chính của ứng dụng gọn gàng.",
       "Giúp thay thế hoàn toàn cho trình quản lý gói npm bằng cách cho phép lập trình viên có thể nạp các thư viện bên ngoài trực tiếp từ bên trong các hàm xử lý đường dẫn của dự án.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2330,7 +2330,7 @@ const questions = [
       "Sử dụng phương thức app.setStatusCode(code) để thiết lập một mã trạng thái duy nhất cho toàn bộ các phản hồi của ứng dụng web kể từ khi máy chủ được khởi động thành công.",
       "Mã trạng thái sẽ được Express tự động tính toán dựa trên nội dung của dữ liệu gửi về và lập trình viên không được phép can thiệp vào quá trình này để đảm bảo tính khách quan.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2341,7 +2341,7 @@ const questions = [
       "Dùng để nén dung lượng của các tệp tin hình ảnh có trong trang web nhằm mục đích giúp cho ứng dụng có thể tải nhanh hơn trên các thiết bị di động có đường truyền mạng yếu.",
       "Là một thư viện bảo mật giúp ngăn chặn việc người dùng có thể xem được mã nguồn HTML của trang web bằng cách thực hiện việc mã hóa toàn bộ các thẻ lệnh hiển thị dữ liệu.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2352,7 +2352,7 @@ const questions = [
       "Chuyển hướng các luồng dữ liệu từ cơ sở dữ liệu chính sang các máy chủ dự phòng mỗi khi hệ thống nhận thấy có dấu hiệu của việc quá tải hoặc bị tấn công từ bên ngoài.",
       "Yêu cầu trình duyệt web của người dùng phải thực hiện việc thay đổi màu sắc giao diện của ứng dụng dựa trên các thiết lập được gửi về từ máy chủ Node.js của dự án.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2363,7 +2363,7 @@ const questions = [
       "Tự động kiểm tra lỗi cú pháp cho tất cả các tệp tin cấu hình định dạng JSON trong dự án và đưa ra các cảnh báo nếu phát hiện có bất kỳ một sự sai sót nào về mặt dữ liệu.",
       "Dùng để tạo ra các đối tượng JSON ngẫu nhiên phục vụ cho việc kiểm thử hiệu suất xử lý dữ liệu của máy chủ web trong các tình huống có lượng truy cập đồng thời lớn.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2374,7 +2374,7 @@ const questions = [
       "Được gắn vào đối tượng router thông qua phương thức router.use() nhằm mục đích giới hạn phạm vi hoạt động của middleware chỉ trong một nhóm các đường dẫn cụ thể nào đó.",
       "Được gắn trực tiếp vào đối tượng ứng dụng (app) thông qua phương thức app.use() hoặc app.METHOD(), và nó sẽ có hiệu lực đối với toàn bộ luồng xử lý của ứng dụng đó.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 3,
   },
   {
@@ -2385,7 +2385,7 @@ const questions = [
       "Để yêu cầu máy chủ thực hiện việc bỏ qua tất cả các đoạn mã lệnh tiếp theo và ngay lập tức gửi phản hồi về cho người dùng để kết thúc phiên làm việc của yêu cầu hiện tại.",
       "Để khởi động lại vòng lặp sự kiện của Node.js nhằm mục đích xóa sạch các biến tạm thời đã được tạo ra trong quá trình Middleware thực hiện các tác vụ xử lý dữ liệu.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2396,7 +2396,7 @@ const questions = [
       "req.query chuyên dùng để lấy mật khẩu của người dùng gửi lên từ form, còn req.params dùng để lấy tên đăng nhập từ các tệp tin cookie được lưu trữ trên trình duyệt web.",
       "req.query là một hàm xử lý bất đồng bộ yêu cầu phải có từ khóa await, còn req.params là một thuộc tính đồng bộ có thể truy cập trực tiếp mà không cần chờ đợi hệ thống xử lý.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2407,18 +2407,18 @@ const questions = [
       "res.sendStatus() sẽ tự động đóng toàn bộ các tiến trình đang chạy của Node.js sau khi gửi mã trạng thái, còn res.status() cho phép ứng dụng tiếp tục hoạt động bình thường.",
       "Hai phương thức này chỉ có thể được sử dụng trong môi trường phát triển (development) và sẽ bị hệ thống vô hiệu hóa hoàn toàn khi ứng dụng được triển khai lên máy chủ thật.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
     q: 'Lợi ích của việc sử dụng Middleware của bên thứ ba (Third-party middleware) như "morgan" là gì?',
     opts: [
-      "Cung cấp các tính năng đã được xây dựng sẵn và tối ưu hóa (nh ghi nhật ký yêu cầu HTTP), giúp lập trình viên tiết kiệm thời gian phát triển và tập trung vào logic chính của ứng dụng.",
+      "Cung cấp các tính năng đã được xây dựng sẵn và tối ưu hóa (như ghi nhật ký yêu cầu HTTP), giúp lập trình viên tiết kiệm thời gian phát triển và tập trung vào logic chính của ứng dụng.",
       "Giúp chuyển đổi toàn bộ ứng dụng Express sang định dạng ứng dụng di động có thể cài đặt trực tiếp trên các hệ điều hành như Android hay iOS mà không cần viết lại mã nguồn.",
       "Giúp thay thế hoàn toàn các đoạn mã xử lý logic của lập trình viên bằng các thuật toán trí tuệ nhân tạo để ứng dụng có thể tự vận hành mà không cần sự can thiệp của con người.",
       "Tự động xóa bỏ các thành viên không có quyền truy cập ra khỏi dự án và thực hiện việc mã hóa toàn bộ ổ đĩa cứng của máy chủ để bảo vệ bí mật kinh doanh cho doanh nghiệp.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2429,7 +2429,7 @@ const questions = [
       "Hàm next() được gọi bên trong một middleware để thông báo cho Express chuyển quyền kiểm soát sang hàm middleware hoặc hàm xử lý route tiếp theo trong danh sách các hàm được đăng ký cho yêu cầu đó.",
       "Hàm next() là một phương thức đặc biệt dùng để xóa sạch bộ nhớ đệm của ứng dụng và thực hiện việc khởi động lại máy chủ Node.js ngay lập tức khi hệ thống phát hiện có lỗi xảy ra trong quá trình chạy.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2440,7 +2440,7 @@ const questions = [
       "Thuộc tính req.body là một chuỗi văn bản thuần túy chứa toàn bộ nội dung thô của gói tin HTTP và lập trình viên bắt buộc phải tự mình viết mã lệnh để phân tích chuỗi này nhằm lấy ra các giá trị cần thiết.",
       "Thuộc tính req.body chỉ chứa các tham số đơn giản được truyền qua địa chỉ URL của trình duyệt web và nó hoàn toàn không hỗ trợ việc lấy dữ liệu phức tạp được gửi từ các biểu mẫu HTML (form).",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2451,7 +2451,7 @@ const questions = [
       "Middleware xử lý lỗi phải được khai báo với đúng 4 tham số đầu vào (err, req, res, next) và bắt buộc phải được đặt ở vị trí sau cùng, sau tất cả các khai báo route và middleware khác của ứng dụng.",
       "Middleware xử lý lỗi là một công cụ thông minh giúp ứng dụng tự động sửa các lỗi cú pháp trong mã nguồn JavaScript mà không cần sự can thiệp của lập trình viên trong suốt quá trình phát triển dự án.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2462,7 +2462,7 @@ const questions = [
       "express.Router() bắt buộc lập trình viên phải sử dụng một ngôn ngữ lập trình khác không phải JavaScript để định nghĩa các đường dẫn URL của ứng dụng nhằm mục đích tăng cường tính bảo mật cho hệ thống.",
       "express.Router() là một dịch vụ lưu trữ đám mây của Express giúp tự động đồng bộ hóa toàn bộ mã nguồn của dự án lên các máy chủ dự phòng nhằm đảm bảo an toàn tuyệt đối cho dữ liệu của doanh nghiệp.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2473,7 +2473,7 @@ const questions = [
       "express.static() là một thuật toán mã hóa đặc biệt giúp bảo vệ các tệp tin trong máy chủ không bị người dùng xem được nội dung khi họ truy cập thông qua các trình duyệt web thông thường hiện nay.",
       "express.static() yêu cầu lập trình viên phải viết các hàm xử lý sự kiện đọc tệp thủ công cho từng tệp tin đơn lẻ có trên hệ thống trước khi gửi dữ liệu về cho trình duyệt của phía máy khách để hiển thị.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2484,7 +2484,7 @@ const questions = [
       "req.query dùng để lấy giá trị của các tham số động được định nghĩa bên trong đường dẫn URL của route bằng cách sử dụng dấu hai chấm ở phía trước tên của tham số đó trong mã nguồn JavaScript.",
       "req.query là một hàm xử lý đặc biệt của Express dùng để truy vấn trực tiếp vào cơ sở dữ liệu và trả về kết quả cho người dùng dưới dạng một mảng các đối tượng JSON sau khi đã qua xử lý logic.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2495,7 +2495,7 @@ const questions = [
       "res.sendFile() thực hiện việc xóa tệp tin khỏi ổ đĩa cứng của máy chủ ngay sau khi nội dung của tệp tin đó đã được truyền tải hoàn tất tới trình duyệt của người dùng cuối để đảm bảo an toàn thông tin.",
       "res.sendFile() chỉ hỗ trợ việc gửi các tệp tin văn bản đơn giản có đuôi .txt và hệ thống sẽ tự động báo lỗi nếu lập trình viên cố tình gửi các tệp tin có định dạng khác như .pdf hoặc các tệp tin nén .zip.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2506,7 +2506,7 @@ const questions = [
       "res.set() dùng để thiết lập lại mật khẩu cho người dùng hiện tại, còn res.status() dùng để hiển thị trạng thái kết nối mạng internet của máy chủ Node.js lên bảng điều khiển của nhà phát triển.",
       "res.set() bắt buộc phải được gọi sau phương thức res.send(), còn res.status() chỉ có thể được gọi bên trong các hàm xử lý lỗi middleware cấp ứng dụng của dự án Express đã được triển khai thực tế.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2517,7 +2517,7 @@ const questions = [
       "app.all() là một lệnh đặc biệt dùng để khởi động lại toàn bộ ứng dụng Express và xóa sạch các biến toàn cục hiện có trong bộ nhớ RAM của máy chủ để giải phóng tài nguyên cho hệ điều hành.",
       "app.all() yêu cầu trình duyệt web của người dùng phải thực hiện việc tải lại tất cả các tệp tin tĩnh của trang web mỗi khi có một thay đổi nhỏ nhất xảy ra trong mã nguồn của ứng dụng phía máy chủ.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2528,7 +2528,7 @@ const questions = [
       "Vì Express sẽ kiểm tra và thực thi route đầu tiên khớp với yêu cầu của người dùng; nếu một route tổng quát được đặt trước một route cụ thể, route cụ thể đó có khả năng sẽ không bao giờ được thực thi.",
       "Lập trình viên có thể khai báo route theo bất kỳ thứ tự nào vì Express sử dụng cơ chế xử lý song song để tìm ra route phù hợp nhất với yêu cầu của người dùng tại bất kỳ thời điểm nào.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2539,7 +2539,7 @@ const questions = [
       "Trình duyệt sẽ hiển thị chữ 'Hello' nhưng bảng điều khiển sẽ không in ra gì cả vì phương thức app.use chỉ có tác dụng đối với các yêu cầu không khớp với bất kỳ đường dẫn cụ thể nào đã được định nghĩa trong ứng dụng Express.",
       "Trình duyệt sẽ rơi vào trạng thái chờ đợi vĩnh viễn (Loading) vì middleware đã chiếm quyền điều khiển và Express không thể chuyển tiếp yêu cầu đến hàm app.get mặc dù lập trình viên đã thực hiện việc gọi hàm tiếp theo next.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2550,7 +2550,7 @@ const questions = [
       'Máy chủ sẽ ngay lập tức thông báo lỗi "Error: next is not defined" và tự động khởi động lại tiến trình để đảm bảo rằng ứng dụng không bị rò rỉ bộ nhớ do một yêu cầu HTTP không được giải phóng hoàn toàn.',
       "Trình duyệt sẽ nhận được phản hồi từ hệ điều hành thông báo rằng máy chủ đã đóng kết nối đột ngột vì Node.js sẽ tự động hủy các yêu cầu tiêu tốn quá 5 giây mà không thực hiện bất kỳ thao tác gửi dữ liệu nào.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2561,7 +2561,7 @@ const questions = [
       "Bảng điều khiển sẽ in ra chữ 'A' và sau đó là chữ 'B' vì Express cho phép khai báo nhiều hàm xử lý cho cùng một route và chúng sẽ được thực thi tuần tự nếu hàm phía trước gọi lệnh chuyển tiếp next.",
       "Bảng điều khiển chỉ in ra chữ 'A' và trình duyệt sẽ hiển thị chữ 'Done' vì Express chỉ cho phép mỗi route có duy nhất một hàm xử lý chính và các hàm bổ trợ phía sau sẽ bị hệ thống tự động loại bỏ khi thực thi.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2572,7 +2572,7 @@ const questions = [
       'Trình duyệt sẽ hiển thị chuỗi văn bản "ID: 123" vì Express tự động ánh xạ giá trị từ đường dẫn vào thuộc tính params và lập trình viên có thể truy cập bằng bất kỳ tên biến nào mà họ mong muốn sử dụng.',
       'Trình duyệt sẽ hiển thị chuỗi văn bản "ID: :id" vì Express sẽ coi toàn bộ đoạn văn bản nằm sau dấu gạch chéo cuối cùng là một chuỗi ký tự thuần túy và không thực hiện việc phân tách giá trị thực tế của tham số.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2583,7 +2583,7 @@ const questions = [
       "Trình duyệt hiển thị 'User Page' vì Express kiểm tra các route từ trên xuống dưới và địa chỉ '/user/me' đã khớp với định dạng của route động '/user/:id' (với giá trị id lúc này được coi là chuỗi \"me\").",
       'Máy chủ sẽ báo lỗi "Duplicate Route" và ngừng hoạt động vì lập trình viên không được phép khai báo hai đường dẫn có cấu trúc tương tự nhau bên trong cùng một ứng dụng web sử dụng framework Express.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2594,7 +2594,7 @@ const questions = [
       "Máy chủ sẽ bị dừng hoạt động ngay lập tức vì việc gọi hàm next kèm theo một đối tượng lỗi sẽ được coi là một hành vi vi phạm bảo mật nếu ứng dụng không chạy trong môi trường phát triển cục bộ.",
       "Bảng điều khiển sẽ in ra nội dung của lỗi 'Fail' vì Express có cơ chế tự động ghi nhật ký mọi lỗi phát sinh vào tệp tin hệ thống trước khi chuyển quyền điều khiển cho các hàm xử lý lỗi của người dùng.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2605,7 +2605,7 @@ const questions = [
       "Máy chủ sẽ báo lỗi vì dấu bằng (=) trong địa chỉ URL là một ký tự cấm và Express sẽ tự động chặn mọi yêu cầu chứa ký tự này để ngăn ngừa các cuộc tấn công tiêm nhiễm mã độc vào hệ thống.",
       "Trình duyệt sẽ hiển thị một mảng dữ liệu ['item', 'book'] vì thuộc tính query của Express sẽ luôn trả về toàn bộ các thành phần của chuỗi truy vấn dưới dạng danh sách các từ đơn lẻ để bảo mật.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2616,7 +2616,7 @@ const questions = [
       'Trình duyệt sẽ hiển thị chuỗi văn bản "search at 100" vì Express thực hiện việc trích xuất đồng thời tham số động "action" từ đường dẫn và giá trị "price" từ chuỗi truy vấn sau dấu chấm hỏi.',
       'Trình duyệt sẽ hiển thị chuỗi văn bản "search at undefined" vì trong Express, lập trình viên không được phép sử dụng đồng thời cả req.params và req.query bên trong cùng một hàm xử lý route.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2627,7 +2627,7 @@ const questions = [
       "Bảng điều khiển sẽ in ra chữ 'C' trước rồi mới đến chữ 'B' vì các middleware đăng ký bằng app.use luôn có độ ưu tiên thực thi cao hơn so với các hàm xử lý route cụ thể được đăng ký bằng app.get.",
       'Hệ thống sẽ ném ra lỗi "ERR_HTTP_HEADERS_SENT" ngay tại vị trí hàm next() vì lập trình viên không được phép gọi lệnh chuyển tiếp sang middleware khác sau khi đã gửi phản hồi về cho khách hàng.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2638,7 +2638,7 @@ const questions = [
       "Trình duyệt sẽ hiển thị nội dung của trang '/old' nhưng với văn bản của trang '/new' vì hệ thống thực hiện việc chuyển hướng ngầm bên trong máy chủ mà không thông báo cho trình duyệt web biết.",
       "Trình duyệt sẽ hiển thị một thông báo lỗi 404 vì phương thức res.redirect chỉ có tác dụng khi chuyển hướng đến các trang web bên ngoài và không hỗ trợ các đường dẫn nội bộ bên trong cùng một ứng dụng.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2649,7 +2649,7 @@ const questions = [
       "Trình duyệt sẽ báo lỗi 404 vì route bên trong đối tượng router phải được viết đầy đủ là '/api' thì hệ thống mới có thể nhận diện và thực hiện việc xử lý các yêu cầu HTTP từ phía máy khách.",
       "Máy chủ sẽ bị treo do đối tượng router là một ứng dụng độc lập và nó không thể giao tiếp được với đối tượng app chính nếu lập trình viên không sử dụng thêm các thư viện hỗ trợ từ bên ngoài.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2660,7 +2660,7 @@ const questions = [
       "Trình duyệt nhận diện kiểu nội dung là 'text/html' và mã trạng thái là 201 vì phương thức res.set được dùng để thiết lập thủ công các tiêu đề phản hồi (HTTP Headers) trước khi dữ liệu được gửi đi.",
       'Trình duyệt sẽ báo lỗi "Invalid Header" vì phương thức res.set chỉ được phép sử dụng để thiết lập các tiêu đề tùy chỉnh (custom headers) và không được phép can thiệp vào các tiêu đề tiêu chuẩn như Content-Type.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2671,7 +2671,7 @@ const questions = [
       "Bảng điều khiển chỉ in ra duy nhất số '1' và trình duyệt hiển thị 'Done' vì lệnh next() khi được đặt trong cấu trúc điều kiện sẽ tự động bỏ qua toàn bộ phần còn lại của tất cả các hàm xử lý.",
       "Hệ thống sẽ báo lỗi thực thi vì lập trình viên không được phép sử dụng từ khóa return kết hợp với hàm next() bên trong các hàm xử lý route của framework Express.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2682,7 +2682,7 @@ const questions = [
       'Trình duyệt hiển thị chuỗi văn bản "HelloWorld" vì Express sẽ tự động gộp các kết quả từ nhiều phương thức gửi phản hồi khác nhau thành một gói tin duy nhất để tối ưu hóa băng thông.',
       'Trình duyệt sẽ hiển thị chuỗi văn bản "World" vì phương thức thực hiện sau cùng luôn có quyền ghi đè lên dữ liệu đã được chuẩn bị bởi phương thức thực hiện trước đó trong luồng xử lý.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2693,7 +2693,7 @@ const questions = [
       'Trình duyệt hiển thị "User: Admin" vì các middleware có khả năng chỉnh sửa đối tượng yêu cầu (req) và các thay đổi này sẽ được bảo toàn khi chuyển tiếp sang hàm xử lý tiếp theo.',
       'Trình duyệt hiển thị chuỗi "User: Admin" nhưng chỉ khi lập trình viên khai báo biến user là một biến toàn cục (global) trong toàn bộ dự án Node.js của mình.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2704,7 +2704,7 @@ const questions = [
       "Trình duyệt sẽ hiển thị chữ 'Lost?' với mã trạng thái 404 vì middleware đăng ký bằng app.use nằm ở cuối cùng sẽ đóng vai trò như một hàm bắt các yêu cầu không khớp với bất kỳ route nào phía trên.",
       "Trình duyệt sẽ tự động chuyển hướng về trang chủ '/' vì Express có cơ chế tự động tìm kiếm route gần nhất nếu người dùng nhập sai địa chỉ URL trên thanh địa chỉ.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2715,7 +2715,7 @@ const questions = [
       "Trình duyệt hiển thị 'Yes' vì giá trị secret từ chuỗi truy vấn khớp với điều kiện, lệnh next() được gọi và luồng xử lý được chuyển tiếp đến hàm app.get tương ứng với đường dẫn '/info'.",
       "Máy chủ báo lỗi ReferenceError vì thuộc tính req.query chỉ có sẵn trong các hàm app.get và không thể truy cập được từ bên trong các middleware đăng ký bằng phương thức app.use.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2726,7 +2726,7 @@ const questions = [
       "Bảng điều khiển chỉ in ra số '1' vì phương thức app.get có độ ưu tiên cao nhất và nó sẽ tự động chặn mọi phương thức xử lý khác cho cùng một đường dẫn URL.",
       'Máy chủ báo lỗi "Duplicate Method" vì bạn không được phép khai báo cả app.get và app.all cho cùng một địa chỉ truy cập bên trong một ứng dụng Express.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2737,7 +2737,7 @@ const questions = [
       "Máy chủ sẽ báo lỗi \"Invalid Argument\" vì hàm next() chỉ chấp nhận tham số là một đối tượng lỗi (Error) và không chấp nhận các giá trị chuỗi văn bản như 'route'.",
       "Trình duyệt hiển thị 'A' vì hệ thống sẽ hiểu rằng lập trình viên muốn quay lại thực hiện từ đầu các lệnh bên trong hàm xử lý hiện tại để đảm bảo tính toàn vẹn dữ liệu.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2748,7 +2748,7 @@ const questions = [
       'Trình duyệt nhận được chuỗi "[object Object]" vì Express sẽ tự động chuyển đổi toàn bộ đối tượng nhận được sang định dạng văn bản thô để đảm bảo tốc độ truyền tải nhanh nhất.',
       "Trình duyệt sẽ nhận được nội dung của toàn bộ tệp tin package.json của dự án vì hệ thống sẽ hiểu nhầm tên middleware express.json là một yêu cầu truy cập tệp tin hệ thống.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2759,7 +2759,7 @@ const questions = [
       "Đây là một thư viện bảo mật giúp tự động mã hóa toàn bộ dữ liệu đường truyền giữa máy chủ và trình duyệt web để ngăn chặn các cuộc tấn công đánh cắp thông tin nhạy cảm của người dùng cuối.",
       "Đây là một trình quản lý gói nâng cao dùng để thay thế hoàn toàn cho npm, có khả năng tự động tải về các thư viện từ internet và nén chúng lại để giảm thiểu tối đa dung lượng bộ nhớ lưu trữ.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2770,7 +2770,7 @@ const questions = [
       "Lập trình viên sử dụng lệnh express init ejs và sau đó phải thực hiện thao tác kéo thả các tệp tin mẫu vào thư mục dự án một cách thủ công để hệ thống có thể nhận diện và bắt đầu quá trình thực thi kịch bản.",
       "Lập trình viên sử dụng lệnh express -v ejs và hệ thống sẽ tự động thực hiện việc cài đặt phiên bản EJS mới nhất từ kho lưu trữ npm vào thư mục node_modules mà không cần người dùng phải khai báo thêm.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2781,7 +2781,7 @@ const questions = [
       "Đây là tệp tin kịch bản chính dùng để khởi tạo máy chủ HTTP, thiết lập cổng lắng nghe (port) và thực hiện việc kết nối đối tượng ứng dụng Express vào quy trình vận hành của máy chủ thực tế.",
       "Đây là một thư mục tạm thời dùng để chứa các tệp tin nén của mã nguồn ứng dụng trước khi được triển khai lên các dịch vụ lưu trữ đám mây nhằm mục đích tối ưu hóa băng thông truyền tải dữ liệu qua mạng.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2792,7 +2792,7 @@ const questions = [
       "Để tách biệt rõ ràng giữa logic xử lý các đường dẫn URL (Routing) và logic hiển thị giao diện cho người dùng (Views), giúp mã nguồn dễ dàng quản lý, bảo trì và mở rộng hơn theo mô hình kiến trúc chuẩn.",
       "Để tự động chuyển đổi mã nguồn JavaScript thành các trang web tĩnh (HTML) nhằm tăng tốc độ tải trang tối đa cho những người dùng truy cập ứng dụng từ các thiết bị di động có cấu hình phần cứng yếu.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2803,7 +2803,7 @@ const questions = [
       "Tự động mã hóa toàn bộ mã nguồn giao diện thành các chuỗi ký tự ngẫu nhiên để ngăn chặn người dùng cuối không thể xem được mã HTML khi thực hiện thao tác kiểm tra phần tử trên trình duyệt web.",
       "Bắt buộc tất cả các tệp tin giao diện phải được viết bằng ngôn ngữ C++ để đảm bảo tốc độ hiển thị hình ảnh và video đạt mức tối đa trên các màn hình có độ phân giải cao như 4K hoặc 8K hiện nay.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2814,7 +2814,7 @@ const questions = [
       "Thẻ <%= %> chỉ có tác dụng đối với các biến kiểu dữ liệu số, còn thẻ <%- %> được thiết kế chuyên biệt để chỉ làm việc với các kiểu dữ liệu chuỗi văn bản có độ dài lớn vượt quá giới hạn thông thường.",
       "Cả hai thẻ thực tế đều có chức năng giống hệt nhau và lập trình viên có thể sử dụng chúng thay thế cho nhau tùy theo sở thích cá nhân mà không gây ra bất kỳ ảnh hưởng nào đến kết quả hiển thị cuối cùng.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2825,7 +2825,7 @@ const questions = [
       "Tên gọi ban đầu là EJS-Pro, một phiên bản nâng cấp của thư viện EJS được bổ sung thêm các tính năng mạnh mẽ về quản lý bộ nhớ đệm và tối ưu hóa tốc độ tải trang web cho các ứng dụng thương mại điện tử.",
       "Tên gọi ban đầu là Jade, và lý do của việc đổi tên là do tên này đã được đăng ký bản quyền thương hiệu bởi một công ty phần mềm khác, buộc cộng đồng phát triển phải chọn một tên gọi mới là Pug.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 3,
   },
   {
@@ -2836,7 +2836,7 @@ const questions = [
       "Pug tự động loại bỏ toàn bộ các thuộc tính CSS của trang web và thay thế chúng bằng các từ khóa JavaScript để trình duyệt có thể thực hiện việc vẽ giao diện một cách nhanh chóng hơn thông qua card đồ họa.",
       "Pug bắt buộc người dùng phải sử dụng các lệnh dòng lệnh để tạo ra từng phần tử HTML đơn lẻ mỗi khi muốn thay đổi nội dung hiển thị của trang web trong quá trình ứng dụng đang vận hành thực tế.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2847,7 +2847,7 @@ const questions = [
       "Lập trình viên cần sử dụng lệnh create-div --class=container --id=header và thực thi lệnh này trong môi trường dòng lệnh của hệ điều hành để tạo ra tệp tin giao diện tương ứng cho ứng dụng Node.js.",
       "Lập trình viên sử dụng ký hiệu @div(container, header) và hệ thống sẽ tự động chuyển đổi các tham số bên trong dấu ngoặc thành các thuộc tính phù hợp cho thẻ div khi trang web được hiển thị cho người dùng.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2858,7 +2858,7 @@ const questions = [
       "Template Engines bắt buộc người dùng phải trả phí bản quyền cho mỗi lần tải trang web thành công, từ đó giúp tạo ra nguồn thu nhập ổn định cho các doanh nghiệp phát triển ứng dụng web trên toàn thế giới.",
       "Template Engines tự động xóa bỏ toàn bộ các lỗi logic trong mã nguồn của lập trình viên và thay thế chúng bằng các thuật toán tối ưu để ứng dụng có thể chạy nhanh hơn trên các máy tính đời cũ.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2869,7 +2869,7 @@ const questions = [
       "Đây là Middleware chuyên dùng để nén các tệp tin hình ảnh có dung lượng lớn trước khi chúng được tải lên máy chủ nhằm tiết kiệm không gian lưu trữ của ổ đĩa cứng và tăng tốc độ xử lý cho hệ thống.",
       "Đây là Middleware đóng vai trò là một trình diệt virus trực tuyến, nó sẽ tự động quét tất cả các dữ liệu được gửi lên từ người dùng để phát hiện và ngăn chặn các đoạn mã độc hại có ý định tấn công máy chủ.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2880,7 +2880,7 @@ const questions = [
       'Cho phép phân tích các dữ liệu phức tạp được gửi lên dưới dạng các đối tượng lồng nhau (nested objects) bằng cách sử dụng thư viện "qs" thay vì chỉ hỗ trợ các chuỗi văn bản đơn giản theo tiêu chuẩn cũ.',
       "Tự động chuyển đổi tất cả các dữ liệu dạng số thành kiểu dữ liệu chuỗi văn bản để đảm bảo tính đồng nhất cho toàn bộ hệ thống cơ sở dữ liệu và tránh các lỗi xung đột kiểu dữ liệu thường gặp trong lập trình.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2891,7 +2891,7 @@ const questions = [
       "Vì thư viện body-parser đã bị nhà phát hành Node.js ra lệnh cấm sử dụng do chứa nhiều lỗ hổng bảo mật nghiêm trọng có thể làm rò rỉ dữ liệu của hàng triệu người dùng trên toàn thế giới hiện nay.",
       "Vì phương thức express.json() có khả năng tự động sửa chữa các lỗi cú pháp JSON mà người dùng gửi lên, trong khi body-parser sẽ ngay lập tức làm dừng hoạt động của máy chủ nếu gặp dữ liệu lỗi.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2902,7 +2902,7 @@ const questions = [
       "Giá trị của thuộc tính req.body sẽ là một đối tượng JSON hoàn chỉnh chứa toàn bộ các thông tin mà người dùng đã gửi lên máy chủ nhờ vào cơ chế tự động nhận diện dữ liệu của hệ điều hành máy tính.",
       "Giá trị của req.body sẽ chứa toàn bộ mã nguồn của trang web hiện tại để lập trình viên có thể thực hiện việc kiểm tra và chỉnh sửa lại giao diện một cách nhanh chóng ngay trong quá trình xử lý yêu cầu.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2913,7 +2913,7 @@ const questions = [
       "Đây là một thư viện bảo mật giúp tự động mã hóa toàn bộ cơ sở dữ liệu của doanh nghiệp thành các tệp tin hình ảnh để ngăn chặn các cuộc tấn công đánh cắp dữ liệu từ các tin tặc trên toàn thế giới.",
       "Đây là một hệ quản trị cơ sở dữ liệu quan hệ được cài đặt trực tiếp vào bên trong tệp tin thực thi của Node.js giúp ứng dụng có thể lưu trữ dữ liệu mà không cần phải cài đặt phần mềm MySQL Server.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2924,7 +2924,7 @@ const questions = [
       "Dùng để xóa bỏ toàn bộ các kết nối hiện có và thực hiện việc cài đặt lại hệ quản trị cơ sở dữ liệu MySQL ngay từ đầu để đảm bảo tính ổn định tối đa cho quá trình vận hành của ứng dụng web.",
       "Dùng để thông báo cho hệ điều hành rằng ứng dụng Node.js đang chuẩn bị thực hiện việc gửi các email thông báo tới người dùng và cần được ưu tiên cấp phát thêm băng thông internet để xử lý.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2935,7 +2935,7 @@ const questions = [
       "CreateConnection tạo ra một kết nối duy nhất và có thể bị ngắt nếu không sử dụng lâu, trong khi CreatePool quản lý một tập hợp các kết nối có thể tái sử dụng, giúp tăng hiệu suất cho các ứng dụng có nhiều người dùng.",
       "CreatePool là một phương thức thu phí bản quyền dành riêng cho các doanh nghiệp lớn, còn CreateConnection là phiên bản miễn phí hoàn toàn dành cho các lập trình viên đang trong quá trình học tập và nghiên cứu.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2946,7 +2946,7 @@ const questions = [
       "Lập trình viên nên sử dụng kỹ thuật truyền tham số thông qua dấu hỏi chấm (?) trong câu lệnh truy vấn thay vì cộng chuỗi trực tiếp các giá trị từ người dùng vào nội dung của lệnh SQL.",
       "Lập trình viên nên yêu cầu người dùng phải cung cấp mật khẩu quản trị cao nhất của máy chủ cơ sở dữ liệu mỗi khi họ muốn thực hiện một thao tác tìm kiếm hoặc cập nhật thông tin cá nhân trên web.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2957,7 +2957,7 @@ const questions = [
       "Hệ thống sẽ trả về một tệp tin nén có định dạng .zip chứa toàn bộ các bản ghi dữ liệu đã được mã hóa an toàn nhằm mục đích tiết kiệm dung lượng đường truyền mạng giữa máy chủ và trình duyệt web.",
       "Hệ thống sẽ trả về một con số nguyên duy nhất đại diện cho tổng số lượng các bảng dữ liệu hiện đang tồn tại bên trong cơ sở dữ liệu mà ứng dụng Node.js đang thực hiện việc kết nối và tương tác.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -2968,7 +2968,7 @@ const questions = [
       "Đóng kết nối hiện tại tới máy chủ cơ sở dữ liệu một cách an toàn sau khi tất cả các truy vấn đang chờ xử lý đã hoàn thành, giúp giải phóng tài nguyên cho hệ thống và tránh lãng phí kết nối.",
       "Thông báo cho người dùng biết rằng ứng dụng đang chuẩn bị ngừng hoạt động và yêu cầu họ phải thực hiện việc lưu lại toàn bộ các công việc đang làm dở trên trình duyệt web ngay lập tức.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -2979,7 +2979,7 @@ const questions = [
       "Giải quyết vấn đề tốc độ truyền tải dữ liệu của HTTP quá chậm bằng cách nén toàn bộ các gói tin dữ liệu thành định dạng ánh sáng để có thể di chuyển với tốc độ cực nhanh trong các sợi cáp quang.",
       "Giải quyết vấn đề bảo mật của giao thức HTTP bằng cách tự động thay đổi địa chỉ IP của máy chủ liên tục để các tin tặc không thể tìm ra vị trí thực tế của ứng dụng đang vận hành trên internet.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -2990,7 +2990,7 @@ const questions = [
       "Đây là một đoạn mã khóa dùng để mở khóa các tính năng cao cấp của thư viện express-session mà thông thường lập trình viên phải trả phí bản quyền hàng tháng thì mới có thể truy cập được.",
       "Đây là một thông điệp bí mật sẽ được hiển thị lên màn hình trình duyệt web mỗi khi người dùng thực hiện thao tác đăng nhập không thành công nhằm mục đích trêu chọc và gây cười cho họ.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3001,7 +3001,7 @@ const questions = [
       "Dữ liệu được lưu trữ trực tiếp trong bộ nhớ RAM (Memory Store) của máy chủ Node.js, điều này rất nhanh nhưng dữ liệu sẽ bị mất hoàn toàn nếu máy chủ bị khởi động lại hoặc bị sập đột ngột.",
       "Dữ liệu được lưu trữ trên các máy chủ vệ tinh của không gian vũ trụ để đảm bảo rằng ngay cả khi trái đất gặp sự cố thì thông tin đăng nhập của người dùng vẫn luôn được an toàn tuyệt đối.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -3012,7 +3012,7 @@ const questions = [
       "Nó yêu cầu máy chủ phải thực hiện việc xóa sạch toàn bộ lịch sử truy cập của người dùng ngay sau khi họ đóng trình duyệt để đảm bảo rằng không có bất kỳ ai có thể theo dõi được hoạt động của họ.",
       "Nó là một lệnh cấm không cho phép ứng dụng Node.js có thể thực hiện việc cập nhật các phiên bản mới của thư viện express-session nhằm mục đích duy trì tính ổn định tuyệt đối cho mã nguồn.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3023,7 +3023,7 @@ const questions = [
       "Để tránh việc tạo ra các session mới cho những người dùng chỉ vừa mới truy cập trang web mà chưa thực hiện bất kỳ hành động nào (như đăng nhập), giúp tiết kiệm tài nguyên lưu trữ của máy chủ.",
       "Để yêu cầu lập trình viên phải thực hiện việc khởi tạo các biến toàn cục cho mỗi người dùng một cách thủ công ngay từ khi họ vừa bắt đầu truy cập vào địa chỉ URL của trang web ứng dụng.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -3034,7 +3034,7 @@ const questions = [
       "Lập trình viên phải sử dụng lệnh session.save('username', value) và thực thi lệnh này trong cửa sổ dòng lệnh của hệ điều hành để đảm bảo dữ liệu được ghi vào ổ đĩa cứng của máy chủ web.",
       "Lập trình viên cần gửi một yêu cầu HTTP POST tới máy chủ của thư viện express-session và đợi phản hồi xác nhận từ phía họ thì mới có thể chính thức lưu trữ thông tin của người dùng hiện tại.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -3045,7 +3045,7 @@ const questions = [
       "Sử dụng phương thức req.session.destroy() để xóa bỏ hoàn toàn dữ liệu session hiện tại khỏi kho lưu trữ và thực hiện việc giải phóng Cookie định danh trên trình duyệt của người dùng cuối.",
       "Lập trình viên thực hiện việc rút dây nguồn của máy chủ Node.js để đảm bảo rằng toàn bộ các tiến trình đang chạy sẽ bị dừng lại ngay lập tức và toàn bộ dữ liệu tạm thời sẽ bị biến mất hoàn toàn.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -3056,7 +3056,7 @@ const questions = [
       "Nó chứa danh sách tất cả các trang web khác mà người dùng đã từng truy cập trong quá khứ để ứng dụng có thể thực hiện việc phân tích hành vi và hiển thị các quảng cáo sản phẩm phù hợp hơn.",
       "Nó chứa các đoạn mã độc giúp máy chủ Node.js có thể chiếm quyền điều khiển máy tính của người dùng và thực hiện các tác vụ đào tiền ảo một cách bí mật trong khi họ đang xem trang web.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -3067,7 +3067,7 @@ const questions = [
       "Thư viện sẽ gửi một nhân viên kỹ thuật tới tận nhà của người dùng để thực hiện việc cấu hình lại trình duyệt web cho họ nhằm đảm bảo ứng dụng có thể hoạt động ổn định nhất có thể.",
       "Thư viện sẽ tự động thực hiện việc mã hóa toàn bộ màn hình máy tính của người dùng và yêu cầu họ phải bật lại tính năng Cookie thì mới có thể tiếp tục sử dụng các dịch vụ của trang web.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3078,7 +3078,7 @@ const questions = [
       "Thiết lập thuộc tính cookie.secure thành giá trị true trong đối tượng cấu hình của express-session, điều này sẽ ngăn chặn trình duyệt gửi Cookie định danh qua các kết nối HTTP không bảo mật.",
       "Thiết lập thuộc tính security.highLevel thành giá trị true để yêu cầu hệ thống phải thực hiện việc mã hóa dữ liệu bằng các thuật toán được sử dụng trong lĩnh vực quân sự và hàng không vũ trụ hiện nay.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -3089,7 +3089,7 @@ const questions = [
       "Ứng dụng sẽ gặp lỗi vì Node.js không cho phép thay đổi cổng lắng nghe thông qua các biến môi trường sau khi tệp tin bin/www đã được biên dịch sang mã máy nhị phân.",
       "Ứng dụng sẽ tự động chọn một cổng ngẫu nhiên trong khoảng từ 3000 đến 5000 để đảm bảo không bị xung đột với các ứng dụng khác đang chạy trên cùng một máy chủ.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -3100,7 +3100,7 @@ const questions = [
       'Trình duyệt sẽ hiển thị nguyên văn chuỗi ký tự <b>Tiến</b> (bao gồm cả các thẻ b) vì thẻ <%= %> thực hiện cơ chế "escape" để mã hóa các ký tự đặc biệt của HTML nhằm bảo mật.',
       "Hệ thống sẽ báo một lỗi cú pháp nghiêm trọng vì chúng ta không được phép nhúng các thẻ HTML vào bên trong các biến chuỗi khi sử dụng bộ máy giao diện EJS trong Express.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -3111,7 +3111,7 @@ const questions = [
       'Hệ thống sinh ra đoạn mã <p id="main text-blue">Hello</p> vì dấu thăng có độ ưu tiên cao hơn và nó sẽ bao trùm toàn bộ các chuỗi văn bản đi kèm phía sau để tạo thành một định danh duy nhất.',
       "Hệ thống sẽ báo lỗi vì lập trình viên không được phép viết dính liền các ký hiệu định nghĩa id và class mà phải phân tách chúng bằng các dấu cách hoặc dấu phẩy theo quy định của Pug.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3122,18 +3122,18 @@ const questions = [
       "Nếu người dùng truy cập một đường dẫn trùng tên với tệp trong thư mục public, tệp tĩnh đó sẽ được gửi về thay vì chạy vào indexRouter, vì Express thực thi middleware theo thứ tự khai báo.",
       "Không có bất kỳ sự thay đổi nào xảy ra vì Express có cơ chế trí tuệ nhân tạo tự động nhận diện đâu là tệp tĩnh và đâu là route xử lý để điều hướng yêu cầu một cách thông minh nhất.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
-    q: "Cho đoạn mã Pug: each val in [1, 2, 3]\\n p= val * 2. Kết quả in ra là gì?",
+    q: "Cho đoạn mã Pug: each val in [1, 2, 3]\\\\n p= val * 2. Kết quả in ra là gì?",
     opts: [
       "Hệ thống sẽ in ra ba thẻ đoạn văn <p>2</p>, <p>4</p>, <p>6</p> vì vòng lặp each sẽ duyệt qua mảng và biểu thức sau dấu bằng sẽ được tính toán trước khi gán vào nội dung thẻ.",
       "Hệ thống sẽ in ra ba thẻ đoạn văn với nội dung lần lượt là các số 1, 2 và 3 vì dấu bằng trong Pug chỉ dùng để gán giá trị gốc mà không thực hiện được các phép toán số học.",
       "Hệ thống sẽ báo lỗi cú pháp vì vòng lặp each của Pug chỉ chấp nhận các mảng chứa dữ liệu dạng chuỗi văn bản và không hỗ trợ xử lý các mảng chứa dữ liệu dạng số nguyên.",
       'Hệ thống sẽ in ra một thẻ đoạn văn duy nhất chứa chuỗi "246" vì kết quả của vòng lặp sẽ được hệ thống tự động nối lại thành một chuỗi văn bản để tối ưu hóa dung lượng HTML.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3144,7 +3144,7 @@ const questions = [
       'Trình duyệt hiển thị "undefined" vì mặc dù đã có middleware nhưng dữ liệu JSON gửi lên bắt buộc phải được mã hóa sang định dạng Base64 thì hệ thống mới có khả năng giải mã và sử dụng.',
       'Trình duyệt sẽ hiển thị toàn bộ đối tượng { "name": "Thắng" } vì Express không hỗ trợ việc trích xuất từng thuộc tính riêng lẻ từ thân yêu cầu mà chỉ cho phép lấy toàn bộ dữ liệu.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -3155,7 +3155,7 @@ const questions = [
       "Thuộc tính req.body sẽ có giá trị là undefined, dẫn đến việc truy cập req.body.username sẽ gây ra lỗi vì bạn không thể đọc thuộc tính của một giá trị không xác định.",
       "Express sẽ tự động kích hoạt một middleware mặc định để xử lý dữ liệu form nhằm đảm bảo ứng dụng luôn hoạt động ổn định nhất có thể cho dù lập trình viên có quên cấu hình.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -3166,7 +3166,7 @@ const questions = [
       "Số 5 sẽ thay thế cho dấu hỏi chấm (?) trong câu lệnh SQL, đây là kỹ thuật sử dụng placeholder giúp ngăn chặn các cuộc tấn công SQL Injection bằng cách xử lý dữ liệu an toàn.",
       "Số 5 thực chất là mã định danh của kết nối và nó sẽ không được đưa vào câu lệnh SQL mà chỉ dùng để xác thực quyền truy cập của ứng dụng vào máy chủ cơ sở dữ liệu.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -3177,7 +3177,7 @@ const questions = [
       "Kết quả trả về là một mảng bao gồm cả hai chuỗi ['Tiến', 'Thắng'] vì thuộc tính results[0] đại diện cho cột đầu tiên của tất cả các hàng dữ liệu được tìm thấy trong bảng.",
       "Kết quả trả về là giá trị số 2 đại diện cho tổng số lượng hàng dữ liệu mà câu lệnh SELECT đã truy xuất được từ bảng users bên trong hệ quản trị cơ sở dữ liệu MySQL.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3188,7 +3188,7 @@ const questions = [
       "Trả về giá trị logic true để xác nhận rằng kết nối tới máy chủ cơ sở dữ liệu vẫn đang hoạt động tốt và câu lệnh SQL đã được gửi đi thành công mà không gặp trở ngại nào.",
       "Trả về giá trị undefined vì đối tượng results chỉ chứa dữ liệu khi thực hiện lệnh SELECT, còn đối với các lệnh thay đổi dữ liệu thì kết quả sẽ được trả về thông qua biến err.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3199,7 +3199,7 @@ const questions = [
       "Trình duyệt hiển thị số 0 vì giá trị ban đầu của biến chưa được xác định và hệ thống sẽ mặc định lấy giá trị sau toán tử OR để hiển thị cho người dùng cuối.",
       'Trình duyệt hiển thị chữ "undefined1" vì JavaScript sẽ thực hiện phép nối chuỗi giữa giá trị không xác định và con số 1 thay vì thực hiện một phép tính cộng số học.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3210,7 +3210,7 @@ const questions = [
       "Thuộc tính req.session sẽ bị xóa hoàn toàn hoặc trở thành undefined, dẫn đến việc truy cập vào thuộc tính con .user sẽ gây ra lỗi thực thi chương trình.",
       "Hệ thống sẽ tự động khôi phục lại dữ liệu session từ bộ nhớ đệm để đảm bảo ứng dụng không bị gián đoạn và lập trình viên vẫn có thể tiếp tục sử dụng dữ liệu.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -3221,7 +3221,7 @@ const questions = [
       "Máy chủ sẽ tự động gửi một yêu cầu cập nhật tới trình duyệt để gia hạn thêm thời gian sống cho cookie nhằm đảm bảo người dùng không bị đăng xuất đột ngột khỏi hệ thống.",
       "Dữ liệu trong session sẽ được tự động chuyển đổi sang trạng thái lưu trữ vĩnh viễn trong cơ sở dữ liệu để lập trình viên có thể truy xuất lại bất cứ khi nào cần thiết.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -3232,7 +3232,7 @@ const questions = [
       "Nó buộc hệ thống phải ghi dữ liệu session vào kho lưu trữ ngay lập tức thay vì đợi đến cuối chu kỳ phản hồi HTTP, giúp đảm bảo dữ liệu được cập nhật tức thì.",
       "Nó yêu cầu trình duyệt web của người dùng phải thực hiện việc mã hóa lại toàn bộ thông tin session trước khi gửi ngược lại cho máy chủ trong lần truy cập kế tiếp.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -3243,7 +3243,7 @@ const questions = [
       "Giá trị là null vì dữ liệu session chỉ có hiệu lực trong vòng đời của một yêu cầu HTTP duy nhất và sẽ tự động biến mất khi yêu cầu đó được hoàn thành thành công.",
       "Giá trị là true nhưng chỉ khi lập trình viên thực hiện việc truyền giá trị này qua tham số của địa chỉ URL trong câu lệnh redirect (ví dụ: /dashboard?status=true).",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -3254,7 +3254,7 @@ const questions = [
       "Bạn phải truy cập thông qua đối tượng toàn cục bằng cách viết <%= req.session.user %> vì dữ liệu từ session không được tự động chuyển sang bộ máy giao diện.",
       "Bạn không thể truy cập được giá trị này vì các biến được định nghĩa trong res.locals sẽ bị xóa sạch ngay sau khi lệnh res.render bắt đầu thực hiện quy trình biên dịch.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3265,7 +3265,7 @@ const questions = [
       "Kết quả trả về là undefined vì với cấu hình extended: false, hệ thống sử dụng thư viện querystring vốn không hỗ trợ việc phân tích các đối tượng phức tạp lồng nhau.",
       'Kết quả trả về là chuỗi văn bản "user[name]" vì hệ thống sẽ coi toàn bộ tên của trường nhập liệu là một khóa duy nhất trong đối tượng mà không thực hiện phân tách.',
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -3276,7 +3276,7 @@ const questions = [
       "Trình duyệt sẽ tải về tệp tin index.ejs dưới dạng một tệp văn bản thô thay vì hiển thị nó dưới dạng một trang web HTML đã được định dạng và xử lý dữ liệu.",
       "Express sẽ mặc định sử dụng bộ máy giao diện Pug (Jade) để thực hiện việc biên dịch tệp tin index vì đây là lựa chọn được tích hợp sẵn trong nhân của framework.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -3287,7 +3287,7 @@ const questions = [
       "Giá trị này sẽ giữ nguyên không đổi vì mỗi thiết bị của người dùng sẽ được hệ thống cấp phát một mã định danh duy nhất và cố định trong suốt vòng đời của ứng dụng.",
       "Giá trị này sẽ được chuyển đổi sang định dạng số nguyên tăng dần để giúp máy chủ có thể quản lý và sắp xếp các phiên làm việc của người dùng một cách dễ dàng hơn.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3298,7 +3298,7 @@ const questions = [
       'Trình duyệt sẽ hiển thị một thông báo lỗi "Database Empty" vì EJS không cho phép thực hiện việc truy cập các thuộc tính của mảng nếu mảng đó không chứa dữ liệu.',
       "Trả về giá trị null vì đây là cách thức mặc định của Node.js để thông báo cho lập trình viên biết rằng quá trình truy vấn cơ sở dữ liệu đã kết thúc mà không có kết quả.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3309,7 +3309,7 @@ const questions = [
       "Socket.io bắt buộc người dùng phải cài đặt thêm các trình điều khiển phần cứng chuyên dụng vào máy chủ thì mới có thể thiết lập được kết nối thời gian thực giữa trình duyệt và ứng dụng Node.js.",
       "Socket.io chỉ có khả năng hoạt động trên các máy chủ chạy hệ điều hành Windows và không thể vận hành được trên các nền tảng mã nguồn mở như Linux hay macOS do giới hạn về mặt kiến trúc phần mềm.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -3320,7 +3320,7 @@ const questions = [
       "Phương thức này sẽ thực hiện việc gửi thông điệp tới duy nhất một máy khách được hệ thống lựa chọn ngẫu nhiên nhằm mục đích giảm tải tài nguyên băng thông cho máy chủ trong quá trình truyền tải.",
       "Phương thức này thực hiện việc mã hóa toàn bộ dữ liệu thành các tệp tin hình ảnh để đảm bảo rằng thông tin không bị đánh cắp bởi các tin tặc trong suốt quá trình truyền tải qua mạng internet.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3331,7 +3331,7 @@ const questions = [
       "Phương thức này yêu cầu người dùng phải trả phí bản quyền hàng tháng thì mới có thể thực hiện việc gửi tin nhắn tới nhiều người cùng một lúc thay vì chỉ gửi được cho một người duy nhất.",
       "Phương thức này sẽ tự động nén dữ liệu xuống dung lượng thấp nhất để tăng tốc độ truyền tải nhưng bù lại nó sẽ làm giảm chất lượng của các thông tin được gửi đi giữa máy chủ và máy khách.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -3342,7 +3342,7 @@ const questions = [
       "Room là một kênh logic cho phép lập trình viên nhóm một tập hợp các socket lại với nhau để có thể gửi thông điệp tới một nhóm đối tượng cụ thể thay vì gửi cho toàn bộ các máy khách.",
       "Room là một lớp bảo mật đặc biệt dùng để cô lập bộ nhớ RAM của máy chủ, đảm bảo rằng mỗi người dùng sẽ có một vùng không gian tính toán riêng biệt và không thể can thiệp vào dữ liệu của nhau.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -3353,7 +3353,7 @@ const questions = [
       "Phương thức này sẽ tự động ngắt kết nối của tất cả các người dùng khác để ưu tiên băng thông cho máy khách vừa tham gia vào phòng, đảm bảo tốc độ truyền tải dữ liệu luôn đạt mức tối đa.",
       "Phương thức này chỉ có thể thực hiện được từ phía máy khách (client-side) và máy chủ không có quyền can thiệp vào việc quản lý các phòng của người dùng do quy định về quyền riêng tư.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -3364,7 +3364,7 @@ const questions = [
       "Namespace yêu cầu lập trình viên phải sử dụng các máy chủ vật lý khác nhau cho mỗi không gian tên để đảm bảo rằng dữ liệu không bị trộn lẫn trong quá trình truyền tải qua mạng internet.",
       "Namespace là một định dạng tệp tin mới dùng để thay thế hoàn toàn cho định dạng .js truyền thống, giúp cho các đoạn mã lệnh Socket.io có thể chạy nhanh hơn gấp nhiều lần trên trình duyệt.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3375,7 +3375,7 @@ const questions = [
       'Hệ thống sẽ tự động in ra một thông báo trên màn hình máy tính của người dùng để yêu cầu họ nhấn vào nút "Xác nhận" thì máy chủ mới cho phép tiếp tục gửi các thông điệp tiếp theo.',
       "Cơ chế xác nhận chỉ có tác dụng đối với các tệp tin hình ảnh và video dung lượng lớn, còn đối với các tin nhắn văn bản đơn giản thì Socket.io sẽ mặc định bỏ qua để tiết kiệm tài nguyên.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3386,7 +3386,7 @@ const questions = [
       "Sự kiện này được kích hoạt ngay khi lập trình viên thực hiện việc xóa module socket.io ra khỏi thư mục node_modules của dự án trong quá trình máy chủ Node.js đang vận hành thực tế.",
       "Sự kiện này được kích hoạt khi một máy khách ngắt kết nối với máy chủ (ví dụ: đóng trình duyệt, mất mạng hoặc gọi phương thức disconnect), giúp máy chủ thực hiện các tác vụ dọn dẹp.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 3,
   },
   {
@@ -3397,7 +3397,7 @@ const questions = [
       "Lập trình viên bắt buộc phải mua một tên miền riêng biệt cho Socket.io vì thư viện này không thể hoạt động chung trên cùng một địa chỉ IP với các dịch vụ web thông thường khác hiện nay.",
       "Lập trình viên chỉ cần cài đặt thư viện bằng lệnh npm và hệ thống sẽ tự động thực hiện việc kết nối tới tất cả các máy chủ web hiện có trên máy tính mà không cần viết thêm mã lệnh nào.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -3408,18 +3408,18 @@ const questions = [
       "Socket.io bắt buộc trình duyệt web phải hoạt động ở chế độ toàn màn hình thì mới có thể duy trì được kết nối, từ đó giúp tăng cường sự tập trung của người dùng khi sử dụng ứng dụng web.",
       "AJAX Polling là một công nghệ đã bị cấm hoàn toàn bởi các tổ chức tiêu chuẩn web quốc tế do nó tiêu tốn quá nhiều điện năng của các thiết bị di động khi truy cập vào các trang web thời gian thực.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
-    q: "Xét đoạn mã phía máy chủ sau đây. Nếu người dùng A gửi sự kiện 'chat-msg', trong khi người dùng B và C cũng đang kết nối, kết quả thực tế sẽ như thế nào?",
+    q: "Xét đoạn mã phía máy chủ (server-side) sau đây. Nếu người dùng A gửi sự kiện 'chat-msg', trong khi người dùng B và C cũng đang kết nối, kết quả thực tế sẽ như thế nào?",
     opts: [
       "Toàn bộ các máy khách bao gồm A, B và C đều sẽ nhận được thông điệp 'new-msg' vì phương thức emit mặc định luôn phát sóng tới mọi kết nối hiện có trong không gian tên mặc định của ứng dụng Socket.io.",
-      "Chỉ duy nhất máy khách của người dùng A nhận được thông điệp vì phương thức socket.broadcast thực hiện việc phản hồi trực tiếp và riêng tư cho người vừa kích hoạt sự kiện lên máy chủ nhằm xác nhận dữ liệu.",
+      "Chỉ có duy nhất máy khách của người dùng A nhận được thông điệp vì phương thức socket.broadcast thực hiện việc phản hồi trực tiếp và riêng tư cho người vừa kích hoạt sự kiện lên máy chủ nhằm xác nhận dữ liệu.",
       "Dữ liệu sẽ được gửi tới tất cả các máy khách đang kết nối bao gồm người dùng B và C, nhưng người dùng A (người gửi) sẽ không nhận được sự kiện 'new-msg' này do cơ chế hoạt động của từ khóa broadcast.",
       "Hệ thống sẽ báo một lỗi thực thi nghiêm trọng vì phương thức broadcast bắt buộc lập trình viên phải truyền vào một tham số nhận dạng phòng (room) cụ thể thì mới có thể thực hiện việc phát tin nhắn.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 2,
   },
   {
@@ -3430,7 +3430,7 @@ const questions = [
       "Máy khách đó sẽ nhận được chuỗi 'Chào mừng bạn!' ngay lập tức vì nó đã được thêm vào phòng 'room-1' thành công trước khi lệnh phát tin nhắn được thực thi trong hàm xử lý sự kiện connection.",
       "Máy khách sẽ nhận được thông điệp 'Chào mừng bạn!' hai lần vì khi tham gia vào một phòng, Socket.io sẽ tự động kích hoạt một sự kiện chào mặc định cho mọi thành viên mới gia nhập vào kênh dữ liệu đó.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3441,7 +3441,7 @@ const questions = [
       "Hàm console.log trên Client sẽ được thực thi ngay lập tức sau lệnh emit mà không cần chờ đợi phản hồi từ Server nhờ vào cơ chế xử lý bất đồng bộ mặc định của môi trường thực thi JavaScript hiện nay.",
       "Lệnh callback trên Server sẽ bị hệ thống báo lỗi vì trong Socket.io, các hàm callback chỉ được phép sử dụng ở phía Client để nhận dữ liệu và không thể được truyền từ Client sang Server dưới dạng tham số.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
   {
@@ -3452,7 +3452,7 @@ const questions = [
       "Máy chủ sẽ báo lỗi \"Connection Refused\" vì khi đã định nghĩa một không gian tên riêng như '/admin', lập trình viên bắt buộc phải tắt không gian tên mặc định thì ứng dụng mới có thể vận hành ổn định và bảo mật.",
       "Máy khách sẽ nhận được thông điệp 'hello' nhưng nội dung sẽ bị mã hóa thành các ký tự không đọc được vì nó không sử dụng đúng đường dẫn truy cập đã được thiết lập bên phía máy chủ ứng dụng Node.js.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 1,
   },
   {
@@ -3463,38 +3463,24 @@ const questions = [
       "Chỉ có người dùng B và C nhận được chuỗi 'Go' vì lệnh emit bên trong sự kiện connection luôn mặc định hoạt động theo cơ chế của một bộ phát sóng (broadcast) để tránh việc gửi lặp lại dữ liệu cho người gửi.",
       "Không có ai nhận được tin nhắn và máy chủ sẽ báo lỗi vì lập trình viên không được phép sử dụng đối tượng io bên trong hàm callback của sự kiện connection để tránh gây ra các xung đột về luồng dữ liệu.",
     ],
-    chapter: "Chương 4&5: Web Module và Socket.io",
+    chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
 ];
 
-const STORAGE_KEY = "quiz_nodejs_state_v1";
+const SESSION_KEY = "quiz_nodejs_session_v2";
+const FREQ_KEY = "quiz_nodejs_frequencies_v1";
 
-const getDefaultState = () => ({
-  currentIdx: 0,
-  userAnswers: new Array(questions.length).fill(null),
-  isCompleted: false,
-});
-
-const loadState = () => {
-  try {
-    const stored = localStorage.getItem(STORAGE_KEY);
-    if (!stored) return getDefaultState();
-
-    const parsed = JSON.parse(stored);
-    // BUG: Structural validation required in case questions array length changes in a new deployment.
-    if (parsed.userAnswers.length !== questions.length) {
-      return getDefaultState();
-    }
-    return parsed;
-  } catch (e) {
-    return getDefaultState();
-  }
-};
-
-const state = loadState();
+let state = null;
 
 const DOM = {
+  setupContainer: document.getElementById("setup-container"),
+  customNumInput: document.getElementById("custom-num-input"),
+  startCustomBtn: document.getElementById("start-custom-btn"),
+  startMaxBtn: document.getElementById("start-max-btn"),
+  quizContainer: document.getElementById("quiz-container"),
+  resultContainer: document.getElementById("result-container"),
+
   navigator: document.getElementById("navigator"),
   progressText: document.getElementById("progress-text"),
   chapterBadge: document.getElementById("chapter-badge"),
@@ -3504,26 +3490,93 @@ const DOM = {
   prevBtn: document.getElementById("prev-btn"),
   nextBtn: document.getElementById("next-btn"),
   submitBtn: document.getElementById("submit-btn"),
-  quizContainer: document.getElementById("quiz-container"),
-  resultContainer: document.getElementById("result-container"),
   scoreDisplay: document.getElementById("score-display"),
   resetQuizBtn: document.getElementById("reset-quiz-btn"),
   restartResultBtn: document.getElementById("restart-result-btn"),
 };
 
-// PERF: O(1) storage write. Triggers synchronous blocking I/O but payload is tiny (<1KB).
-const persistState = () => {
-  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+// TIME COMPLEXITY: O(P log P) where P is pool size. Space: O(K) where K is selected limit.
+const generateQuizSet = (limit) => {
+  const freqs = JSON.parse(localStorage.getItem(FREQ_KEY) || "{}");
+
+  // HACK: Fallback to using the question string (q.q) as the Natural Key since explicit IDs are removed.
+  // BUG: Math.random() - 0.5 is technically a biased shuffle in V8, but for a simple tie-breaker, it is acceptable.
+  const shuffledPool = [...questionPool].sort((a, b) => {
+    const fa = freqs[a.q] || 0;
+    const fb = freqs[b.q] || 0;
+    if (fa === fb) return Math.random() - 0.5;
+    return fa - fb;
+  });
+
+  const actualLimit = Math.min(limit, questionPool.length);
+  const selected = shuffledPool.slice(0, actualLimit);
+
+  selected.forEach((q) => {
+    freqs[q.q] = (freqs[q.q] || 0) + 1;
+  });
+  localStorage.setItem(FREQ_KEY, JSON.stringify(freqs));
+
+  return selected;
 };
 
-const resetQuiz = () => {
-  localStorage.removeItem(STORAGE_KEY);
+const initSession = (limit) => {
+  const activeQuestions = generateQuizSet(limit);
+  state = {
+    questions: activeQuestions,
+    currentIdx: 0,
+    userAnswers: new Array(activeQuestions.length).fill(null),
+    isCompleted: false,
+  };
+  persistSession();
+  switchView("QUIZ");
+  bootstrapQuizUI();
+};
+
+const loadSession = () => {
+  try {
+    const stored = localStorage.getItem(SESSION_KEY);
+    if (!stored) return false;
+    state = JSON.parse(stored);
+    if (!state.questions || !state.userAnswers) return false;
+    return true;
+  } catch (e) {
+    return false;
+  }
+};
+
+const persistSession = () => {
+  if (state) localStorage.setItem(SESSION_KEY, JSON.stringify(state));
+};
+
+const clearSession = () => {
+  localStorage.removeItem(SESSION_KEY);
+  state = null;
   location.reload();
+};
+
+const switchView = (viewName) => {
+  DOM.setupContainer.classList.add("hidden");
+  DOM.quizContainer.classList.add("hidden");
+  DOM.resultContainer.classList.add("hidden");
+
+  if (viewName === "SETUP") DOM.setupContainer.classList.remove("hidden");
+  if (viewName === "QUIZ") DOM.quizContainer.classList.remove("hidden");
+  if (viewName === "RESULT") DOM.resultContainer.classList.remove("hidden");
+};
+
+const bootstrapQuizUI = () => {
+  initNavigator();
+  if (state.isCompleted) {
+    switchView("RESULT");
+    renderResult();
+  } else {
+    renderQuestion();
+  }
 };
 
 const initNavigator = () => {
   DOM.navigator.innerHTML = "";
-  questions.forEach((_, idx) => {
+  state.questions.forEach((_, idx) => {
     const btn = document.createElement("button");
     btn.id = `nav-btn-${idx}`;
     btn.textContent = idx + 1;
@@ -3534,7 +3587,7 @@ const initNavigator = () => {
 
 const updateNavigatorUI = () => {
   let answeredCount = 0;
-  questions.forEach((_, idx) => {
+  state.questions.forEach((_, idx) => {
     const btn = document.getElementById(`nav-btn-${idx}`);
     const ans = state.userAnswers[idx];
 
@@ -3543,11 +3596,10 @@ const updateNavigatorUI = () => {
 
     if (ans !== null) {
       answeredCount++;
-      const isCorrect = ans === questions[idx].ans;
+      const isCorrect = ans === state.questions[idx].ans;
       baseClass += isCorrect
         ? "border-green-500 bg-green-500 text-white"
         : "border-red-500 bg-red-500 text-white";
-
       if (idx === state.currentIdx) baseClass += " ring-4 ring-indigo-100";
     } else {
       baseClass +=
@@ -3558,20 +3610,20 @@ const updateNavigatorUI = () => {
     btn.className = baseClass;
   });
 
-  DOM.progressText.textContent = `${answeredCount}/${questions.length} hoàn thành`;
+  DOM.progressText.textContent = `${answeredCount}/${state.questions.length} hoàn thành`;
 
-  if (answeredCount === questions.length && !state.isCompleted) {
+  if (answeredCount === state.questions.length && !state.isCompleted) {
     DOM.nextBtn.classList.add("hidden");
     DOM.submitBtn.classList.remove("hidden");
   }
 };
 
 const renderQuestion = () => {
-  const qData = questions[state.currentIdx];
+  const qData = state.questions[state.currentIdx];
   const currentAns = state.userAnswers[state.currentIdx];
 
   DOM.chapterBadge.textContent = qData.chapter;
-  DOM.currentBadge.textContent = `Câu ${state.currentIdx + 1}`;
+  DOM.currentBadge.textContent = `Câu ${state.currentIdx + 1} / ${state.questions.length}`;
   DOM.questionText.textContent = qData.q;
 
   DOM.optionsContainer.innerHTML = "";
@@ -3608,12 +3660,7 @@ const renderQuestion = () => {
     }
 
     btn.className = btnStyle;
-    btn.innerHTML = `
-                    <div class="flex items-start gap-4">
-                        <div class="${indicatorStyle}">${iconHTML}</div>
-                        <span>${opt}</span>
-                    </div>
-                `;
+    btn.innerHTML = `<div class="flex items-start gap-4"><div class="${indicatorStyle}">${iconHTML}</div><span class="whitespace-pre-wrap">${opt}</span></div>`;
 
     if (!isLocked) btn.onclick = () => handleSelect(idx);
     DOM.optionsContainer.appendChild(btn);
@@ -3621,10 +3668,10 @@ const renderQuestion = () => {
 
   DOM.prevBtn.disabled = state.currentIdx === 0;
   if (!state.isCompleted)
-    DOM.nextBtn.disabled = state.currentIdx === questions.length - 1;
+    DOM.nextBtn.disabled = state.currentIdx === state.questions.length - 1;
 
   updateNavigatorUI();
-  persistState();
+  persistSession();
 };
 
 const handleSelect = (idx) => {
@@ -3640,38 +3687,48 @@ const jumpToQuestion = (idx) => {
 
 const renderResult = () => {
   const score = state.userAnswers.reduce((acc, currAns, idx) => {
-    return acc + (currAns === questions[idx].ans ? 1 : 0);
+    return acc + (currAns === state.questions[idx].ans ? 1 : 0);
   }, 0);
-
-  DOM.quizContainer.classList.add("hidden");
-  DOM.resultContainer.classList.remove("hidden");
-  DOM.scoreDisplay.textContent = `${score}/${questions.length}`;
-  DOM.resetQuizBtn.classList.add("hidden");
+  DOM.scoreDisplay.textContent = `${score}/${state.questions.length}`;
 };
 
 const finishQuiz = () => {
   state.isCompleted = true;
-  persistState();
+  persistSession();
+  switchView("RESULT");
   renderResult();
+};
+
+const initSetupUI = () => {
+  DOM.customNumInput.max = questionPool.length;
+  DOM.customNumInput.placeholder = `Nhập số câu (Max: ${questionPool.length})`;
+  DOM.startMaxBtn.textContent = `Quất tất cả (${questionPool.length} câu)`;
+
+  DOM.startCustomBtn.onclick = () => {
+    let val = parseInt(DOM.customNumInput.value, 10);
+    if (isNaN(val) || val < 1) val = 1;
+    if (val > questionPool.length) val = questionPool.length;
+    initSession(val);
+  };
+
+  DOM.startMaxBtn.onclick = () => initSession(questionPool.length);
 };
 
 DOM.prevBtn.addEventListener("click", () => {
   if (state.currentIdx > 0) jumpToQuestion(state.currentIdx - 1);
 });
-
 DOM.nextBtn.addEventListener("click", () => {
-  if (state.currentIdx < questions.length - 1)
+  if (state.currentIdx < state.questions.length - 1)
     jumpToQuestion(state.currentIdx + 1);
 });
-
 DOM.submitBtn.addEventListener("click", finishQuiz);
-DOM.resetQuizBtn.addEventListener("click", resetQuiz);
-DOM.restartResultBtn.addEventListener("click", resetQuiz);
+DOM.resetQuizBtn.addEventListener("click", clearSession);
+DOM.restartResultBtn.addEventListener("click", clearSession);
 
-// Bootstrap
-initNavigator();
-if (state.isCompleted) {
-  renderResult();
+if (loadSession()) {
+  switchView(state.isCompleted ? "RESULT" : "QUIZ");
+  bootstrapQuizUI();
 } else {
-  renderQuestion();
+  switchView("SETUP");
+  initSetupUI();
 }
