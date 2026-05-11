@@ -3128,7 +3128,7 @@ emitter.on(&#39;update&#39;, () =&gt; console.log(&#39;B&#39;));`,
     ans: 2,
   },
   {
-    q: "Cho đoạn mã Pug: each val in [1, 2, 3]\\\\n p= val * 2. Kết quả in ra là gì?",
+    q: "Cho đoạn mã Pug: each val in [1, 2, 3]\n p= val * 2. Kết quả in ra là gì?",
     opts: [
       "Hệ thống sẽ in ra ba thẻ đoạn văn <p>2</p>, <p>4</p>, <p>6</p> vì vòng lặp each sẽ duyệt qua mảng và biểu thức sau dấu bằng sẽ được tính toán trước khi gán vào nội dung thẻ.",
       "Hệ thống sẽ in ra ba thẻ đoạn văn với nội dung lần lượt là các số 1, 2 và 3 vì dấu bằng trong Pug chỉ dùng để gán giá trị gốc mà không thực hiện được các phép toán số học.",
