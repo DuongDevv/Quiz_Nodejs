@@ -3660,7 +3660,7 @@ const renderQuestion = () => {
     }
 
     btn.className = btnStyle;
-    btn.innerHTML = `<div class="flex items-start gap-4"><div class="${indicatorStyle}">${iconHTML}</div><span>${opt}</span></div>`;
+    btn.innerHTML = `<div class="flex items-start gap-4"><div class="${indicatorStyle}">${iconHTML}</div><span class="whitespace-pre-wrap">${opt}</span></div>`;
 
     if (!isLocked) btn.onclick = () => handleSelect(idx);
     DOM.optionsContainer.appendChild(btn);
