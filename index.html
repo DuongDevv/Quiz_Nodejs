@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Trắc nghiệm NodeJS - Flex Edition</title>
+    <title>Trắc nghiệm NodeJS - Storage Edition</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
     <style>
@@ -15,7 +15,7 @@
         .no-tap-highlight { -webkit-tap-highlight-color: transparent; }
     </style>
 </head>
-<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex items-center justify-center p-4 sm:p-8">
+<body class="bg-slate-50 text-slate-800 antialiased min-h-screen flex flex-col items-center justify-center p-4 sm:p-8">
 
     <main id="app" class="w-full max-w-3xl relative">
         <div id="quiz-container" class="bg-white rounded-3xl shadow-[0_8px_30px_rgb(0,0,0,0.04)] border border-slate-100 overflow-hidden transition-all duration-300">
@@ -25,28 +25,25 @@
                     <h1 class="font-bold text-slate-900">Điều hướng câu hỏi</h1>
                     <span id="progress-text" class="text-sm font-semibold text-indigo-600">0/2 hoàn thành</span>
                 </div>
-                <div id="navigator" class="flex gap-3 overflow-x-auto pb-2 no-tap-highlight">
-                    <!-- Navigator buttons injected via JS -->
+
+                <div id="navigator" class="flex gap-3 overflow-x-auto pb-4 no-tap-highlight"></div>
+
+                <div class="flex justify-end border-t border-slate-200/60 pt-4">
+                    <button id="reset-quiz-btn" class="text-sm font-semibold text-red-500 hover:text-red-700 bg-red-50 hover:bg-red-100 px-4 py-2 rounded-lg transition-colors flex items-center gap-2">
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
+                        Xóa data làm lại
+                    </button>
                 </div>
             </div>
 
             <div class="p-6 sm:p-10">
                 <div class="flex flex-col sm:flex-row sm:items-center justify-between mb-6 gap-2 sm:gap-0">
-                    <span id="chapter-badge" class="inline-flex w-max items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wide text-indigo-600 bg-indigo-50 border border-indigo-100">
-                        <!-- Chapter info -->
-                    </span>
-                    <span id="current-badge" class="text-sm font-medium text-slate-400">
-                        <!-- Current Q -->
-                    </span>
+                    <span id="chapter-badge" class="inline-flex w-max items-center px-3 py-1 rounded-full text-xs font-semibold tracking-wide text-indigo-600 bg-indigo-50 border border-indigo-100"></span>
+                    <span id="current-badge" class="text-sm font-medium text-slate-400"></span>
                 </div>
 
-                <h2 id="question" class="text-xl sm:text-2xl font-bold text-slate-900 mb-8 leading-relaxed">
-                    <!-- Question text -->
-                </h2>
-
-                <div id="options" class="space-y-3">
-                    <!-- Options injected via JS -->
-                </div>
+                <h2 id="question" class="text-xl sm:text-2xl font-bold text-slate-900 mb-8 leading-relaxed"></h2>
+                <div id="options" class="space-y-3"></div>
             </div>
 
             <div class="bg-slate-50/50 px-6 py-5 sm:px-10 border-t border-slate-100 flex justify-between items-center">
@@ -69,8 +66,8 @@
             <h2 class="text-3xl font-bold text-slate-900 mb-2">Hoàn thành bài Test!</h2>
             <p class="text-slate-500 mb-8">Tổng kết điểm số của bạn</p>
             <div class="text-6xl font-black text-indigo-600 mb-10" id="score-display">0/0</div>
-            <button onclick="location.reload()" class="bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3 px-8 rounded-xl transition-colors duration-200">
-                Làm lại từ đầu
+            <button id="restart-result-btn" class="bg-slate-900 hover:bg-slate-800 text-white font-semibold py-3 px-8 rounded-xl transition-colors duration-200">
+                Xóa kết quả & Làm lại
             </button>
         </div>
     </main>
