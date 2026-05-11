@@ -29,6 +29,22 @@ const DOM = {
   restartResultBtn: document.getElementById("restart-result-btn"),
 };
 
+// BUG: Prevent XSS and unintended DOM parsing when options contain code snippets (e.g., `<p>`).
+// TIME: O(C) where C is string length.
+const escapeHTML = (str) => {
+  return str.replace(
+    /[&<>'"]/g,
+    (tag) =>
+      ({
+        "&": "&amp;",
+        "<": "&lt;",
+        ">": "&gt;",
+        "'": "&#39;",
+        '"': "&quot;",
+      })[tag] || tag,
+  );
+};
+
 // TIME: O(N) via Fisher-Yates. SPACE: O(N) for deep clone.
 const shuffleOptions = (qData) => {
   const mappedOpts = qData.opts.map((text, idx) => ({
@@ -217,7 +233,8 @@ const renderQuestion = () => {
     }
 
     btn.className = btnStyle;
-    btn.innerHTML = `<div class="flex items-start gap-4"><div class="${indicatorStyle}">${iconHTML}</div><span class="whitespace-pre-wrap">${opt}</span></div>`;
+    // HACK: Applied escapeHTML() to option text before injecting into innerHTML
+    btn.innerHTML = `<div class="flex items-start gap-4"><div class="${indicatorStyle}">${iconHTML}</div><span class="whitespace-pre-wrap">${escapeHTML(opt)}</span></div>`;
 
     if (!isLocked) btn.onclick = () => handleSelect(idx);
     DOM.optionsContainer.appendChild(btn);
