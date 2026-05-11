@@ -3468,11 +3468,31 @@ const questions = [
   },
 ];
 
-const state = {
+const STORAGE_KEY = "quiz_nodejs_state_v1";
+
+const getDefaultState = () => ({
   currentIdx: 0,
   userAnswers: new Array(questions.length).fill(null),
   isCompleted: false,
+});
+
+const loadState = () => {
+  try {
+    const stored = localStorage.getItem(STORAGE_KEY);
+    if (!stored) return getDefaultState();
+
+    const parsed = JSON.parse(stored);
+    // BUG: Structural validation required in case questions array length changes in a new deployment.
+    if (parsed.userAnswers.length !== questions.length) {
+      return getDefaultState();
+    }
+    return parsed;
+  } catch (e) {
+    return getDefaultState();
+  }
 };
+
+const state = loadState();
 
 const DOM = {
   navigator: document.getElementById("navigator"),
@@ -3487,6 +3507,18 @@ const DOM = {
   quizContainer: document.getElementById("quiz-container"),
   resultContainer: document.getElementById("result-container"),
   scoreDisplay: document.getElementById("score-display"),
+  resetQuizBtn: document.getElementById("reset-quiz-btn"),
+  restartResultBtn: document.getElementById("restart-result-btn"),
+};
+
+// PERF: O(1) storage write. Triggers synchronous blocking I/O but payload is tiny (<1KB).
+const persistState = () => {
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+};
+
+const resetQuiz = () => {
+  localStorage.removeItem(STORAGE_KEY);
+  location.reload();
 };
 
 const initNavigator = () => {
@@ -3494,8 +3526,6 @@ const initNavigator = () => {
   questions.forEach((_, idx) => {
     const btn = document.createElement("button");
     btn.id = `nav-btn-${idx}`;
-    btn.className = `flex-shrink-0 w-10 h-10 rounded-xl font-semibold text-sm transition-all duration-200 border-2
-                    ${idx === state.currentIdx ? "border-indigo-600 bg-indigo-50 text-indigo-600" : "border-slate-200 bg-white text-slate-500 hover:border-slate-300"}`;
     btn.textContent = idx + 1;
     btn.onclick = () => jumpToQuestion(idx);
     DOM.navigator.appendChild(btn);
@@ -3508,37 +3538,29 @@ const updateNavigatorUI = () => {
     const btn = document.getElementById(`nav-btn-${idx}`);
     const ans = state.userAnswers[idx];
 
-    // Reset base styles
     let baseClass =
       "flex-shrink-0 w-10 h-10 rounded-xl font-semibold text-sm transition-all duration-200 border-2 ";
 
     if (ans !== null) {
       answeredCount++;
-      // HACK: We inject visual hints into the navigator natively so user knows what they got right/wrong without revisiting.
       const isCorrect = ans === questions[idx].ans;
       baseClass += isCorrect
         ? "border-green-500 bg-green-500 text-white"
         : "border-red-500 bg-red-500 text-white";
 
-      if (idx === state.currentIdx) {
-        baseClass += " ring-4 ring-indigo-100"; // Active state indicator
-      }
+      if (idx === state.currentIdx) baseClass += " ring-4 ring-indigo-100";
     } else {
-      if (idx === state.currentIdx) {
-        baseClass += "border-indigo-600 bg-indigo-50 text-indigo-600";
-      } else {
-        baseClass +=
-          "border-slate-200 bg-white text-slate-500 hover:border-slate-300";
-      }
+      baseClass +=
+        idx === state.currentIdx
+          ? "border-indigo-600 bg-indigo-50 text-indigo-600"
+          : "border-slate-200 bg-white text-slate-500 hover:border-slate-300";
     }
     btn.className = baseClass;
   });
 
   DOM.progressText.textContent = `${answeredCount}/${questions.length} hoàn thành`;
 
-  // PERF: O(Q) evaluation.
   if (answeredCount === questions.length && !state.isCompleted) {
-    state.isCompleted = true;
     DOM.nextBtn.classList.add("hidden");
     DOM.submitBtn.classList.remove("hidden");
   }
@@ -3566,7 +3588,6 @@ const renderQuestion = () => {
     let indicatorStyle = `flex-shrink-0 w-6 h-6 rounded-full border-2 flex items-center justify-center transition-colors `;
     let iconHTML = "";
 
-    // BUG-PREVENTION: Decoupling styling logic for answered vs unanswered states.
     if (!isLocked) {
       btnStyle += `border-slate-100 bg-white hover:border-indigo-200 hover:bg-indigo-50 text-slate-700 group`;
       indicatorStyle += `border-slate-300 group-hover:border-indigo-400`;
@@ -3589,32 +3610,27 @@ const renderQuestion = () => {
     btn.className = btnStyle;
     btn.innerHTML = `
                     <div class="flex items-start gap-4">
-                        <div class="${indicatorStyle}">
-                            ${iconHTML}
-                        </div>
+                        <div class="${indicatorStyle}">${iconHTML}</div>
                         <span>${opt}</span>
                     </div>
                 `;
 
-    if (!isLocked) {
-      btn.onclick = () => handleSelect(idx);
-    }
-
+    if (!isLocked) btn.onclick = () => handleSelect(idx);
     DOM.optionsContainer.appendChild(btn);
   });
 
   DOM.prevBtn.disabled = state.currentIdx === 0;
-  if (!state.isCompleted) {
+  if (!state.isCompleted)
     DOM.nextBtn.disabled = state.currentIdx === questions.length - 1;
-  }
 
   updateNavigatorUI();
+  persistState();
 };
 
 const handleSelect = (idx) => {
   if (state.userAnswers[state.currentIdx] !== null) return;
   state.userAnswers[state.currentIdx] = idx;
-  renderQuestion(); // Re-render to show immediate visual feedback
+  renderQuestion();
 };
 
 const jumpToQuestion = (idx) => {
@@ -3622,7 +3638,7 @@ const jumpToQuestion = (idx) => {
   renderQuestion();
 };
 
-const finishQuiz = () => {
+const renderResult = () => {
   const score = state.userAnswers.reduce((acc, currAns, idx) => {
     return acc + (currAns === questions[idx].ans ? 1 : 0);
   }, 0);
@@ -3630,6 +3646,13 @@ const finishQuiz = () => {
   DOM.quizContainer.classList.add("hidden");
   DOM.resultContainer.classList.remove("hidden");
   DOM.scoreDisplay.textContent = `${score}/${questions.length}`;
+  DOM.resetQuizBtn.classList.add("hidden");
+};
+
+const finishQuiz = () => {
+  state.isCompleted = true;
+  persistState();
+  renderResult();
 };
 
 DOM.prevBtn.addEventListener("click", () => {
@@ -3642,7 +3665,13 @@ DOM.nextBtn.addEventListener("click", () => {
 });
 
 DOM.submitBtn.addEventListener("click", finishQuiz);
+DOM.resetQuizBtn.addEventListener("click", resetQuiz);
+DOM.restartResultBtn.addEventListener("click", resetQuiz);
 
 // Bootstrap
 initNavigator();
-renderQuestion();
+if (state.isCompleted) {
+  renderResult();
+} else {
+  renderQuestion();
+}
