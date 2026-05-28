@@ -1,4 +1,10 @@
-export const questionPool = [
+import { react } from "./data_react.js";
+import { quantrac } from "./data_quantrac.js";
+
+export const questionPools = {
+  react,
+  quantrac,
+  nodejs: [
   {
     q: "Node.js được định nghĩa chính xác nhất là gì trong hệ sinh thái phát triển phần mềm?",
     opts: [
@@ -3468,4 +3474,5 @@ emitter.on(&#39;update&#39;, () =&gt; console.log(&#39;B&#39;));`,
     chapter: "Chương 4&5: WEB Module và Socketio",
     ans: 0,
   },
-];
+]
+};

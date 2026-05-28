@@ -1,9 +1,10 @@
 "use strict";
 
-import { questionPool } from "./data.js";
+import { questionPools } from "./data.js";
 
-const SESSION_KEY = "quiz_nodejs_session_v2";
-const FREQ_KEY = "quiz_nodejs_frequencies_v1";
+const getSessionKey = (subject) => `quiz_${subject}_session_v2`;
+const getFreqKey = (subject) => `quiz_${subject}_frequencies_v1`;
+const LAST_SUBJECT_KEY = "quiz_last_subject_v1";
 
 let state = null;
 
@@ -51,7 +52,9 @@ const shuffleOptions = (qData) => {
   };
 };
 
-const generateQuizSet = (limit) => {
+const generateQuizSet = (limit, subject) => {
+  const FREQ_KEY = getFreqKey(subject);
+  const questionPool = questionPools[subject];
   const freqs = JSON.parse(localStorage.getItem(FREQ_KEY) || "{}");
 
   const shuffledPool = [...questionPool].sort((a, b) => {
@@ -76,14 +79,16 @@ const generateQuizSet = (limit) => {
   return selected;
 };
 
-const initSession = (limit) => {
-  const activeQuestions = generateQuizSet(limit);
+const initSession = (limit, subject) => {
+  const activeQuestions = generateQuizSet(limit, subject);
   state = {
+    subject: subject,
     questions: activeQuestions,
     currentIdx: 0,
     userAnswers: new Array(activeQuestions.length).fill(null),
     isCompleted: false,
   };
+  localStorage.setItem(LAST_SUBJECT_KEY, subject);
   persistSession();
   switchView("QUIZ");
   bootstrapQuizUI();
@@ -91,22 +96,35 @@ const initSession = (limit) => {
 
 const loadSession = () => {
   try {
+    const lastSubject = localStorage.getItem(LAST_SUBJECT_KEY);
+    if (!lastSubject) return false;
+
+    const SESSION_KEY = getSessionKey(lastSubject);
     const stored = localStorage.getItem(SESSION_KEY);
     if (!stored) return false;
     state = JSON.parse(stored);
-    if (!state.questions || !state.userAnswers) return false;
+    if (!state.questions || !state.userAnswers || !state.subject) return false;
+    if (state.subject !== lastSubject) return false;
     return true;
   } catch (e) {
+    console.error("Không thể tải phiên làm việc:", e);
     return false;
   }
 };
 
 const persistSession = () => {
-  if (state) localStorage.setItem(SESSION_KEY, JSON.stringify(state));
+  if (state && state.subject) {
+    const SESSION_KEY = getSessionKey(state.subject);
+    localStorage.setItem(SESSION_KEY, JSON.stringify(state));
+  }
 };
 
 const clearSession = () => {
-  localStorage.removeItem(SESSION_KEY);
+  if (state && state.subject) {
+    const SESSION_KEY = getSessionKey(state.subject);
+    localStorage.removeItem(SESSION_KEY);
+  }
+  localStorage.removeItem(LAST_SUBJECT_KEY);
   state = null;
   location.reload();
 };
@@ -256,19 +274,74 @@ const finishQuiz = () => {
   renderResult();
 };
 
-const initSetupUI = () => {
+const showQuestionCountSetup = (subject, originalChildren) => {
+  const questionPool = questionPools[subject];
+
+  // Ẩn phần chọn môn học
+  document.getElementById("subject-selection-container").remove();
+
+  // Hiện lại các element cài đặt số câu hỏi
+  originalChildren.forEach((child) => child.classList.remove("hidden"));
+
+  // Cập nhật UI cho môn học đã chọn
+  const subjectName = subject.charAt(0).toUpperCase() + subject.slice(1);
+  const setupTitle = DOM.setupContainer.querySelector("h2");
+  if (setupTitle) setupTitle.textContent = `Môn: ${subjectName}`;
+
   DOM.customNumInput.max = questionPool.length;
-  DOM.customNumInput.placeholder = `Nhập số câu (Max: ${questionPool.length})`;
-  DOM.startMaxBtn.textContent = `Quất tất cả (${questionPool.length} câu)`;
+  DOM.customNumInput.placeholder = `Nhập số câu (Tối đa: ${questionPool.length})`;
+  DOM.startMaxBtn.textContent = `Làm tất cả (${questionPool.length} câu)`;
 
   DOM.startCustomBtn.onclick = () => {
     let val = parseInt(DOM.customNumInput.value, 10);
-    if (isNaN(val) || val < 1) val = 1;
+    if (isNaN(val) || val < 1) val = 10; // Mặc định 10 câu nếu không hợp lệ
     if (val > questionPool.length) val = questionPool.length;
-    initSession(val);
+    initSession(val, subject);
   };
 
-  DOM.startMaxBtn.onclick = () => initSession(questionPool.length);
+  DOM.startMaxBtn.onclick = () => initSession(questionPool.length, subject);
+
+  // Thêm nút quay lại
+  const backButton = document.createElement("button");
+  backButton.textContent = "‹ Quay lại chọn môn";
+  backButton.className =
+    "block mx-auto mt-6 text-sm text-slate-600 hover:text-indigo-600 font-medium";
+  backButton.onclick = () => {
+    location.reload();
+  };
+  DOM.setupContainer.appendChild(backButton);
+};
+
+const initSetupUI = () => {
+  // Ẩn các element cài đặt số câu hỏi ban đầu
+  const setupChildren = [...DOM.setupContainer.children];
+  setupChildren.forEach((child) => child.classList.add("hidden"));
+
+  // Tạo và hiển thị phần chọn môn học
+  const subjectContainer = document.createElement("div");
+  subjectContainer.id = "subject-selection-container";
+  subjectContainer.className = "text-center";
+
+  const mainTitle = document.createElement("h2");
+  mainTitle.className = "text-2xl font-bold mb-6 text-slate-800";
+  mainTitle.textContent = "Chọn một môn học để bắt đầu";
+  subjectContainer.appendChild(mainTitle);
+
+  const buttonGrid = document.createElement("div");
+  buttonGrid.className = "grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-md mx-auto";
+
+  Object.keys(questionPools).forEach((subjectKey) => {
+    const button = document.createElement("button");
+    button.className =
+      "p-6 bg-white border-2 border-slate-200 rounded-xl font-semibold text-slate-700 hover:border-indigo-500 hover:text-indigo-600 transition-all duration-200 shadow-sm hover:shadow-md";
+    const subjectName = subjectKey.charAt(0).toUpperCase() + subjectKey.slice(1);
+    button.textContent = `Thi ${subjectName}`;
+    button.onclick = () => showQuestionCountSetup(subjectKey, setupChildren);
+    buttonGrid.appendChild(button);
+  });
+
+  subjectContainer.appendChild(buttonGrid);
+  DOM.setupContainer.appendChild(subjectContainer);
 };
 
 DOM.prevBtn.addEventListener("click", () => {
